@@ -1,7 +1,7 @@
 param([Parameter(Mandatory=$true)][string]$PackageRoot,[Parameter(Mandatory=$true)][string]$WorkDirectory,[Parameter(Mandatory=$true)][string]$OutputDirectory)
 $ErrorActionPreference='Stop'
 $dataPath=Join-Path $PackageRoot 'Data and Code/Graphical_Abstract/spatial_comparison.csv'
-$source=Join-Path $PackageRoot 'Figures/Main/Figure01.pptx'
+$source=Join-Path $PackageRoot 'Data and Code/Research_Assets/04_方法与机制图/Figure01_Method.pptx'
 $rows=Import-Csv -LiteralPath $dataPath
 if($rows.Count -ne 12){throw 'Expected 12 matched assessment views'}
 $sourceHash=(Get-FileHash -LiteralPath $source -Algorithm SHA256).Hash

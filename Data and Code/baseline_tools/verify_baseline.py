@@ -1,7 +1,3 @@
-"""Verify the packaged numerical inputs or a completed local reproduction.
-
-Python standard library only. This checker never changes scientific assets.
-"""
 from pathlib import Path
 import argparse
 import collections

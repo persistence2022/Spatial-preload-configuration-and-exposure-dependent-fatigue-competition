@@ -1,49 +1,50 @@
-# Fatigue competition in a bolted–welded wind-turbine connection
+# Spatial preload and fatigue competition
 
-This repository contains the scientific data, numerical analyses, finite-element input decks and editable figures accompanying the study of spatial preload and exposure-dependent fatigue competition.
+Computational sources and scientific data for **Spatial preload configuration and exposure-dependent fatigue competition in a bolted-welded lattice wind turbine tower joint**.
 
 ## Contents
 
-- `Data and Code/Research_Assets` contains the MATLAB and Python analyses, full-precision source records and native graphics.
-- `Data and Code/Numerical_Tables` contains the parameter tables and five self-contained finite-element input decks.
-- `Data and Code/Validation_Domains` reproduces the decision-specific numerical comparisons used in Supplementary Tables S6–S8.
-- `Figures` contains 15 main and 38 supplementary figures as vector PDFs and their actual editable sources.
-- `Graphical_Abstract.pptx` and `Graphical_Abstract.pdf` contain the editable graphical abstract and its vector export.
-- `Figure_Register.json`, `Figure_Captions.json` and `Data_Index.json` connect publication numbers, scientific records, source graphics and programs.
+| Path | Purpose |
+|---|---|
+| `Data and Code/Research_Assets` | MATLAB and Python analyses, full-precision scientific inputs, cycle records and native drawing sources |
+| `Data and Code/baseline_tools` | Source integrity checks, isolated numerical launcher and numerical comparisons |
+| `Data and Code/Numerical_Tables` | Fatigue parameters, companion tables and five self-contained finite-element input decks |
+| `Data and Code/Baseline_Data` | Scientific records linked by `Data_Index.json` |
+| `Data and Code/Validation_Domains` | Reproduction of the decision-specific comparisons in Supplementary Tables S6–S8 |
+| `Figure_Register.json` | Correspondence between paper figures, scientific inputs and supported reconstruction programs |
+| `Figure_Captions.json` | Captions for the 15 main and 38 supplementary figures |
 
-The tracked byte sequences are preserved by `.gitattributes`, including CSV line endings. On Windows, use a short checkout directory and enable Git long-path support with `git config core.longpaths true` when needed.
+Native FIG, SVG and PowerPoint files retain plotted arrays, vector geometry and editable compositions. Reference exports within `Research_Assets` are retained where the documented source checks or drawing workflows use them. Publication exports are generated in the output locations described in the run guide.
 
 ## Numerical reproduction
 
-Use Windows, MATLAB R2024b and Python 3.10 or later for the numerical checker. Figure export uses a Python 3.11 or later environment with PyMuPDF 2.2. The numerical workflow was exercised with MATLAB 24.2.0.2712019 and Python 3.12.14. Microsoft PowerPoint is required for native PowerPoint composition and export.
+Use Windows, MATLAB R2024b and Python 3.10 or newer for the numerical checker. The numerical workflow was executed with MATLAB 24.2.0.2712019 and Python 3.12.14. Figure export uses Python 3.11 or newer with PyMuPDF 2.2. Native PowerPoint composition requires Microsoft PowerPoint. Software dependencies and third-party notices are included with their corresponding modules.
 
-From the repository root, enter `Data and Code` and verify the scientific sources.
+From the repository root, enter the numerical package and check the 263 scientific sources.
 
 ```powershell
 cd "Data and Code"
 python -B baseline_tools/verify_baseline.py --root Research_Assets --mode source --output ../../Reproduction/source_integrity.json
 ```
 
-Run the numerical analysis in a new directory outside the repository. Supply the executable paths for the local installations.
+Run the analyses in a new directory outside the repository, supplying the local executable paths.
 
 ```powershell
 python -B baseline_tools/reproduce_baseline.py --source-root Research_Assets --work-dir ../../Reproduction/numerical --matlab "C:/Path/To/MATLAB/R2024b/bin/matlab.exe" --figure-python "C:/Path/To/Python/python.exe"
 ```
 
-The launcher measures physical memory, checks the input contract, creates an isolated copy, runs the MATLAB analyses and compares numerical outputs. It reproduces saved-record analyses without submitting a new finite-element solution. The five model input decks can be used for separately planned finite-element computations with a compatible licensed Abaqus installation.
+The launcher measures physical memory, checks the input contract, creates an isolated copy, runs the MATLAB analyses and compares 58 deterministic CSV files and five cycle tables. It operates on supplied scientific records. The five finite-element input decks support separately planned Abaqus computations with a compatible licensed installation.
 
-For the supplementary validation tables, run the following command from `Data and Code`.
+Reproduce the supplementary numerical comparison tables with
 
 ```powershell
 python -B Validation_Domains/build_validation_tables.py --output ../../Reproduction/validation_tables --verification ../../Reproduction/validation_checks.json
 ```
 
-[Run_Guide.md](Data%20and%20Code/Run_Guide.md) describes all entry points, units, deterministic settings, tolerances and editable-figure workflows.
+`Data and Code/Run_Guide.md` specifies the analysis and figure entry points, units, random states and numerical tolerances. Figure reconstruction uses the supplied plot data and native vector sources. Original database extraction requires the corresponding Abaqus database, while the documented postprocessing uses the compact scientific records distributed here.
 
-## Data interpretation
+Use a short checkout directory on Windows and enable Git long-path support when needed with `git config core.longpaths true`. The repository retains exact file bytes through `.gitattributes`.
 
-Saved finite-element values, derived quantities and conditional assessment scenarios remain separate. Damage is dimensionless. Force, stress, length and moment use N, MPa, mm and N mm unless a figure states a display conversion. The nominal preload command and the retained equilibrated force are different quantities. Repeated assessment views and material-point records are associated with shared structural simulations.
+## Scientific quantities
 
-Logical source identifiers retain record identity without requiring the original computer paths. Entries in `frozen_pointwise_inputs_manifest.json` resolve to members of the supplied ZIP. Other `source_records` identifiers describe the origin of supplied extracts and are not filesystem paths. The repository includes the saved records needed by the documented postprocessing, while the multi-terabyte solver databases are outside this distribution.
-
-Third-party notices and licenses are retained with their corresponding libraries. Scientific job identifiers, format identifiers and actual software versions are part of the reproducibility information.
+Damage and normalized exposure are dimensionless. Force, stress, length and moment use N, MPa, mm and N mm unless a display conversion is stated. Nominal preload commands and retained equilibrated forces are distinct quantities. Material points and assessment conditions retain their association with the underlying structural simulations. Full-precision data are preserved separately from rounded figure labels.

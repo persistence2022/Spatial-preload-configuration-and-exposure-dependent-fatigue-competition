@@ -1,4 +1,3 @@
-"""Verify publication exports and, when a visual review is complete, write one receipt per figure."""
 import argparse
 import hashlib
 import json

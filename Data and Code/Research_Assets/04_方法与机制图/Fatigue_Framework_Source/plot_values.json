@@ -1,0 +1,28 @@
+{
+  "matrix": {
+    "lambda_exact": "403161871055006333698866220297/403182759589410389616066220297",
+    "lambda_decimal": "0.999948190903734752463498459843080241811026423634701033566746",
+    "common_row_total_x1e12": "0.739816500628194875729520444082509870094037996503795942886255",
+    "column_maximum_sum_x1e12": "1.10780117386656339253167741434893766903445988933870498014195",
+    "difference_x1e12": "0.367984673238368516802156970266427798940421892834909037255696",
+    "overestimate_percent": "49.7399926773604578452548535129337444606067155753120185794908",
+    "column_equal_owner": "A",
+    "column_source_owner": "B",
+    "K": 1516,
+    "W_exact": "748835686076833/1000000",
+    "W_decimal": "748835686.076833",
+    "full_population_rows": 34560,
+    "exact_endpoint_dominance_checks": 138240,
+    "comparison_scope": "Normalized equal-bin and source-count exposure mixture. Not chronological increments or a changing physical material point. Both physical points remain fixed. The convex combination of endpoint maxima combines different points."
+  },
+  "spatial": {
+    "comparison": "45 degree to 225 degree layouts, same mean and command histogram, EC3 bolts and DNV sector welds",
+    "delta_C": "0.801887642027863917353301172344296427104407099364653129947328",
+    "G_node": "0.830440128372299081277089127698380267380292581735881259340685",
+    "node_change_percent": "-16.9559871627700918722910872301619732619707418264118740659315",
+    "main_bolt_damage_ratio": "15.1114325958045614707997147962609153161962187932844682793352",
+    "population_controller": "weld in both layouts",
+    "bolt_subpopulation_controller": "side at 45 degrees, main at 225 degrees",
+    "interpretation": "The competition index moves toward bolt control while joint severity decreases. This selected EC3 case does not cross C=0."
+  }
+}

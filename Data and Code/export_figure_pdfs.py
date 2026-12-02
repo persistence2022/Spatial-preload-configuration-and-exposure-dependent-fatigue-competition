@@ -1,8 +1,3 @@
-"""Export registered MATLAB figures as vector PDFs with embedded fonts.
-
-Run after the numerical/native graphics exporters. No FE solver is invoked.
-Requires MATLAB R2024b and PyMuPDF. PowerPoint/SVG compositions are not replaced.
-"""
 from pathlib import Path
 import argparse, hashlib, json, shutil, subprocess, tempfile
 import pymupdf

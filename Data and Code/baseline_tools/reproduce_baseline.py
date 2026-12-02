@@ -1,8 +1,3 @@
-"""Copy validated numerical assets and run MATLAB in an isolated output directory.
-
-The original Research_Assets, publication figures and manuscript files remain
-read-only. MATLAB R2024b and a Python environment with PyMuPDF are required.
-"""
 from pathlib import Path
 import argparse
 import ctypes

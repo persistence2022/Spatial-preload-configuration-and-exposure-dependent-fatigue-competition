@@ -1,10 +1,3 @@
-"""Restore the supplied chart data to the embedded workbook without Office saving.
-
-Only numeric <v> text in the native chart's worksheet is changed.  Native chart
-caches and every other PPTX member remain byte-identical.  A source copy and a
-machine-readable receipt are saved outside the publication directory.
-"""
-
 from __future__ import annotations
 
 import argparse

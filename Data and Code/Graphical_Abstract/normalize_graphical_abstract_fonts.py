@@ -1,8 +1,3 @@
-"""Bind the degree-symbol runs to Times New Roman and remove editing metadata.
-
-This modifies package XML, not scientific data or shapes.  Open the resulting
-PPTX in PowerPoint read-only and export its PDF to verify the actual rendering.
-"""
 from __future__ import annotations
 import argparse
 import hashlib

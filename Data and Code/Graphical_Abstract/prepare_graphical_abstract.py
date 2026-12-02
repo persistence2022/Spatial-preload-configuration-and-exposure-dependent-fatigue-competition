@@ -15,7 +15,7 @@ a=p.parse_args()
 Package=Path(a.package_root).resolve()
 Work=Path(a.work_directory).resolve()
 Work.mkdir(parents=True,exist_ok=True)
-source=Package/'Figures/Main/Figure01.pptx'
+source=Package/'Data and Code/Research_Assets/04_方法与机制图/Figure01_Method.pptx'
 target=Work/'Graphical_Abstract_native_seed.pptx'
 ns={'p':'http://schemas.openxmlformats.org/presentationml/2006/main'}
 keep=['actual_tower','actual_KK_joint','competition','severity','point_damage']

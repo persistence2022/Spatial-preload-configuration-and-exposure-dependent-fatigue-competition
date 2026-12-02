@@ -1,0 +1,25 @@
+{
+  "canvas_points": [
+    1440,
+    900
+  ],
+  "exposure_xstar": 0.9999481909037348,
+  "relative_overestimate_percent": 49.739992677350095,
+  "spatial_pairs": 12,
+  "boltward_pairs": 12,
+  "lower_damage_pairs": 8,
+  "exposure_condition": {
+    "retention": 0.3,
+    "branch": "descending",
+    "resistance": "W3",
+    "population": "main"
+  },
+  "a": [
+    1.1607450742047295e-08,
+    4.5047467814455936e-09
+  ],
+  "b": [
+    1.3845214081963945e-13,
+    5.064558799991571e-13
+  ]
+}

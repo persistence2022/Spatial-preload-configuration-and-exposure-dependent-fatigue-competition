@@ -15,8 +15,8 @@
         "d",
         "e"
       ],
-      "title": "Engineering geometry, exposure representation and the analysis hierarchy for fatigue competition.",
-      "scientific_purpose": "A conditional assessment architecture connects mechanics, fixed material points and population selection.",
+      "title": "Structural response and fixed-material-point fatigue assessment workflow.",
+      "scientific_purpose": "Connect prescribed equilibrated preload states and contact response to fixed-point fatigue accumulation, hierarchical decisions, exact exposure and targeted verification.",
       "direct_evidence": "24 main and 72 side bolts are separated from weld paths and spectrum-weighted evaluation.",
       "related_figures": [
         "Figure S29",
@@ -28,15 +28,23 @@
       "native_source_type": "PowerPoint",
       "artwork_files": [
         {
+          "format": "pptx",
+          "path": "Figures/Main/Figure01.pptx"
+        },
+        {
           "format": "pdf",
           "path": "Figures/Main/Figure01.pdf"
         },
         {
-          "format": "pptx",
-          "path": "Figures/Main/Figure01.pptx"
+          "format": "emf",
+          "path": "Figures/Main/Figure01.emf"
         }
       ],
       "source_files": [
+        {
+          "format": "pptx",
+          "path": "Data and Code/Research_Assets/04_方法与机制图/Figure01_Method.pptx"
+        },
         {
           "format": "pdf",
           "path": "Data and Code/Research_Assets/04_方法与机制图/Figure01_Method.pdf"
@@ -44,29 +52,22 @@
         {
           "format": "emf",
           "path": "Data and Code/Research_Assets/04_方法与机制图/Figure01_Method.emf"
-        },
-        {
-          "format": "pptx",
-          "path": "Data and Code/Research_Assets/04_方法与机制图/Figure01_Method.pptx"
         }
       ],
       "plot_data_paths": [
-        "Data and Code/Research_Assets/02_分析代码与数据/data/spectrum_distance_weights.csv",
-        "Data and Code/Research_Assets/03_来源与材料点包络/model_contract.csv",
-        "Data and Code/Research_Assets/04_方法与机制图/assets/source_tower_and_joint.pptx",
-        "Data and Code/Research_Assets/04_方法与机制图/publication_layouts.json"
+        "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/original_method.pptx",
+        "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/preload_positions.csv",
+        "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/methodology_layout.json"
       ],
       "reconstruction_code_paths": [
-        "Data and Code/Research_Assets/04_方法与机制图/build_publication_mechanisms.py",
-        "Data and Code/Research_Assets/04_方法与机制图/build_publication_method.py",
-        "Data and Code/Research_Assets/04_方法与机制图/create_publication_method.ps1",
-        "Data and Code/Research_Assets/04_方法与机制图/insert_native_publication_math.py",
-        "Data and Code/Research_Assets/04_方法与机制图/reopen_publication_method.ps1",
-        "Data and Code/Research_Assets/04_方法与机制图/verify_publication_methods.py"
+        "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/build_methodology.py",
+        "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/draw_methodology.ps1",
+        "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/finalize_methodology.py",
+        "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/export_final_figures.ps1"
       ],
       "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "Native Microsoft PowerPoint editing and export use the scripts and retained editable geometry in Methodology_Source. Canvas and mathematical objects are preserved in Figure01.pptx.",
       "caption_entry": "Figure 1"
     },
     {
@@ -147,25 +148,29 @@
         "c",
         "d"
       ],
-      "title": "Fixed-point accumulation, hierarchical selection and distinct decision outputs.",
-      "scientific_purpose": "Accumulation must precede population maximization.",
-      "direct_evidence": "For nonnegative contributions, max over p of the sum over k is no larger than the sum over k of the pointwise maxima.",
+      "title": "Material-point retention, population selection and fatigue decisions.",
+      "scientific_purpose": "Resolve the material identity retained by exposure mixing and show how bolt-subpopulation selection differs from whole-joint severity.",
+      "direct_evidence": "Exact fixed-point contributions at the normalized W3 envelope intersection and matched EC3/DNV-sector spatial population damage.",
       "related_figures": [
         "Figure 7",
         "Figure 13",
         "Figure S37",
         "Figure 14"
       ],
-      "distinct_information": "Figure 13 quantifies the error of the alternative order. This diagram establishes the operations and distinguishes controller identity from severity.",
+      "distinct_information": "An explicit four-term decomposition explains the selection-order gap. A matched three-population example links the change in all-bolt controller to distinct competition and severity outputs.",
       "native_source_type": "PowerPoint",
       "artwork_files": [
+        {
+          "format": "pptx",
+          "path": "Figures/Main/Figure03.pptx"
+        },
         {
           "format": "pdf",
           "path": "Figures/Main/Figure03.pdf"
         },
         {
-          "format": "pptx",
-          "path": "Figures/Main/Figure03.pptx"
+          "format": "emf",
+          "path": "Figures/Main/Figure03.emf"
         }
       ],
       "source_files": [
@@ -183,22 +188,21 @@
         }
       ],
       "plot_data_paths": [
-        "Data and Code/Research_Assets/02_分析代码与数据/data/spectrum_distance_weights.csv",
-        "Data and Code/Research_Assets/03_来源与材料点包络/model_contract.csv",
-        "Data and Code/Research_Assets/04_方法与机制图/assets/source_tower_and_joint.pptx",
-        "Data and Code/Research_Assets/04_方法与机制图/publication_layouts.json"
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/fixed_point_contribution_matrix.csv",
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/spatial_population_example.csv",
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/plot_values.json"
       ],
       "reconstruction_code_paths": [
-        "Data and Code/Research_Assets/04_方法与机制图/build_publication_mechanisms.py",
-        "Data and Code/Research_Assets/04_方法与机制图/build_publication_method.py",
-        "Data and Code/Research_Assets/04_方法与机制图/create_publication_method.ps1",
-        "Data and Code/Research_Assets/04_方法与机制图/insert_native_publication_math.py",
-        "Data and Code/Research_Assets/04_方法与机制图/reopen_publication_method.ps1",
-        "Data and Code/Research_Assets/04_方法与机制图/verify_publication_methods.py"
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/build_figure3.py",
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/draw_figure3.ps1",
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/finalize_figure3.py",
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/export_figure3.ps1"
       ],
-      "data_generation_code_paths": [],
+      "data_generation_code_paths": [
+        "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/extract_candidates.py"
+      ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "Native Microsoft PowerPoint editing uses retained source objects, native charts with embedded workbooks and native Office equations. The numerical examples are reproduced by extract_candidates.py.",
       "caption_entry": "Figure 3"
     },
     {
@@ -421,7 +425,7 @@
         "c",
         "d"
       ],
-      "title": "Local damage amplification and the controlling fatigue envelope.",
+      "title": "Local damage amplification and the controlling fatigue envelope. Growth factors compare nominal main-bolt preload ratios 0.30 and 1.00 under matched resistance, exposure, response map and weld definition. The index C=ln(Db/Dw) uses Db=max(Dₘ,Dₛ), with positive values indicating bolt control.",
       "scientific_purpose": "Group competition changes through both response ratios and within-bolt-population selection.",
       "direct_evidence": "Across 42 paired weld definitions, the main-bolt growth is positive in every pair but the competition index change has 12 positive and 30 negative signs. Five group-sign changes occur.",
       "related_figures": [
@@ -529,7 +533,7 @@
         "c",
         "d"
       ],
-      "title": "Spatial information and competing engineering objectives.",
+      "title": "Spatial information and competing engineering objectives. The weak sectors centred at 45∘ and 225∘ have identical nominal main-bolt means and command histograms, with unchanged side-bolt commands. Rows 01–12 combine EC3, F1 and W3 bolt resistance with DNV or IIW weld assessment and sector search or fixed normal, denoted D-S, D-N, I-S and I-N.",
       "scientific_purpose": "A coarse nominal summary cannot preserve all spatial-preload decision targets.",
       "direct_evidence": "Twelve matched comparisons give competition-index deviations requiring lower error bounds of 0.3197 to 0.4405 for a common summary-only predictor. The main-damage multiplicative lower bound is 3.8873.",
       "related_figures": [
@@ -703,7 +707,7 @@
         "b",
         "c"
       ],
-      "title": "Joint dependence of fatigue control on resistance and assessment route.",
+      "title": "Separate structural redistribution from changes in the evaluation rule..",
       "scientific_purpose": "Resistance and mapping-route choices alter classified demand under comparable stated inputs.",
       "direct_evidence": "The matrix contains 126 related conditions. Eighty-four matched route/resistance contrasts have a maximum magnitude of 2.010884886 in the logged contrast.",
       "related_figures": [
@@ -952,7 +956,7 @@
         "b",
         "c"
       ],
-      "title": "Taking the material-point maximum does not commute with mixing exposures.",
+      "title": "Fixed-point accumulation and the error from mixing endpoint maxima. Weights follow the normalized convex family between source-count and equal-bin vectors, with source-count fraction λ.",
       "scientific_purpose": "Endpoint-controller shortcuts can miss interior material-point migration.",
       "direct_evidence": "Across 48 full-point families, 67 controller intervals include 16 switching families and 19 internal switches. The largest shortcut discrepancy is 49.7399926774 percent at lambda=0.9999481909037348.",
       "related_figures": [
@@ -1060,7 +1064,7 @@
         "d",
         "e"
       ],
-      "title": "Material-point migration can coexist with unchanged population control.",
+      "title": "Material-point migration with unchanged population control. The index C=ln(Db/Dw) uses Db=max(Dₘ,Dₛ).",
       "scientific_purpose": "Within-population migration does not imply between-population reversal.",
       "direct_evidence": "Thirty-six three-group families have 76 exact intervals, with 30 weld-controlled and 6 bolt-controlled families and no group reversal along the specified mixtures.",
       "related_figures": [
@@ -1168,7 +1172,7 @@
         "c",
         "d"
       ],
-      "title": "Three-group control margins and selective multiplicative perturbations.",
+      "title": "Three-group control margins under selective multiplicative perturbations. Main-bolt, side-bolt and weld damage maxima are Dₘ, Dₛ and Dw. Perturbed values satisfy D~g∈[(1-ε)Dg,(1+ε)Dg] for 0≤ε<1. The 126 evaluations combine three preload ratios, seven loading constructions, three bolt-resistance scenarios and two weld-direction definitions.",
       "scientific_purpose": "Classification sensitivity depends on which group is uncertain and on dependence structure.",
       "direct_evidence": "At 5 percent independent multiplicative bounds, 4 conditions are stably bolt controlled, 101 stably weld controlled and 21 unresolved. At 10 percent the counts are 4,98,24. Ten-percent independent/main/side/weld/shared perturbations give 24,1,20,21,0 unresolved cases.",
       "related_figures": [
@@ -1488,7 +1492,7 @@
         "b",
         "c"
       ],
-      "title": "Nonmonotonicity is resolved by the two actual preload-state changes.",
+      "title": "Nonmonotonic fatigue competition across three prescribed preload states. The competition index is C=ln(Db/Dw), with Db=max(Dₘ,Dₛ). Positive and negative values indicate bolt and weld control of the adopted damage criterion.",
       "scientific_purpose": "Discrete preload reductions need not produce a monotone competition-index change.",
       "direct_evidence": "The r=1 to 0.6 and r=0.6 to 0.3 contrasts can have opposite signs under the compared conditions.",
       "related_figures": [
@@ -1594,7 +1598,7 @@
         "c",
         "d"
       ],
-      "title": "Branch effects on competition differ from local damage effects.",
+      "title": "Branch effects on competition differ from local damage effects. Every row matches nominal preload, bolt resistance and weld-direction definition, while columns distinguish Counts, Equal and Extremes.",
       "scientific_purpose": "Branch mapping can affect component gains and competition differently.",
       "direct_evidence": "The maximum matched competition-index branch change is 0.0064600947, while component-level relative changes can be larger because of cancellation.",
       "related_figures": [
@@ -1700,7 +1704,7 @@
         "c",
         "d"
       ],
-      "title": "Penalty-contact work in a single-element benchmark.",
+      "title": "Penalty-contact work in a single-element benchmark. A 10×10×10 mm linear-elastic element in contact with a rigid plane was assessed in 48 completed Abaqus 2025 runs. The Young's modulus was 10⁶ MPa, Poisson's ratio was zero, and the friction coefficient was 0.3, with no stabilization. The design crossed four paths with three allowable elastic slip fractions and four time-increment grids. The paths used constant pressure and reversing displacement, variable pressure and reversing displacement, reversed pressure phase, and variable pressure with fixed nonzero tangential displacement.",
       "scientific_purpose": "A controlled sticking-contact coupon identifies a variable-stiffness contact-work contribution.",
       "direct_evidence": "Forty-eight closed single-element runs span four paths, three elastic fractions and four grids with zero ALLFD. The signed contact-work term follows the corresponding variable-stiffness integral.",
       "related_figures": [
@@ -1830,7 +1834,6 @@
       "data_generation_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS18/draw_S18_S21.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS18/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS18/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS18/verify_figure_exports.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS29/draw_batch_one.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS29/figure_common.py",
@@ -1967,8 +1970,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/reconstruct_svg_results.py"
       ],
       "data_generation_code_paths": [
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS05/build_Fig18_contact_sampling.py",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS05/compose_sampling_and_local_resolution.py"
+        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS05/build_Fig18_contact_sampling.py"
       ],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
@@ -1984,7 +1986,7 @@
         "c",
         "d"
       ],
-      "title": "Numerical sensitivity of pointwise fatigue damage and control.",
+      "title": "Numerical sensitivity of pointwise fatigue damage and control. Records comprise 347 automatic-control frames, 21 same-solution endpoints and 21 coarse-control endpoints.",
       "scientific_purpose": "Stable group control does not establish full-path pointwise accuracy.",
       "direct_evidence": "Full and endpoint-sampled group maxima agree, but one significant weld-point damage error is 5.1678 percent. In the coarse comparison, 2544/27798 significant main points and 21/21302 side points exceed the 5 percent damage budget.",
       "related_figures": [
@@ -2031,8 +2033,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/reconstruct_svg_results.py"
       ],
       "data_generation_code_paths": [
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS17/build_Fig19_increment_acceptance.py",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS17/compose_sampling_and_local_resolution.py"
+        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS17/build_Fig19_increment_acceptance.py"
       ],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
@@ -2181,7 +2182,7 @@
       "panel_labels": [
         "a"
       ],
-      "title": "Point-force work and dependence on the reference location.",
+      "title": "Endpoint point-force work under two load configurations.",
       "scientific_purpose": "A partial point-force work comparison is not a whole-system work identity.",
       "direct_evidence": "Three nodes 2041 to 2043 yield the signed Rev-minus-Pos point-force work subtotal for two constant-force configurations over the compared steps.",
       "related_figures": [
@@ -2240,7 +2241,7 @@
         "a",
         "b"
       ],
-      "title": "Spatial partition of saved flange-contact quantities.",
+      "title": "Spatial partition of saved flange-contact quantities. For the accepted installation state at Step 4, increment 11, (a) plots the recorded FLX addresses separated by the sign of X.",
       "scientific_purpose": "Whole-resultant agreement cannot uniquely identify local force application coordinates.",
       "direct_evidence": "Alternative regional coordinate assignments at installation 4/11 preserve all nine whole-moment components.",
       "related_figures": [
@@ -2358,7 +2359,6 @@
       "data_generation_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS21/draw_S18_S21.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS21/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS21/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS21/verify_figure_exports.py"
       ],
       "caption_path": "Figure_Captions.json",
@@ -2439,11 +2439,9 @@
       "data_generation_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS19/draw_S18_S21.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS19/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS19/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS19/verify_figure_exports.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS20/draw_S18_S21.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS20/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS20/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS20/verify_figure_exports.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS33/draw_batch_two.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS33/figure_common.py",
@@ -2525,11 +2523,9 @@
       "data_generation_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS22/draw_S22_S25.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS22/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS22/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS22/verify_figure_exports.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS23/draw_S22_S25.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS23/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS23/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS23/verify_figure_exports.py"
       ],
       "caption_path": "Figure_Captions.json",
@@ -2601,7 +2597,6 @@
       "data_generation_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS24/draw_S22_S25.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS24/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS24/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS24/verify_figure_exports.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS28/draw_batch_one.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS28/figure_common.py",
@@ -2623,7 +2618,7 @@
         "e",
         "f"
       ],
-      "title": "First-increment change of saved solid stresses under service loading.",
+      "title": "First-increment change of saved solid stresses under service loading. Components in (a–f) are S₁₁, S₂₂, S₃₃, S₁₂, S₁₃ and S₂₃ in the fixed assembly-global basis. The endpoints of each vertical segment are the minimum and maximum signed differences over the registered integration-point addresses of one solid instance. The two saved states belong to step 5, at increment 0 and the first accepted increment, in the geometrically nonlinear flange model with the 68×2 sampling configuration. Across six instances and 9,347 addresses, 56,037 of the 56,082 saved component values change. Two S₃₃ minima share the largest absolute change, 0.001114 MPa. The extrema may occur at different integration points. Instance labels 1–6 correspond to TZ0913-2, TZ0913-2-RAD-2, XG0913-1, XG0913-1-RAD-2, XG0913-1-RAD-2-1 and XG0913-1-RAD-2-RAD-2, respectively..",
       "scientific_purpose": "A continuation can alter many saved stress components even when individual changes are small.",
       "direct_evidence": "Across six solid instances and 9347 points, 56037 of 56082 compared components change at the first accepted step, with maximum magnitude 0.001114 MPa.",
       "related_figures": [
@@ -2677,7 +2672,6 @@
       "data_generation_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS25/draw_S22_S25.m",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS25/PaperFigure.m",
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS25/prepare_plot_data.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS25/verify_figure_exports.py"
       ],
       "caption_path": "Figure_Captions.json",
@@ -2885,9 +2879,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/reconstruct_svg_results.py"
       ],
-      "data_generation_code_paths": [
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS41/draw_presented_nodal_forces_and_load_words.py"
-      ],
+      "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
       "caption_entry": "Figure S22"
@@ -2985,7 +2977,7 @@
         "a",
         "b"
       ],
-      "title": "Conditional bolt–weld control when the same assumed capacity factors are shared across two DN63 cycles.",
+      "title": "Conditional cycle-to-cycle fatigue control under shared capacity factors.",
       "scientific_purpose": "Assumed capacity scatter can change a classified controller even when damage values are fixed.",
       "direct_evidence": "For the two DN63 cycles, 21 coefficients of variation and W3 resistance produce a maximum grid switch probability of 0.3549 percent at CV=0.025 for normal-weld to side-bolt classification.",
       "related_figures": [
@@ -3121,7 +3113,7 @@
         "c",
         "d"
       ],
-      "title": "Conditional fatigue-capacity sensitivity under assumed lognormal capacities.",
+      "title": "Conditional fatigue-capacity sensitivity under assumed lognormal capacities. Population capacity factors Rg have mean one and common coefficient of variation CV, with g∈{m,s,w} denoting main bolts, side bolts and welds. The finite-cycle damage values Dg are scaled by α, and η=αmaxgDg.",
       "scientific_purpose": "Capacity competition, threshold exceedance and event dependence are separate probability questions.",
       "direct_evidence": "With mean-one lognormal capacities, changing alpha scales U_g=alpha D_g/R_g while leaving the controller probabilities invariant. Exceedance probability and dependence bounds change with the scale and assumed correlation.",
       "related_figures": [
@@ -3523,7 +3515,7 @@
         "c",
         "d"
       ],
-      "title": "Comparison of two independently solved records for the registered load cell [51,2].",
+      "title": "Local refinement comparison for load cell [51,2].",
       "scientific_purpose": "A particular local refinement comparison passes its stated response budgets.",
       "direct_evidence": "For [51,2], 167 versus 325 accepted states yield 2778 numerical entries and 94 undefined entries. Maximum range and damage budget ratios are 3.5290e-5 and 3.2821e-4.",
       "related_figures": [
@@ -3638,9 +3630,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/reconstruct_svg_results.py"
       ],
-      "data_generation_code_paths": [
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS44/draw_presented_nodal_forces_and_load_words.py"
-      ],
+      "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
       "caption_entry": "Figure S33"
@@ -3793,7 +3783,7 @@
         "b",
         "c"
       ],
-      "title": "Weld assessment changes the classification without changing structural response.",
+      "title": "Weld assessment changes the classification without changing structural response. The competition index is C=ln(Db/Dw), with Db=max(Dₘ,Dₛ). Positive and negative values indicate bolt and weld control of the adopted damage criterion.",
       "scientific_purpose": "Weld assessment direction can reverse the classified controller without a new mechanical solution.",
       "direct_evidence": "Among 63 sector-to-normal comparisons, 43 remain weld controlled, 18 change from weld to bolt and 2 remain bolt controlled, with no bolt-to-weld change.",
       "related_figures": [
@@ -3902,7 +3892,7 @@
         "c",
         "d"
       ],
-      "title": "Weight concentration and the distance to material-point migration.",
+      "title": "Weight concentration and the distance to material-point migration. Normalized source-count and equal-bin vectors are wsrc and weq. Their convex mixture is w(λ)=λwsrc+(1-λ)weq.",
       "scientific_purpose": "Small moves along a specified weight path can select a different material point.",
       "direct_evidence": "The endpoint source-weight distance is 0.7940060717740633 in total variation. Internal-switch distances range from 2.919886e-6 to 0.02423460.",
       "related_figures": [
@@ -4010,7 +4000,7 @@
         "d",
         "e"
       ],
-      "title": "Saved response components and section forces over four service steps.",
+      "title": "Saved response components and section forces over four service steps. ON and NO denote updated and fixed geometry, respectively.",
       "scientific_purpose": "An independently paired geometric branch changes saved responses despite matched applied-load evidence.",
       "direct_evidence": "Each branch has 264 accepted keys. Saved ODB component differences are nonzero, and the FIL-based global section-force difference reaches +109.5462 N in Y at 6/86.",
       "related_figures": [

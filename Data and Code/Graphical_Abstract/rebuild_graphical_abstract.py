@@ -1,4 +1,3 @@
-"""Rebuild the editable graphical abstract through Microsoft PowerPoint."""
 from pathlib import Path
 import argparse,hashlib,json,os,subprocess,sys,shutil
 from PIL import Image
@@ -18,7 +17,7 @@ def main():
     if out==source or source in out.parents:raise ValueError('Choose an output directory outside the article package')
     if out.exists():raise FileExistsError('Choose a new output directory')
     out.mkdir(parents=True);work=out/'working';work.mkdir()
-    if not (source/'Figures/Main/Figure01.pptx').is_file():raise FileNotFoundError('The native Figure 1 source is required')
+    if not (source/'Data and Code/Research_Assets/04_方法与机制图/Figure01_Method.pptx').is_file():raise FileNotFoundError('The native Figure 1 source is required')
     run(sys.executable,here/'prepare_graphical_abstract.py','--package-root',source,'--work-directory',work)
     run(args.powershell,'-NoProfile','-ExecutionPolicy','Bypass','-File',here/'draw_graphical_abstract.ps1','-PackageRoot',source,'-WorkDirectory',work,'-OutputDirectory',out)
     run(sys.executable,here/'restore_chart_workbook_precision.py','--pptx',out/'Graphical_Abstract.pptx','--csv',here/'spatial_comparison.csv','--receipt',work/'chart_precision.json')

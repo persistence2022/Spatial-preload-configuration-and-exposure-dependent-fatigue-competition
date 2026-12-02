@@ -10,10 +10,10 @@ The package contains the numerical analyses, full-precision scientific records a
 | `baseline_tools` | Numerical source manifest, isolated execution launcher and result comparison program |
 | `Numerical_Tables` | Complete companion tables, fatigue parameters and five finite-element input decks |
 | `Baseline_Data` | Scientific source records associated with the data identifiers in `../Data_Index.json` |
-| `../Figures/Main` | The 15 numbered main figures |
-| `../Figures/Supplementary` | The 38 numbered supplementary figures |
+| `../Figures/Main` | Generated publication exports for the 15 main figures |
+| `../Figures/Supplementary` | Generated publication exports for the 38 supplementary figures |
 
-Keep the directory names and their relative arrangement intact when extracting or moving the package. Native source filenames identify the computational assets. Publication numbers are provided by the register.
+Keep the directory names and their relative arrangement intact when extracting or moving the package. Native source filenames identify the computational assets. Publication numbers are provided by the register. The repository supplies the reconstruction sources within `Data and Code`. The root `Figures` directories and graphical-abstract exports are generated outputs. The `artwork_files` paths in `Figure_Register.json` specify these export destinations, while `source_files` identifies the supplied reconstruction assets.
 
 ## Software and numerical entry
 
@@ -87,7 +87,7 @@ The PDF exports contain vector graphics. EMF exports retain editable drawing rec
 
 `Numerical_Tables/Finite_element_inputs.zip` contains three uniform-preload and two spatial-preload input decks. The uniform cases contain four installation and 30 service steps. Each spatial case contains four installation and four service steps. The archive manifest supplies member sizes, hashes, step cards and keyword counts. The five decks contain their text model definitions without external include-file dependencies.
 
-The local data are sufficient for the documented numerical reproduction and for editing the supplied native figures. The source-generation programs and editable native graphics use the supplied scientific records. Logical source identifiers preserve the identity of the original extractions. Repeating an original Abaqus database extraction requires the corresponding solver database. The compact package does not contain the multi-terabyte solver archive.
+The supplied data support the numerical entry points and saved-record figure reconstructions described in this guide. Editable native graphics retain the plotted arrays and structural objects. Logical source identifiers preserve the identity of the original extractions. Repeating an original Abaqus database extraction requires the corresponding solver database and its extraction environment. The compact package does not contain the multi-terabyte solver archive. The numerical launcher evaluates the supplied saved records without opening an original ODB or submitting a new solution.
 
 A new solution of the input decks requires a compatible licensed Abaqus installation and a separate resource assessment. The numerical launcher and vector finalizer operate on the supplied saved records.
 
@@ -112,3 +112,11 @@ The `Validation_Domains` module reproduces the finite-block competition interval
 The MATLAB and figure-export Python executables are supplied to the numerical launcher. PowerPoint is discovered from the local Windows Program Files directory. If Office uses a different installation layout, set `MML2OMML_XSL` to its `MML2OMML.XSL` file when rebuilding native mathematical objects. Optional browser-based SVG utilities accept `CHROME_EXECUTABLE`. Windows font lookup uses `WINDIR` rather than a user-specific path.
 
 The supported numerical source contract contains 263 files. Full-precision data and the expected numerical result tables are included in that contract. Independent output checks are generated in the selected reproduction directory.
+
+## Methodology and graphical-abstract source compositions
+
+The complete methodology figure uses the actual PowerPoint scripts and source geometry in `Research_Assets/04_方法与机制图/Methodology_Source`. Follow its README to reconstruct the native editable slide and export PDF and EMF. Its numerical labels and conceptual relations use the supplied scientific records.
+
+The graphical abstract uses `Graphical_Abstract/Artwork_Source`. Its README describes the source CSV files, native chart workbooks and actual PowerPoint reconstruction sequence. Use these source packages for the delivered Figure 1 and graphical abstract. Other numerical and figure-generation entries retain their documented roles.
+
+For Figure 3, follow `Research_Assets/04_方法与机制图/Fatigue_Framework_Source/README.md`. The provided exact contribution and population examples retain the scientific input precision.
