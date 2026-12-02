@@ -1,0 +1,111 @@
+{
+  "job": "kk_r060_spatial000_monotone0125_full_r2",
+  "output_stem": "kk_r060_spatial000_monotone0125_full_r2",
+  "extraction_complete": true,
+  "solver_complete": true,
+  "checkpoint_only": false,
+  "odb_status": "JOB_STATUS_COMPLETED_SUCCESSFULLY",
+  "completed_steps": [
+    "Step-1",
+    "Step-2",
+    "Step-3",
+    "Step-4",
+    "ML001_P05",
+    "ML002_M05",
+    "ML003_P05",
+    "ML004_P00"
+  ],
+  "finished_local_time": "2026-10-30T06:21:10",
+  "artifacts": [
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_beam_section_raw.csv",
+      "bytes": 245157961,
+      "sha256": "a68566525f52c4081dc03ae472e1f65fb8bb2efa41dcff99116723c52b7294e3"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_beam_signed_harmonics.csv",
+      "bytes": 107183453,
+      "sha256": "a4f6b375e9ec938becef674243a5c176baf0723f3525d7897bede45c9ca7ebde"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_beam_reduction_validation.json",
+      "bytes": 863,
+      "sha256": "70e1344bedaf8135d2fbb2867cbb1742b412023fc33f070f0297d1834fe8e8c9"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_contact_summary.csv",
+      "bytes": 5109085,
+      "sha256": "0e7b319735d0ea8d806ad831473f6de8856fab46a698fb9ac8c3d32b990f3a30"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_flange_contact_nodes.csv",
+      "bytes": 2331682372,
+      "sha256": "d4f89cdf5402063e4570aaab38beaeb38e1a3d85c4d7537b9d6e402291bc0afe"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_flange_contact_mechanics.csv",
+      "bytes": 146142,
+      "sha256": "afb2df1c56db129346f98ca49b8bfd9213e90dd914362146947e6b30e564ec9f"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_flange_contact_force_nodes.csv",
+      "bytes": 1108637406,
+      "sha256": "e33e10c337b746cef6a53661d9ff53f67713030c8f3635afbd55d968afb0f1de"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_global_summary.csv",
+      "bytes": 41264,
+      "sha256": "bf4379ac6c0b544f581c20c9f5e489412447d852238e9d22ef5da22391215f9b"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_reference_point_response.csv",
+      "bytes": 731842,
+      "sha256": "82ec5834c6e444dd46f9c2cd4e4a3f5f4945e6dcb4d4662b20e336cd100bec65"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_odb_manifest.json",
+      "bytes": 1229329,
+      "sha256": "d26a70e4eae48b6efe4f6fb3ec724360f8e64ad8603e09a927635264cf98d491"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_registered_weld_original_paths.csv",
+      "bytes": 138752464,
+      "sha256": "e57ba62a6005f363840b0c304b5cdc4b05d6b5273336774fa78239f2f71a27c2"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_registered_weld_surface_samples.csv",
+      "bytes": 1047824101,
+      "sha256": "7fb1e3d057f7beb460ed9c7537bba630d7173ef561e2be071a952a0749f9fd93"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_registered_weld_hotspot_tensors.csv",
+      "bytes": 684476910,
+      "sha256": "753fdb85f4dfe5759d97b161af7bfb489e616e9d2ee8824197eb928486f831f8"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_registered_weld_validation.json",
+      "bytes": 29958,
+      "sha256": "0c17964e8ba8fedd446fb5f86b90038a4ef6deee3d0e090cdd0fbb63f0e5767a"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_increment_resolved_step_map.csv",
+      "bytes": 64206,
+      "sha256": "0bb5a839a2418ef055bbceae09401d1faa128d981a23ec2166d1369897149d66"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_increment_resolved_work_response.csv",
+      "bytes": 51442,
+      "sha256": "9df73f9809e89889f274ad081df56fa72aaa3cfde26ef7112b67f1fb10c16328"
+    },
+    {
+      "path": "kk_r060_spatial000_monotone0125_full_r2_increment_resolved_validation.json",
+      "bytes": 1274,
+      "sha256": "5204dec0e77159f0c6feb391acb2d9af094e531034820222dd87a35240e317ce"
+    }
+  ],
+  "extraction_frame_mode": "all_saved_noninitial_frames",
+  "input_sha256": "efc81e4dd19387092e2be982676d77cc77d58a75c0d8f6b516bd909ccfe41d6c",
+  "native_increment_inventory": true,
+  "stage3_reader_definition": "C3D8R single-IP complete-adjacency registered writer; native contribution and full35-state CSV equality verified; duplicate legacy30 writer disabled",
+  "extraction_script_sha256": "92db28d16eb65bed30b3ed4efb392afcd172fbd441f717ee13ff08d317c462f4"
+}

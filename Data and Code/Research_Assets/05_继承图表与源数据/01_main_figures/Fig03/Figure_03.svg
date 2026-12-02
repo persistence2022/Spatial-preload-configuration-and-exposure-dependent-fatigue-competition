@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="125mm" viewBox="0 0 510.236 354.331">
+<rect width="100%" height="100%" fill="white"/>
+<defs>
+<marker id="arr05755C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#05755C"/></marker>
+<marker id="arr697980" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#697980"/></marker>
+<marker id="arrD15714" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D15714"/></marker>
+<marker id="arr0059A3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0059A3"/></marker>
+<marker id="arrD6E0E5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D6E0E5"/></marker>
+</defs>
+<text id="panel_a" x="10" y="17.366" text-anchor="start" font-family="Times New Roman" font-size="10.2" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="10.2" baseline-shift="baseline" fill="#25343C">(a)</tspan>
+</text>
+<rect id="assembly_command_box" x="30" y="12" width="88" height="30" rx="3" fill="#F1F7FC" stroke="#0059A3" stroke-width="0.65"/>
+<text id="assembly_command_text" x="74.0" y="29.772" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">Preload </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">r</tspan>
+</text>
+<rect id="prescribed_load_box" x="151" y="12" width="88" height="30" rx="3" fill="#F5F7F8" stroke="#25343C" stroke-width="0.65"/>
+<text id="prescribed_load_text" x="195.0" y="24.984" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#25343C">Prescribed load</tspan>
+</text>
+<text id="prescribed_load_text" x="195.0" y="34.56" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#25343C"></tspan>
+<tspan font-style="italic" font-weight="bold" font-size="8.4" baseline-shift="baseline" fill="#25343C">F</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#25343C">, </tspan>
+<tspan font-style="italic" font-weight="bold" font-size="8.4" baseline-shift="baseline" fill="#25343C">M</tspan>
+</text>
+<line id="assembly_to_contact" x1="74" y1="42" x2="74" y2="65" stroke="#0059A3" stroke-width="0.8" marker-end="url(#arr0059A3)"/>
+<line id="load_to_motion" x1="195" y1="42" x2="195" y2="65" stroke="#697980" stroke-width="0.8" marker-end="url(#arr697980)"/>
+<rect id="contact_state_box" x="30" y="65" width="88" height="35" rx="3" fill="#FFF6F0" stroke="#D15714" stroke-width="0.65"/>
+<text id="contact_state_text" x="74.0" y="80.48400000000001" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#D15714">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#D15714">Contact state</tspan>
+</text>
+<text id="contact_state_text" x="74.0" y="90.06" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#D15714">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#D15714">opening / compression</tspan>
+</text>
+<rect id="joint_compatibility_box" x="151" y="65" width="88" height="35" rx="3" fill="#F5F7F8" stroke="#25343C" stroke-width="0.65"/>
+<text id="joint_compatibility_text" x="195.0" y="80.48400000000001" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#25343C">Compatible</tspan>
+</text>
+<text id="joint_compatibility_text" x="195.0" y="90.06" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#25343C">joint motion</tspan>
+</text>
+<line id="contact_motion_relation" x1="118" y1="82" x2="151" y2="82" stroke="#D15714" stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#arrD15714)"/>
+<line id="contact_to_transfer" x1="74" y1="100" x2="104" y2="121" stroke="#D15714" stroke-width="0.8" marker-end="url(#arrD15714)"/>
+<line id="motion_to_transfer" x1="195" y1="100" x2="165" y2="121" stroke="#697980" stroke-width="0.8" marker-end="url(#arr697980)"/>
+<rect id="redistribution_box" x="57" y="121" width="156" height="31" rx="3" fill="#EEF3F6" stroke="#25343C" stroke-width="0.65"/>
+<text id="redistribution_text" x="135.0" y="134.48399999999998" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#25343C">Directional force and</tspan>
+</text>
+<text id="redistribution_text" x="135.0" y="144.05999999999997" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#25343C">moment redistribution</tspan>
+</text>
+<text id="panel_b" x="261" y="17.366" text-anchor="start" font-family="Times New Roman" font-size="10.2" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="10.2" baseline-shift="baseline" fill="#25343C">(b)</tspan>
+</text>
+<rect id="bolt_route_box" x="280" y="12" width="101" height="25" rx="3" fill="#F1F7FC" stroke="#0059A3" stroke-width="0.65"/>
+<text id="bolt_route_text" x="330.5" y="27.272" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">Main</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3"> / </tspan>
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#616E75">side bolts</tspan>
+</text>
+<rect id="weld_route_box" x="395" y="12" width="101" height="25" rx="3" fill="#F0F8F5" stroke="#05755C" stroke-width="0.65"/>
+<text id="weld_route_text" x="445.5" y="27.272" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#05755C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#05755C">Weld toes</tspan>
+</text>
+<text id="bolt_fibre" x="331.0" y="50.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#25343C">Fixed material fibre</tspan>
+</text>
+<text id="weld_hotspot" x="445.5" y="50.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#25343C">Registered hot spot</tspan>
+</text>
+<text id="bolt_stress" x="330.5" y="69.036" text-anchor="middle" font-family="Times New Roman" font-size="9.2" fill="#0059A3">
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3">σ</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3">(</tspan>
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3">t</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3">) = </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3">σ</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#0059A3">N</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3"> + </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3">σ</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#0059A3">B</tspan>
+</text>
+<text id="weld_stress" x="445.5" y="69.036" text-anchor="middle" font-family="Times New Roman" font-size="9.2" fill="#05755C">
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#05755C">σ</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#05755C">hs</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#05755C">(</tspan>
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#05755C">t</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#05755C">)</tspan>
+</text>
+<line id="bolt_stress_to_curve" x1="330" y1="76" x2="330" y2="86" stroke="#0059A3" stroke-width="0.8" marker-end="url(#arr0059A3)"/>
+<line id="weld_stress_to_curve" x1="445" y1="76" x2="445" y2="86" stroke="#05755C" stroke-width="0.8" marker-end="url(#arr05755C)"/>
+<rect id="bolt_sn_box" x="280" y="86" width="101" height="27" rx="3" fill="#F1F7FC" stroke="#0059A3" stroke-width="0.65"/>
+<text id="bolt_sn_text" x="330.5" y="102.272" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">Rainflow + bolt S–N</tspan>
+</text>
+<rect id="weld_sn_box" x="395" y="86" width="101" height="27" rx="3" fill="#F0F8F5" stroke="#05755C" stroke-width="0.65"/>
+<text id="weld_sn_text" x="445.5" y="102.272" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#05755C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#05755C">Rainflow + weld S–N</tspan>
+</text>
+<line id="bolt_curve_to_damage" x1="330" y1="113" x2="330" y2="123" stroke="#0059A3" stroke-width="0.8" marker-end="url(#arr0059A3)"/>
+<line id="weld_curve_to_damage" x1="445" y1="113" x2="445" y2="123" stroke="#05755C" stroke-width="0.8" marker-end="url(#arr05755C)"/>
+<text id="bolt_damage" x="330.5" y="135.272" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">Pointwise </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">D</tspan>
+<tspan font-style="italic" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#0059A3">i</tspan>
+</text>
+<text id="weld_damage" x="445.5" y="135.272" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#05755C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#05755C">Pointwise </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#05755C">D</tspan>
+<tspan font-style="italic" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#05755C">i</tspan>
+</text>
+<text id="bolt_max" x="331.0" y="157.772" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">Group max </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">D</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#0059A3">m</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">, </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#0059A3">D</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#0059A3">s</tspan>
+</text>
+<text id="weld_max" x="444.5" y="157.772" text-anchor="middle" font-family="Times New Roman" font-size="8.4" fill="#05755C">
+<tspan font-style="normal" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#05755C">Group max </tspan>
+<tspan font-style="italic" font-weight="normal" font-size="8.4" baseline-shift="baseline" fill="#05755C">D</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#05755C">w</tspan>
+</text>
+<line id="panel_divider" x1="12" y1="183" x2="498" y2="183" stroke="#D6E0E5" stroke-width="0.6"/>
+<text id="panel_c" x="10" y="200.366" text-anchor="start" font-family="Times New Roman" font-size="10.2" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="10.2" baseline-shift="baseline" fill="#25343C">(c)</tspan>
+</text>
+<text id="rank_scope" x="31" y="201.305" text-anchor="start" font-family="Times New Roman" font-size="8.5" fill="#25343C">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#25343C">Damage rank (1 = largest)</tspan>
+</text>
+<text id="state_1.00" x="100.5" y="224.536" text-anchor="middle" font-family="Times New Roman" font-size="9.2" fill="#25343C">
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#25343C">r</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#25343C"> = 1.00</tspan>
+</text>
+<rect id="rank_1.00_0" x="37" y="235" width="127" height="19" rx="3" fill="#05755C" stroke="#05755C" stroke-width="0.85"/>
+<text id="rank_text_1.00_0" x="106.0" y="247.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#FFFFFF">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#FFFFFF">Weld</tspan>
+</text>
+<text id="rank_number_1.00_0" x="46.5" y="247.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#FFFFFF">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#FFFFFF">1</tspan>
+</text>
+<rect id="rank_1.00_1" x="37" y="258" width="127" height="19" rx="3" fill="#FFFFFF" stroke="#616E75" stroke-width="0.85"/>
+<text id="rank_text_1.00_1" x="106.0" y="270.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#616E75">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#616E75">Side bolts</tspan>
+</text>
+<text id="rank_number_1.00_1" x="46.5" y="270.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#616E75">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#616E75">2</tspan>
+</text>
+<rect id="rank_1.00_2" x="37" y="281" width="127" height="19" rx="3" fill="#FFFFFF" stroke="#0059A3" stroke-width="0.85"/>
+<text id="rank_text_1.00_2" x="106.0" y="293.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#0059A3">Main bolts</tspan>
+</text>
+<text id="rank_number_1.00_2" x="46.5" y="293.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#0059A3">3</tspan>
+</text>
+<text id="state_0.60" x="259.5" y="224.536" text-anchor="middle" font-family="Times New Roman" font-size="9.2" fill="#25343C">
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#25343C">r</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#25343C"> = 0.60</tspan>
+</text>
+<rect id="rank_0.60_0" x="196" y="235" width="127" height="19" rx="3" fill="#05755C" stroke="#05755C" stroke-width="0.85"/>
+<text id="rank_text_0.60_0" x="265.0" y="247.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#FFFFFF">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#FFFFFF">Weld</tspan>
+</text>
+<text id="rank_number_0.60_0" x="205.5" y="247.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#FFFFFF">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#FFFFFF">1</tspan>
+</text>
+<rect id="rank_0.60_1" x="196" y="258" width="127" height="19" rx="3" fill="#FFFFFF" stroke="#616E75" stroke-width="0.85"/>
+<text id="rank_text_0.60_1" x="265.0" y="270.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#616E75">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#616E75">Side bolts</tspan>
+</text>
+<text id="rank_number_0.60_1" x="205.5" y="270.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#616E75">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#616E75">2</tspan>
+</text>
+<rect id="rank_0.60_2" x="196" y="281" width="127" height="19" rx="3" fill="#FFFFFF" stroke="#0059A3" stroke-width="0.85"/>
+<text id="rank_text_0.60_2" x="265.0" y="293.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#0059A3">Main bolts</tspan>
+</text>
+<text id="rank_number_0.60_2" x="205.5" y="293.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#0059A3">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#0059A3">3</tspan>
+</text>
+<text id="state_0.30" x="418.5" y="224.536" text-anchor="middle" font-family="Times New Roman" font-size="9.2" fill="#25343C">
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#25343C">r</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#25343C"> = 0.30</tspan>
+</text>
+<rect id="rank_0.30_0" x="355" y="235" width="127" height="19" rx="3" fill="#0059A3" stroke="#0059A3" stroke-width="0.85"/>
+<text id="rank_text_0.30_0" x="424.0" y="247.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#FFFFFF">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#FFFFFF">Main bolts</tspan>
+</text>
+<text id="rank_number_0.30_0" x="364.5" y="247.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#FFFFFF">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#FFFFFF">1</tspan>
+</text>
+<rect id="rank_0.30_1" x="355" y="258" width="127" height="19" rx="3" fill="#FFFFFF" stroke="#05755C" stroke-width="0.85"/>
+<text id="rank_text_0.30_1" x="424.0" y="270.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#05755C">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#05755C">Weld</tspan>
+</text>
+<text id="rank_number_0.30_1" x="364.5" y="270.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#05755C">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#05755C">2</tspan>
+</text>
+<rect id="rank_0.30_2" x="355" y="281" width="127" height="19" rx="3" fill="#FFFFFF" stroke="#616E75" stroke-width="0.85"/>
+<text id="rank_text_0.30_2" x="424.0" y="293.305" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#616E75">
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#616E75">Side bolts</tspan>
+</text>
+<text id="rank_number_0.30_2" x="364.5" y="293.173" text-anchor="middle" font-family="Times New Roman" font-size="8.1" fill="#616E75">
+<tspan font-style="normal" font-weight="normal" font-size="8.1" baseline-shift="baseline" fill="#616E75">3</tspan>
+</text>
+<rect id="gain_background" x="30" y="313" width="467" height="28" rx="3" fill="#F4F7F9" stroke="#E1E8EC" stroke-width="0.6"/>
+<text id="gain_change" x="93.5" y="328.805" text-anchor="middle" font-family="Times New Roman" font-size="8.5" fill="#25343C">
+<tspan font-style="italic" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#25343C">r</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="8.5" baseline-shift="baseline" fill="#25343C">: 1.00 → 0.30</tspan>
+</text>
+<text id="main_gain" x="236.5" y="329.036" text-anchor="middle" font-family="Times New Roman" font-size="9.2" fill="#0059A3">
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3">D</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#0059A3">m</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#0059A3"> × 340.86</tspan>
+</text>
+<text id="weld_gain" x="407.5" y="329.036" text-anchor="middle" font-family="Times New Roman" font-size="9.2" fill="#05755C">
+<tspan font-style="italic" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#05755C">D</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="6.0" baseline-shift="sub" fill="#05755C">w</tspan>
+<tspan font-style="normal" font-weight="normal" font-size="9.2" baseline-shift="baseline" fill="#05755C"> × 1.44755</tspan>
+</text>
+</svg>

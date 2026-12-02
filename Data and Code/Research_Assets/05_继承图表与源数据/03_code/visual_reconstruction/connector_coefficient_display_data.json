@@ -1,0 +1,51 @@
+{
+  "source": "05_\u7ee7\u627f\u56fe\u8868\u4e0e\u6e90\u6570\u636e\\02_source_data\\FigS29\\source_data\\S29_local_spring_identification_plot_data.csv",
+  "source_sha256": "343a280268cf90ad3458f2fc78eedd27027da638b55b8f9ba93c272a50c6a5ee",
+  "rows": [
+    {
+      "label": "Ground A",
+      "lo": -0.010002,
+      "hi": 0.02,
+      "alternative": -18.75,
+      "exact": {
+        "spring": "Ground A",
+        "nominal_N_per_mm": "2",
+        "direct_min_exact": "49994999/25000000",
+        "direct_max_exact": "5001/2500",
+        "proxy_min_exact": "49994999/25000000",
+        "proxy_max_exact": "5001/2500",
+        "global_only_alternative_exact": "13/8"
+      }
+    },
+    {
+      "label": "Ground B",
+      "lo": -0.012801919918067712,
+      "hi": 0.006400640040964097,
+      "alternative": 12.0,
+      "exact": {
+        "spring": "Ground B",
+        "nominal_N_per_mm": "5",
+        "direct_min_exact": "781149990/156250001",
+        "direct_max_exact": "781300000/156249999",
+        "proxy_min_exact": "781149990/156250001",
+        "proxy_max_exact": "781300000/156249999",
+        "global_only_alternative_exact": "28/5"
+      }
+    },
+    {
+      "label": "Cross spring",
+      "lo": -0.03556017739846922,
+      "hi": 0.017778844634085453,
+      "alternative": 33.333333333333336,
+      "exact": {
+        "spring": "Cross spring",
+        "nominal_N_per_mm": "3",
+        "direct_min_exact": "281149990/93750001",
+        "direct_max_exact": "281300000/93749999",
+        "proxy_min_exact": "281149990/93750001",
+        "proxy_max_exact": "281300000/93749999",
+        "global_only_alternative_exact": "4"
+      }
+    }
+  ]
+}

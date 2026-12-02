@@ -1,0 +1,266 @@
+[
+  {
+    "reference": "kk_r100_service",
+    "candidate": "kk_r060",
+    "different_lines": 25,
+    "differences": [
+      {
+        "line": 2,
+        "reference": "** Job name: kk_r100_service Model name: kk_r100_service",
+        "candidate": "** Job name: kk_r060 Model name: kk_r060"
+      },
+      {
+        "line": 395993,
+        "reference": "_Load-BOLT-1_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-1_blrn_, 1, 558600."
+      },
+      {
+        "line": 395996,
+        "reference": "_Load-BOLT-2_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-2_blrn_, 1, 558600."
+      },
+      {
+        "line": 395999,
+        "reference": "_Load-BOLT-3_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-3_blrn_, 1, 558600."
+      },
+      {
+        "line": 396002,
+        "reference": "_Load-BOLT-4_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-4_blrn_, 1, 558600."
+      },
+      {
+        "line": 396005,
+        "reference": "_Load-BOLT-5_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-5_blrn_, 1, 558600."
+      },
+      {
+        "line": 396008,
+        "reference": "_Load-BOLT-6_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-6_blrn_, 1, 558600."
+      },
+      {
+        "line": 396011,
+        "reference": "_Load-BOLT-7_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-7_blrn_, 1, 558600."
+      },
+      {
+        "line": 396014,
+        "reference": "_Load-BOLT-8_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-8_blrn_, 1, 558600."
+      },
+      {
+        "line": 396017,
+        "reference": "_Load-BOLT-9_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-9_blrn_, 1, 558600."
+      },
+      {
+        "line": 396020,
+        "reference": "_Load-BOLT-10_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-10_blrn_, 1, 558600."
+      },
+      {
+        "line": 396023,
+        "reference": "_Load-BOLT-11_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-11_blrn_, 1, 558600."
+      },
+      {
+        "line": 396026,
+        "reference": "_Load-BOLT-12_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-12_blrn_, 1, 558600."
+      },
+      {
+        "line": 396029,
+        "reference": "_Load-BOLT-13_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-13_blrn_, 1, 558600."
+      },
+      {
+        "line": 396032,
+        "reference": "_Load-BOLT-14_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-14_blrn_, 1, 558600."
+      },
+      {
+        "line": 396035,
+        "reference": "_Load-BOLT-15_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-15_blrn_, 1, 558600."
+      },
+      {
+        "line": 396038,
+        "reference": "_Load-BOLT-16_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-16_blrn_, 1, 558600."
+      },
+      {
+        "line": 396041,
+        "reference": "_Load-BOLT-17_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-17_blrn_, 1, 558600."
+      },
+      {
+        "line": 396044,
+        "reference": "_Load-BOLT-18_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-18_blrn_, 1, 558600."
+      },
+      {
+        "line": 396047,
+        "reference": "_Load-BOLT-19_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-19_blrn_, 1, 558600."
+      },
+      {
+        "line": 396050,
+        "reference": "_Load-BOLT-20_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-20_blrn_, 1, 558600."
+      },
+      {
+        "line": 396053,
+        "reference": "_Load-BOLT-21_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-21_blrn_, 1, 558600."
+      },
+      {
+        "line": 396056,
+        "reference": "_Load-BOLT-22_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-22_blrn_, 1, 558600."
+      },
+      {
+        "line": 396059,
+        "reference": "_Load-BOLT-23_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-23_blrn_, 1, 558600."
+      },
+      {
+        "line": 396062,
+        "reference": "_Load-BOLT-24_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-24_blrn_, 1, 558600."
+      }
+    ]
+  },
+  {
+    "reference": "kk_r100_service",
+    "candidate": "kk_r030",
+    "different_lines": 25,
+    "differences": [
+      {
+        "line": 2,
+        "reference": "** Job name: kk_r100_service Model name: kk_r100_service",
+        "candidate": "** Job name: kk_r030 Model name: kk_r030"
+      },
+      {
+        "line": 395993,
+        "reference": "_Load-BOLT-1_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-1_blrn_, 1, 279300."
+      },
+      {
+        "line": 395996,
+        "reference": "_Load-BOLT-2_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-2_blrn_, 1, 279300."
+      },
+      {
+        "line": 395999,
+        "reference": "_Load-BOLT-3_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-3_blrn_, 1, 279300."
+      },
+      {
+        "line": 396002,
+        "reference": "_Load-BOLT-4_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-4_blrn_, 1, 279300."
+      },
+      {
+        "line": 396005,
+        "reference": "_Load-BOLT-5_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-5_blrn_, 1, 279300."
+      },
+      {
+        "line": 396008,
+        "reference": "_Load-BOLT-6_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-6_blrn_, 1, 279300."
+      },
+      {
+        "line": 396011,
+        "reference": "_Load-BOLT-7_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-7_blrn_, 1, 279300."
+      },
+      {
+        "line": 396014,
+        "reference": "_Load-BOLT-8_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-8_blrn_, 1, 279300."
+      },
+      {
+        "line": 396017,
+        "reference": "_Load-BOLT-9_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-9_blrn_, 1, 279300."
+      },
+      {
+        "line": 396020,
+        "reference": "_Load-BOLT-10_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-10_blrn_, 1, 279300."
+      },
+      {
+        "line": 396023,
+        "reference": "_Load-BOLT-11_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-11_blrn_, 1, 279300."
+      },
+      {
+        "line": 396026,
+        "reference": "_Load-BOLT-12_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-12_blrn_, 1, 279300."
+      },
+      {
+        "line": 396029,
+        "reference": "_Load-BOLT-13_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-13_blrn_, 1, 279300."
+      },
+      {
+        "line": 396032,
+        "reference": "_Load-BOLT-14_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-14_blrn_, 1, 279300."
+      },
+      {
+        "line": 396035,
+        "reference": "_Load-BOLT-15_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-15_blrn_, 1, 279300."
+      },
+      {
+        "line": 396038,
+        "reference": "_Load-BOLT-16_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-16_blrn_, 1, 279300."
+      },
+      {
+        "line": 396041,
+        "reference": "_Load-BOLT-17_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-17_blrn_, 1, 279300."
+      },
+      {
+        "line": 396044,
+        "reference": "_Load-BOLT-18_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-18_blrn_, 1, 279300."
+      },
+      {
+        "line": 396047,
+        "reference": "_Load-BOLT-19_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-19_blrn_, 1, 279300."
+      },
+      {
+        "line": 396050,
+        "reference": "_Load-BOLT-20_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-20_blrn_, 1, 279300."
+      },
+      {
+        "line": 396053,
+        "reference": "_Load-BOLT-21_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-21_blrn_, 1, 279300."
+      },
+      {
+        "line": 396056,
+        "reference": "_Load-BOLT-22_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-22_blrn_, 1, 279300."
+      },
+      {
+        "line": 396059,
+        "reference": "_Load-BOLT-23_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-23_blrn_, 1, 279300."
+      },
+      {
+        "line": 396062,
+        "reference": "_Load-BOLT-24_blrn_, 1, 931000.",
+        "candidate": "_Load-BOLT-24_blrn_, 1, 279300."
+      }
+    ]
+  }
+]

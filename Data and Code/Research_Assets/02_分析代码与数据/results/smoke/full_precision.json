@@ -1,0 +1,514 @@
+{
+  "cases": [
+    {
+      "retention": 1,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "sector",
+      "main": 7.162851653335206E-8,
+      "side": 3.9441912026288622E-6,
+      "weld": 1.3566080199475272E-5,
+      "C": -1.2353286593724779,
+      "margin": 0.54949970653739777
+    },
+    {
+      "retention": 1,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "normal",
+      "main": 7.162851653335206E-8,
+      "side": 3.9441912026288622E-6,
+      "weld": 1.031089628711585E-5,
+      "C": -0.96095731308154664,
+      "margin": 0.44662686841222649
+    },
+    {
+      "retention": 0.6,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "sector",
+      "main": 3.2796746810736748E-7,
+      "side": 3.9418307372543616E-6,
+      "weld": 1.4367467644330879E-5,
+      "C": -1.2933211898760937,
+      "margin": 0.56941760900910354
+    },
+    {
+      "retention": 0.6,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "normal",
+      "main": 3.2796746810736748E-7,
+      "side": 3.9418307372543616E-6,
+      "weld": 1.0665715688246704E-5,
+      "C": -0.9953891864132558,
+      "margin": 0.46030214487315591
+    },
+    {
+      "retention": 0.3,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "sector",
+      "main": 2.4415107734926123E-5,
+      "side": 3.9400277918799521E-6,
+      "weld": 1.9643126689807467E-5,
+      "C": 0.21747461980965616,
+      "margin": 0.10831076431968281
+    },
+    {
+      "retention": 0.3,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "normal",
+      "main": 2.4415107734926123E-5,
+      "side": 3.9400277918799521E-6,
+      "weld": 1.4370206685265551E-5,
+      "C": 0.53004502706126833,
+      "margin": 0.25898722750668707
+    }
+  ],
+  "preload_pairs": [
+    {
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "sector",
+      "C100": -1.2353286593724779,
+      "C060": -1.2933211898760937,
+      "C030": 0.21747461980965616,
+      "Gmain": 340.857369614207,
+      "Gside": 0.99894441964524061,
+      "Gbolt": 6.1901430434338707,
+      "Gweld": 1.4479589093515202,
+      "log_main": 5.8314641188577543,
+      "minus_log_weld": -0.37015491604120682,
+      "envelope_shift": -4.0085059236344129,
+      "delta_C": 1.4528032791821341,
+      "flip": true,
+      "nonmonotonic": true
+    },
+    {
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "weld_definition": "normal",
+      "C100": -0.96095731308154664,
+      "C060": -0.9953891864132558,
+      "C030": 0.53004502706126833,
+      "Gmain": 340.857369614207,
+      "Gside": 0.99894441964524061,
+      "Gbolt": 6.1901430434338707,
+      "Gweld": 1.3936913227632868,
+      "log_main": 5.8314641188577543,
+      "minus_log_weld": -0.33195585508052583,
+      "envelope_shift": -4.0085059236344129,
+      "delta_C": 1.491002340142815,
+      "flip": true,
+      "nonmonotonic": true
+    }
+  ],
+  "spatial_pairs": [
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_sector",
+      "C45": -1.3770837118784081,
+      "C225": -0.57519606985054428,
+      "delta_C": 0.80188764202786378,
+      "minimum_worst_absolute_C_error": 0.40094382101393189,
+      "minimum_mean_squared_C_error": 0.16075594760925185,
+      "Gmain": 15.11143259580456,
+      "Gside": 0.99749513869010209,
+      "Gweld": 0.83044012837229908,
+      "Gnode": 0.83044012837229908
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_normal",
+      "C45": -1.0802850212539938,
+      "C225": -0.34407317247564284,
+      "delta_C": 0.736211848778351,
+      "minimum_worst_absolute_C_error": 0.3681059243891755,
+      "minimum_mean_squared_C_error": 0.13550197157040939,
+      "Gmain": 15.11143259580456,
+      "Gside": 0.99749513869010209,
+      "Gweld": 0.88681077548284593,
+      "Gnode": 0.88681077548284593
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_sector",
+      "C45": -1.464221106452988,
+      "C225": -0.82484652058849839,
+      "delta_C": 0.63937458586448959,
+      "minimum_worst_absolute_C_error": 0.31968729293224479,
+      "minimum_mean_squared_C_error": 0.1021999652623469,
+      "Gmain": 15.11143259580456,
+      "Gside": 0.99749513869010209,
+      "Gweld": 0.97698264815770453,
+      "Gnode": 0.97698264815770453
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_normal",
+      "C45": -1.1597342342799362,
+      "C225": -0.4104003444006612,
+      "delta_C": 0.749333889879275,
+      "minimum_worst_absolute_C_error": 0.37466694493963748,
+      "minimum_mean_squared_C_error": 0.14037531963040134,
+      "Gmain": 15.11143259580456,
+      "Gside": 0.99749513869010209,
+      "Gweld": 0.87525002424934684,
+      "Gnode": 0.87525002424934684
+    }
+  ],
+  "mean_model_bounds": [
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_sector",
+      "response": "main_D",
+      "log_ratio": 2.7154515828958896,
+      "minimum_worst_log_error": 1.3577257914479448,
+      "minimax_multiplicative_factor": 3.8873426136378257
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_sector",
+      "response": "side_D",
+      "log_ratio": -0.0025080037236260289,
+      "minimum_worst_log_error": 0.0012540018618130144,
+      "minimax_multiplicative_factor": 1.0012547884509082
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_sector",
+      "response": "weld_D",
+      "log_ratio": -0.18579944359032788,
+      "minimum_worst_log_error": 0.092899721795163939,
+      "minimax_multiplicative_factor": 1.0973516892930917
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_normal",
+      "response": "main_D",
+      "log_ratio": 2.7154515828958896,
+      "minimum_worst_log_error": 1.3577257914479448,
+      "minimax_multiplicative_factor": 3.8873426136378257
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_normal",
+      "response": "side_D",
+      "log_ratio": -0.0025080037236260289,
+      "minimum_worst_log_error": 0.0012540018618130144,
+      "minimax_multiplicative_factor": 1.0012547884509082
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_DNV_normal",
+      "response": "weld_D",
+      "log_ratio": -0.12012365034081493,
+      "minimum_worst_log_error": 0.060061825170407465,
+      "minimax_multiplicative_factor": 1.0619021968001929
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_sector",
+      "response": "main_D",
+      "log_ratio": 2.7154515828958896,
+      "minimum_worst_log_error": 1.3577257914479448,
+      "minimax_multiplicative_factor": 3.8873426136378257
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_sector",
+      "response": "side_D",
+      "log_ratio": -0.0025080037236260289,
+      "minimum_worst_log_error": 0.0012540018618130144,
+      "minimax_multiplicative_factor": 1.0012547884509082
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_sector",
+      "response": "weld_D",
+      "log_ratio": -0.023286387426953617,
+      "minimum_worst_log_error": 0.011643193713476808,
+      "minimax_multiplicative_factor": 1.0117112395271619
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_normal",
+      "response": "main_D",
+      "log_ratio": 2.7154515828958896,
+      "minimum_worst_log_error": 1.3577257914479448,
+      "minimax_multiplicative_factor": 3.8873426136378257
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_normal",
+      "response": "side_D",
+      "log_ratio": -0.0025080037236260289,
+      "minimum_worst_log_error": 0.0012540018618130144,
+      "minimax_multiplicative_factor": 1.0012547884509082
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "weld_IIW_normal",
+      "response": "weld_D",
+      "log_ratio": -0.13324569144173903,
+      "minimum_worst_log_error": 0.066622845720869517,
+      "minimax_multiplicative_factor": 1.0688922648509467
+    }
+  ],
+  "interaction": [],
+  "weld_definition": [
+    {
+      "retention": 1,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "C_sector": -1.2353286593724779,
+      "C_normal": -0.96095731308154664,
+      "delta_C": 0.2743713462909313,
+      "flip": false
+    },
+    {
+      "retention": 0.6,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "C_sector": -1.2933211898760937,
+      "C_normal": -0.9953891864132558,
+      "delta_C": 0.29793200346283788,
+      "flip": false
+    },
+    {
+      "retention": 0.3,
+      "resistance": "EC3",
+      "branch": "actual_path",
+      "exposure": "actual_pm5_block",
+      "C_sector": 0.21747461980965616,
+      "C_normal": 0.53004502706126833,
+      "delta_C": 0.31257040725161217,
+      "flip": false
+    }
+  ],
+  "stress_test": [
+    {
+      "case_index": 1,
+      "epsilon": 0.01,
+      "C_lower": -1.2553293260791474,
+      "C_upper": -1.2153279926658085,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 1,
+      "epsilon": 0.025,
+      "C_lower": -1.2853390799471391,
+      "C_upper": -1.1853182387978167,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 1,
+      "epsilon": 0.05,
+      "C_lower": -1.3354121179294607,
+      "C_upper": -1.1352452008154952,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 1,
+      "epsilon": 0.1,
+      "C_lower": -1.4359993548346293,
+      "C_upper": -1.0346579639103266,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 1,
+      "epsilon": 0.2,
+      "C_lower": -1.6407937674806421,
+      "C_upper": -0.82986355126431366,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 2,
+      "epsilon": 0.01,
+      "C_lower": -0.98095797978821619,
+      "C_upper": -0.94095664637487708,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 2,
+      "epsilon": 0.025,
+      "C_lower": -1.010967733656208,
+      "C_upper": -0.91094689250688532,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 2,
+      "epsilon": 0.05,
+      "C_lower": -1.0610407716385293,
+      "C_upper": -0.860873854524564,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 2,
+      "epsilon": 0.1,
+      "C_lower": -1.1616280085436979,
+      "C_upper": -0.76028661761939542,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 2,
+      "epsilon": 0.2,
+      "C_lower": -1.3664224211897109,
+      "C_upper": -0.55549220497338236,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 3,
+      "epsilon": 0.01,
+      "C_lower": -1.3133218565827631,
+      "C_upper": -1.2733205231694242,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 3,
+      "epsilon": 0.025,
+      "C_lower": -1.3433316104507549,
+      "C_upper": -1.2433107693014325,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 3,
+      "epsilon": 0.05,
+      "C_lower": -1.3934046484330764,
+      "C_upper": -1.1932377313191109,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 3,
+      "epsilon": 0.1,
+      "C_lower": -1.493991885338245,
+      "C_upper": -1.0926504944139424,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 3,
+      "epsilon": 0.2,
+      "C_lower": -1.6987862979842578,
+      "C_upper": -0.88785608176792941,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 4,
+      "epsilon": 0.01,
+      "C_lower": -1.0153898531199252,
+      "C_upper": -0.97538851970658624,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 4,
+      "epsilon": 0.025,
+      "C_lower": -1.045399606987917,
+      "C_upper": -0.94537876583859448,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 4,
+      "epsilon": 0.05,
+      "C_lower": -1.0954726449702386,
+      "C_upper": -0.89530572785627316,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 4,
+      "epsilon": 0.1,
+      "C_lower": -1.1960598818754071,
+      "C_upper": -0.79471849095110458,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 4,
+      "epsilon": 0.2,
+      "C_lower": -1.40085429452142,
+      "C_upper": -0.58992407830509153,
+      "robust_class": "weld"
+    },
+    {
+      "case_index": 5,
+      "epsilon": 0.01,
+      "C_lower": 0.1974739531029866,
+      "C_upper": 0.23747528651632571,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 5,
+      "epsilon": 0.025,
+      "C_lower": 0.16746419923499484,
+      "C_upper": 0.26748504038431747,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 5,
+      "epsilon": 0.05,
+      "C_lower": 0.1173911612526735,
+      "C_upper": 0.3175580783666388,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 5,
+      "epsilon": 0.1,
+      "C_lower": 0.016803924347504912,
+      "C_upper": 0.41814531527180743,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 5,
+      "epsilon": 0.2,
+      "C_lower": -0.18799048829850812,
+      "C_upper": 0.62293972791782037,
+      "robust_class": "ambiguous"
+    },
+    {
+      "case_index": 6,
+      "epsilon": 0.01,
+      "C_lower": 0.51004436035459877,
+      "C_upper": 0.55004569376793788,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 6,
+      "epsilon": 0.025,
+      "C_lower": 0.480034606486607,
+      "C_upper": 0.58005544763592964,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 6,
+      "epsilon": 0.05,
+      "C_lower": 0.42996156850428568,
+      "C_upper": 0.630128485618251,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 6,
+      "epsilon": 0.1,
+      "C_lower": 0.32937433159911711,
+      "C_upper": 0.73071572252341954,
+      "robust_class": "bolt"
+    },
+    {
+      "case_index": 6,
+      "epsilon": 0.2,
+      "C_lower": 0.12457991895310405,
+      "C_upper": 0.9355101351694326,
+      "robust_class": "bolt"
+    }
+  ],
+  "branches": []
+}

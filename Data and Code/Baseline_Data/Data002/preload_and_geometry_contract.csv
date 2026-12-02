@@ -1,0 +1,4 @@
+﻿job,main_preload_N,main_count,side_count,side_preload_N,seed_step_1_N,geometry_setting,friction,slip_tolerance,Young_modulus_MPa,Poisson_ratio,beam_section_Poisson_ratio,source_SHA
+kk_r100_service,931000,24,72,290000,5,NLGEOM=NO in all 34 steps,0.3,0.005,206000,0.3,0.28,f2322a3f4ad7186f352840da525b391033fc6a7f2662d55b4a9858b420e08c69
+kk_r060,558600,24,72,290000,5,NLGEOM=NO in all 34 steps,0.3,0.005,206000,0.3,0.28,b98f295e5d2d908b0018ffb66a63418f57468771f755ffae6942af279c2a6318
+kk_r030,279300,24,72,290000,5,NLGEOM=NO in all 34 steps,0.3,0.005,206000,0.3,0.28,e237bc37127df058fbc0e0bfb20c26e3a179c9984475426d4574bebca6251b4b

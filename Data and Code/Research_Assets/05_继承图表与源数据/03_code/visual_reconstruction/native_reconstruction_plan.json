@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Fig02",
+    "file": "Fig02.fig",
+    "height_mm": 120,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig02\\Figure_02.fig",
+    "source_sha256": "9789b7cd29bb75d151c71cca43d8b5943242dc887d5d7dd1238816b2c4043933",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig04",
+    "file": "Fig04.fig",
+    "height_mm": 114,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig04\\Figure_04.fig",
+    "source_sha256": "69c128fc7e356d02f9c4a879fcaec1b6023e4d93a0322f1608c9c5d029246249",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig05",
+    "file": "Fig05.fig",
+    "height_mm": 72,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig05\\Figure_05.fig",
+    "source_sha256": "b46ff3de333ce66b7cb5f8d9a8752f154da7cdbf6241db348d67b2287a0f7a8f",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig07",
+    "file": "Fig07.fig",
+    "height_mm": 115,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig07\\Figure_07.fig",
+    "source_sha256": "24cf042634fdf22277af6991878e7324018a3b65c8de2edbd66b8a0be20aa353",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig08",
+    "file": "Fig08.fig",
+    "height_mm": 111,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig08\\Figure_08.fig",
+    "source_sha256": "31711876f18dc0c100ad9d150a615a45fb6609acf33546459af6d0d9479b7736",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig11",
+    "file": "Fig11.fig",
+    "height_mm": 117,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig11\\Figure_11.fig",
+    "source_sha256": "a0da15e32ef30ff3f89bd1e22ab43243d77799e9d63ef1a6ed4ce75db94f692a",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig12",
+    "file": "Fig12.fig",
+    "height_mm": 80,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig12\\Figure_12.fig",
+    "source_sha256": "5560f03083d9e8d170c7d7e2ce1a55229216d639b7f6a999429eb883251f6c5e",
+    "header_reserve_mm": 8
+  },
+  {
+    "id": "Fig13",
+    "file": "Fig13.fig",
+    "height_mm": 137,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig13\\Figure_13.fig",
+    "source_sha256": "8a4564f1591277d666a5ff312f9e35114bd902fb63446b30c32c97b2ff5aed80",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig14",
+    "file": "Fig14.fig",
+    "height_mm": 137,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig14\\Figure_14.fig",
+    "source_sha256": "53b5933c0557fc6eea6f3dfdf8b78170cfdbf8e404d8a66f96b971c51e88ba34",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig16",
+    "file": "Fig16.fig",
+    "height_mm": 116,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig16\\Figure_16.fig",
+    "source_sha256": "69060f7708ef24e229fe58fcfec49880dd29c257c75681a3d54ebd840c2a1a4e",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig17",
+    "file": "Fig17.fig",
+    "height_mm": 116,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig17\\Figure_17.fig",
+    "source_sha256": "0c69bc0a384aaa9dbe95f16c50615582acee5cfcb6d8f00cf39c85dc95b4f356",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "Fig19",
+    "file": "Fig19.fig",
+    "height_mm": 116,
+    "source_relative": "05_继承图表与源数据\\01_main_figures\\Fig19\\Figure_19.fig",
+    "source_sha256": "625212364f8c7e240ff4be9ce6084d45314973d5e8d73b16b78833035fa23a78",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS01",
+    "file": "FigS01.fig",
+    "height_mm": 122,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS01\\Figure_S01.fig",
+    "source_sha256": "edbe39d4a0db1d9a9356a4595369e45f3ae30eba14d9c356a63e9f3cb7462adf",
+    "header_reserve_mm": 8
+  },
+  {
+    "id": "FigS02",
+    "file": "FigS02.fig",
+    "height_mm": 165,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS02\\Figure_S02.fig",
+    "source_sha256": "66f0d5aada5fcb90d8d1bb17daee0899e1849abf5c8ecbe0a6a1f18a4e3d1daf",
+    "header_reserve_mm": 8
+  },
+  {
+    "id": "FigS04",
+    "file": "FigS04.fig",
+    "height_mm": 122,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS04\\Figure_S04.fig",
+    "source_sha256": "18176c788f1eb2b28934bb309f3462ed3e0ac3ca442480e17e90ddd59d2b0936",
+    "header_reserve_mm": 8
+  },
+  {
+    "id": "FigS05",
+    "file": "FigS05.fig",
+    "height_mm": 72,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS05\\Figure_S05.fig",
+    "source_sha256": "b2667ca37c6181d3237450977a8915dd681db79148233789f5e093c3475ade60",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS10",
+    "file": "FigS10.fig",
+    "height_mm": 75,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS10\\Figure_S10.fig",
+    "source_sha256": "aec090b56cb9575c9a46fa6e192f31dd387feffcc40acab31873a4edbdece5de",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS12",
+    "file": "FigS12.fig",
+    "height_mm": 72,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS12\\Figure_S12.fig",
+    "source_sha256": "4342b904b8ca494a93899607a6de4f56d3fa60bb496f389176c2777693b0cf1a",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS13",
+    "file": "FigS13.fig",
+    "height_mm": 78,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS13\\Figure_S13.fig",
+    "source_sha256": "875c6a0751953f6f52122820ccf492c74c08ff8a32eb82f6f1f630271a664c7f",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS14",
+    "file": "FigS14.fig",
+    "height_mm": 82,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS14\\Figure_S14.fig",
+    "source_sha256": "6227f52b43a6e396ee2a40426c6d19072b2601f1b0377fd512eedfe0e2290c4d",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS15",
+    "file": "FigS15.fig",
+    "height_mm": 73,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS15\\Figure_S15.fig",
+    "source_sha256": "6bb207d4e364d08bce9353fead123902e66d616626106ad10c830ab630c9db0e",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS16",
+    "file": "FigS16.fig",
+    "height_mm": 77,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS16\\Figure_S16.fig",
+    "source_sha256": "5248170f7da4e90c2f8e5ff80a7cf9cb59863a6991ac3e7a055ce691b29cfee3",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS17",
+    "file": "FigS17.fig",
+    "height_mm": 148,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS17\\Figure_S17.fig",
+    "source_sha256": "145a8e2ae68558a32cd41a9a2d1abd54c3fcb8b1bf7b778143224662a0b0328a",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS18",
+    "file": "FigS18.fig",
+    "height_mm": 84,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS18\\Figure_S18.fig",
+    "source_sha256": "2a70b3eb5ade1e51ce1ba8e105c5d9f44dba8b3aef9dd51f0fc408339c5ec4b5",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS19",
+    "file": "FigS19.fig",
+    "height_mm": 155,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS19\\Figure_S19.fig",
+    "source_sha256": "38f90c115b4718286073f1e64d07117854e22c036e5865b82029d5164402a769",
+    "header_reserve_mm": 8
+  },
+  {
+    "id": "FigS28",
+    "file": "FigS28.fig",
+    "height_mm": 75,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS28\\Figure_S28.fig",
+    "source_sha256": "c7bbe31541037600dd7fbaa5b6dc30476732d86da498b0b925cbd164d48f41a9",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS29",
+    "file": "FigS29.fig",
+    "height_mm": 77,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS29\\Figure_S29.fig",
+    "source_sha256": "56e890ec8443738358bf2ea4c161c76baef963ce194befbe2e08ea466ca838a5",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS30",
+    "file": "FigS30.fig",
+    "height_mm": 80,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS30\\Figure_S30.fig",
+    "source_sha256": "8495ccc840d551eb8c8cac9c88c020431216f2b4220e21a9b03358327f6fa089",
+    "header_reserve_mm": 0
+  },
+  {
+    "id": "FigS33",
+    "file": "FigS33.fig",
+    "height_mm": 125,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS33\\Figure_S33.fig",
+    "source_sha256": "2dd525d1779d35b64b36474dfb023f6af498506ccb036cc67d2686b9c5c50368",
+    "header_reserve_mm": 8
+  },
+  {
+    "id": "FigS34",
+    "file": "FigS34.fig",
+    "height_mm": 90,
+    "source_relative": "05_继承图表与源数据\\04_supplementary_figures\\FigS34\\Figure_S34.fig",
+    "source_sha256": "80570aed0b7e0d5e6ad63e02a7a62f4a00759ab48bd376d313da8245e0c815ba",
+    "header_reserve_mm": 0
+  }
+]

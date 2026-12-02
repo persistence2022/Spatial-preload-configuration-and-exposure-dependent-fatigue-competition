@@ -1,0 +1,2886 @@
+{
+  "source_id": "Data004",
+  "source_sha256": "d083716f051a25bc79e97cda200dfa41ccabb2a1cbe70704832d2ccf5b031f8b",
+  "models": [
+    {
+      "job": "kk_r100_service",
+      "assembly_element_counts": {
+        "C3D8R": 410618,
+        "B31": 960
+      },
+      "step_counts": {
+        "installation": 4,
+        "service": 30,
+        "total": 34
+      },
+      "steps": [
+        {
+          "line": 395458,
+          "card": "*Step, name=Step-1, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 395787,
+          "card": "*Step, name=Step-2, nlgeom=NO"
+        },
+        {
+          "line": 396314,
+          "card": "*Step, name=Step-3, nlgeom=NO"
+        },
+        {
+          "line": 396841,
+          "card": "*Step, name=Step-4, nlgeom=NO"
+        },
+        {
+          "line": 396932,
+          "card": "*Step, name=Step-5, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397073,
+          "card": "*Step, name=CL002_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397214,
+          "card": "*Step, name=CL003_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397355,
+          "card": "*Step, name=CL004_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397496,
+          "card": "*Step, name=CL005_P05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397637,
+          "card": "*Step, name=CL006_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397778,
+          "card": "*Step, name=CL007_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397919,
+          "card": "*Step, name=CL008_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398060,
+          "card": "*Step, name=CL009_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398201,
+          "card": "*Step, name=CL010_P00, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398342,
+          "card": "*Step, name=CL011_M01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398483,
+          "card": "*Step, name=CL012_M02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398624,
+          "card": "*Step, name=CL013_M03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398765,
+          "card": "*Step, name=CL014_M04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398906,
+          "card": "*Step, name=CL015_M05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399047,
+          "card": "*Step, name=CL016_M04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399188,
+          "card": "*Step, name=CL017_M03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399329,
+          "card": "*Step, name=CL018_M02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399470,
+          "card": "*Step, name=CL019_M01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399611,
+          "card": "*Step, name=CL020_P00, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399752,
+          "card": "*Step, name=CL021_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399893,
+          "card": "*Step, name=CL022_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400034,
+          "card": "*Step, name=CL023_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400175,
+          "card": "*Step, name=CL024_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400316,
+          "card": "*Step, name=CL025_P05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400457,
+          "card": "*Step, name=CL026_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400598,
+          "card": "*Step, name=CL027_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400739,
+          "card": "*Step, name=CL028_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400880,
+          "card": "*Step, name=CL029_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 401021,
+          "card": "*Step, name=CL030_P00, nlgeom=NO, inc=1000000"
+        }
+      ],
+      "selected_cards": [
+        {
+          "line": 15543,
+          "part": "*Part, name=LS1",
+          "card": "*Beam Section, elset=_PickedSet3, material=Material-1, poisson = 0.28, temperature=GRADIENTS, section=CIRC",
+          "data": [
+            "12.095",
+            "0.,0.,-1."
+          ]
+        },
+        {
+          "line": 16063,
+          "part": "*Part, name=LS2",
+          "card": "*Beam Section, elset=_PickedSet4, material=Material-1, poisson = 0.28, temperature=GRADIENTS, section=CIRC",
+          "data": [
+            "21.653",
+            "0.,-1.,0."
+          ]
+        },
+        {
+          "line": 394712,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-1_blel_, node=_Load-BOLT-1_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394719,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-2_blel_, node=_Load-BOLT-2_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394726,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-3_blel_, node=_Load-BOLT-3_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394733,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-4_blel_, node=_Load-BOLT-4_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394740,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-5_blel_, node=_Load-BOLT-5_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394747,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-6_blel_, node=_Load-BOLT-6_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394754,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-7_blel_, node=_Load-BOLT-7_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394761,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-8_blel_, node=_Load-BOLT-8_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394768,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-9_blel_, node=_Load-BOLT-9_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394775,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-10_blel_, node=_Load-BOLT-10_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394782,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-11_blel_, node=_Load-BOLT-11_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394789,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-12_blel_, node=_Load-BOLT-12_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394796,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-13_blel_, node=_Load-BOLT-13_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394803,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-14_blel_, node=_Load-BOLT-14_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394810,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-15_blel_, node=_Load-BOLT-15_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394817,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-16_blel_, node=_Load-BOLT-16_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394824,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-17_blel_, node=_Load-BOLT-17_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394831,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-18_blel_, node=_Load-BOLT-18_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394838,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-19_blel_, node=_Load-BOLT-19_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394845,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-20_blel_, node=_Load-BOLT-20_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394852,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-21_blel_, node=_Load-BOLT-21_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394859,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-22_blel_, node=_Load-BOLT-22_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394866,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-23_blel_, node=_Load-BOLT-23_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394873,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-24_blel_, node=_Load-BOLT-24_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394880,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-1_blel_, node=_Load-XGLS-1_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394887,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-2_blel_, node=_Load-XGLS-2_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394894,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-3_blel_, node=_Load-XGLS-3_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394901,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-4_blel_, node=_Load-XGLS-4_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394908,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-5_blel_, node=_Load-XGLS-5_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394915,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-6_blel_, node=_Load-XGLS-6_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394922,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-7_blel_, node=_Load-XGLS-7_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394929,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-8_blel_, node=_Load-XGLS-8_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394936,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-9_blel_, node=_Load-XGLS-9_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394943,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-10_blel_, node=_Load-XGLS-10_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394950,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-11_blel_, node=_Load-XGLS-11_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394957,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-12_blel_, node=_Load-XGLS-12_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394964,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-13_blel_, node=_Load-XGLS-13_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394971,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-14_blel_, node=_Load-XGLS-14_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394978,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-15_blel_, node=_Load-XGLS-15_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394985,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-16_blel_, node=_Load-XGLS-16_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394992,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-17_blel_, node=_Load-XGLS-17_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394999,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-18_blel_, node=_Load-XGLS-18_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395006,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-19_blel_, node=_Load-XGLS-19_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395013,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-20_blel_, node=_Load-XGLS-20_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395020,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-21_blel_, node=_Load-XGLS-21_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395027,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-22_blel_, node=_Load-XGLS-22_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395034,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-23_blel_, node=_Load-XGLS-23_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395041,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-24_blel_, node=_Load-XGLS-24_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395048,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-25_blel_, node=_Load-XGLS-25_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395055,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-26_blel_, node=_Load-XGLS-26_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395062,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-27_blel_, node=_Load-XGLS-27_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395069,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-28_blel_, node=_Load-XGLS-28_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395076,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-29_blel_, node=_Load-XGLS-29_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395083,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-30_blel_, node=_Load-XGLS-30_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395090,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-31_blel_, node=_Load-XGLS-31_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395097,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-32_blel_, node=_Load-XGLS-32_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395104,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-33_blel_, node=_Load-XGLS-33_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395111,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-34_blel_, node=_Load-XGLS-34_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395118,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-35_blel_, node=_Load-XGLS-35_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395125,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-36_blel_, node=_Load-XGLS-36_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395132,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-37_blel_, node=_Load-XGLS-37_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395139,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-38_blel_, node=_Load-XGLS-38_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395146,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-39_blel_, node=_Load-XGLS-39_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395153,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-40_blel_, node=_Load-XGLS-40_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395160,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-41_blel_, node=_Load-XGLS-41_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395167,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-42_blel_, node=_Load-XGLS-42_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395174,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-43_blel_, node=_Load-XGLS-43_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395181,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-44_blel_, node=_Load-XGLS-44_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395188,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-45_blel_, node=_Load-XGLS-45_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395195,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-46_blel_, node=_Load-XGLS-46_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395202,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-47_blel_, node=_Load-XGLS-47_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395209,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-48_blel_, node=_Load-XGLS-48_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395216,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-49_blel_, node=_Load-XGLS-49_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395223,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-50_blel_, node=_Load-XGLS-50_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395230,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-51_blel_, node=_Load-XGLS-51_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395237,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-52_blel_, node=_Load-XGLS-52_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395244,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-53_blel_, node=_Load-XGLS-53_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395251,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-54_blel_, node=_Load-XGLS-54_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395258,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-55_blel_, node=_Load-XGLS-55_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395265,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-56_blel_, node=_Load-XGLS-56_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395272,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-57_blel_, node=_Load-XGLS-57_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395279,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-58_blel_, node=_Load-XGLS-58_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395286,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-59_blel_, node=_Load-XGLS-59_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395293,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-60_blel_, node=_Load-XGLS-60_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395300,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-61_blel_, node=_Load-XGLS-61_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395307,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-62_blel_, node=_Load-XGLS-62_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395314,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-63_blel_, node=_Load-XGLS-63_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395321,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-64_blel_, node=_Load-XGLS-64_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395328,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-65_blel_, node=_Load-XGLS-65_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395335,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-66_blel_, node=_Load-XGLS-66_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395342,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-67_blel_, node=_Load-XGLS-67_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395349,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-68_blel_, node=_Load-XGLS-68_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395356,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-69_blel_, node=_Load-XGLS-69_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395363,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-70_blel_, node=_Load-XGLS-70_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395370,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-71_blel_, node=_Load-XGLS-71_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395377,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-72_blel_, node=_Load-XGLS-72_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395384,
+          "part": "*Part, name=XG0913",
+          "card": "*Elastic",
+          "data": [
+            "206000., 0.3"
+          ]
+        },
+        {
+          "line": 395391,
+          "part": "*Part, name=XG0913",
+          "card": "*Friction, slip tolerance=0.005",
+          "data": [
+            "0.3,"
+          ]
+        },
+        {
+          "line": 395393,
+          "part": "*Part, name=XG0913",
+          "card": "*Surface Behavior, pressure-overclosure=HARD",
+          "data": []
+        }
+      ]
+    },
+    {
+      "job": "kk_r060",
+      "assembly_element_counts": {
+        "C3D8R": 410618,
+        "B31": 960
+      },
+      "step_counts": {
+        "installation": 4,
+        "service": 30,
+        "total": 34
+      },
+      "steps": [
+        {
+          "line": 395458,
+          "card": "*Step, name=Step-1, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 395787,
+          "card": "*Step, name=Step-2, nlgeom=NO"
+        },
+        {
+          "line": 396314,
+          "card": "*Step, name=Step-3, nlgeom=NO"
+        },
+        {
+          "line": 396841,
+          "card": "*Step, name=Step-4, nlgeom=NO"
+        },
+        {
+          "line": 396932,
+          "card": "*Step, name=Step-5, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397073,
+          "card": "*Step, name=CL002_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397214,
+          "card": "*Step, name=CL003_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397355,
+          "card": "*Step, name=CL004_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397496,
+          "card": "*Step, name=CL005_P05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397637,
+          "card": "*Step, name=CL006_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397778,
+          "card": "*Step, name=CL007_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397919,
+          "card": "*Step, name=CL008_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398060,
+          "card": "*Step, name=CL009_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398201,
+          "card": "*Step, name=CL010_P00, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398342,
+          "card": "*Step, name=CL011_M01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398483,
+          "card": "*Step, name=CL012_M02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398624,
+          "card": "*Step, name=CL013_M03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398765,
+          "card": "*Step, name=CL014_M04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398906,
+          "card": "*Step, name=CL015_M05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399047,
+          "card": "*Step, name=CL016_M04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399188,
+          "card": "*Step, name=CL017_M03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399329,
+          "card": "*Step, name=CL018_M02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399470,
+          "card": "*Step, name=CL019_M01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399611,
+          "card": "*Step, name=CL020_P00, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399752,
+          "card": "*Step, name=CL021_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399893,
+          "card": "*Step, name=CL022_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400034,
+          "card": "*Step, name=CL023_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400175,
+          "card": "*Step, name=CL024_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400316,
+          "card": "*Step, name=CL025_P05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400457,
+          "card": "*Step, name=CL026_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400598,
+          "card": "*Step, name=CL027_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400739,
+          "card": "*Step, name=CL028_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400880,
+          "card": "*Step, name=CL029_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 401021,
+          "card": "*Step, name=CL030_P00, nlgeom=NO, inc=1000000"
+        }
+      ],
+      "selected_cards": [
+        {
+          "line": 15543,
+          "part": "*Part, name=LS1",
+          "card": "*Beam Section, elset=_PickedSet3, material=Material-1, poisson = 0.28, temperature=GRADIENTS, section=CIRC",
+          "data": [
+            "12.095",
+            "0.,0.,-1."
+          ]
+        },
+        {
+          "line": 16063,
+          "part": "*Part, name=LS2",
+          "card": "*Beam Section, elset=_PickedSet4, material=Material-1, poisson = 0.28, temperature=GRADIENTS, section=CIRC",
+          "data": [
+            "21.653",
+            "0.,-1.,0."
+          ]
+        },
+        {
+          "line": 394712,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-1_blel_, node=_Load-BOLT-1_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394719,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-2_blel_, node=_Load-BOLT-2_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394726,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-3_blel_, node=_Load-BOLT-3_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394733,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-4_blel_, node=_Load-BOLT-4_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394740,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-5_blel_, node=_Load-BOLT-5_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394747,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-6_blel_, node=_Load-BOLT-6_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394754,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-7_blel_, node=_Load-BOLT-7_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394761,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-8_blel_, node=_Load-BOLT-8_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394768,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-9_blel_, node=_Load-BOLT-9_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394775,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-10_blel_, node=_Load-BOLT-10_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394782,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-11_blel_, node=_Load-BOLT-11_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394789,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-12_blel_, node=_Load-BOLT-12_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394796,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-13_blel_, node=_Load-BOLT-13_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394803,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-14_blel_, node=_Load-BOLT-14_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394810,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-15_blel_, node=_Load-BOLT-15_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394817,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-16_blel_, node=_Load-BOLT-16_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394824,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-17_blel_, node=_Load-BOLT-17_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394831,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-18_blel_, node=_Load-BOLT-18_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394838,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-19_blel_, node=_Load-BOLT-19_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394845,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-20_blel_, node=_Load-BOLT-20_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394852,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-21_blel_, node=_Load-BOLT-21_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394859,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-22_blel_, node=_Load-BOLT-22_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394866,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-23_blel_, node=_Load-BOLT-23_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394873,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-24_blel_, node=_Load-BOLT-24_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394880,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-1_blel_, node=_Load-XGLS-1_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394887,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-2_blel_, node=_Load-XGLS-2_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394894,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-3_blel_, node=_Load-XGLS-3_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394901,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-4_blel_, node=_Load-XGLS-4_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394908,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-5_blel_, node=_Load-XGLS-5_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394915,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-6_blel_, node=_Load-XGLS-6_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394922,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-7_blel_, node=_Load-XGLS-7_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394929,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-8_blel_, node=_Load-XGLS-8_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394936,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-9_blel_, node=_Load-XGLS-9_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394943,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-10_blel_, node=_Load-XGLS-10_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394950,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-11_blel_, node=_Load-XGLS-11_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394957,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-12_blel_, node=_Load-XGLS-12_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394964,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-13_blel_, node=_Load-XGLS-13_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394971,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-14_blel_, node=_Load-XGLS-14_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394978,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-15_blel_, node=_Load-XGLS-15_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394985,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-16_blel_, node=_Load-XGLS-16_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394992,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-17_blel_, node=_Load-XGLS-17_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394999,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-18_blel_, node=_Load-XGLS-18_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395006,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-19_blel_, node=_Load-XGLS-19_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395013,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-20_blel_, node=_Load-XGLS-20_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395020,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-21_blel_, node=_Load-XGLS-21_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395027,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-22_blel_, node=_Load-XGLS-22_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395034,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-23_blel_, node=_Load-XGLS-23_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395041,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-24_blel_, node=_Load-XGLS-24_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395048,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-25_blel_, node=_Load-XGLS-25_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395055,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-26_blel_, node=_Load-XGLS-26_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395062,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-27_blel_, node=_Load-XGLS-27_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395069,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-28_blel_, node=_Load-XGLS-28_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395076,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-29_blel_, node=_Load-XGLS-29_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395083,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-30_blel_, node=_Load-XGLS-30_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395090,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-31_blel_, node=_Load-XGLS-31_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395097,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-32_blel_, node=_Load-XGLS-32_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395104,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-33_blel_, node=_Load-XGLS-33_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395111,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-34_blel_, node=_Load-XGLS-34_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395118,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-35_blel_, node=_Load-XGLS-35_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395125,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-36_blel_, node=_Load-XGLS-36_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395132,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-37_blel_, node=_Load-XGLS-37_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395139,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-38_blel_, node=_Load-XGLS-38_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395146,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-39_blel_, node=_Load-XGLS-39_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395153,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-40_blel_, node=_Load-XGLS-40_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395160,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-41_blel_, node=_Load-XGLS-41_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395167,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-42_blel_, node=_Load-XGLS-42_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395174,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-43_blel_, node=_Load-XGLS-43_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395181,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-44_blel_, node=_Load-XGLS-44_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395188,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-45_blel_, node=_Load-XGLS-45_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395195,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-46_blel_, node=_Load-XGLS-46_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395202,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-47_blel_, node=_Load-XGLS-47_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395209,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-48_blel_, node=_Load-XGLS-48_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395216,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-49_blel_, node=_Load-XGLS-49_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395223,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-50_blel_, node=_Load-XGLS-50_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395230,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-51_blel_, node=_Load-XGLS-51_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395237,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-52_blel_, node=_Load-XGLS-52_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395244,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-53_blel_, node=_Load-XGLS-53_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395251,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-54_blel_, node=_Load-XGLS-54_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395258,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-55_blel_, node=_Load-XGLS-55_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395265,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-56_blel_, node=_Load-XGLS-56_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395272,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-57_blel_, node=_Load-XGLS-57_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395279,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-58_blel_, node=_Load-XGLS-58_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395286,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-59_blel_, node=_Load-XGLS-59_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395293,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-60_blel_, node=_Load-XGLS-60_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395300,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-61_blel_, node=_Load-XGLS-61_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395307,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-62_blel_, node=_Load-XGLS-62_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395314,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-63_blel_, node=_Load-XGLS-63_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395321,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-64_blel_, node=_Load-XGLS-64_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395328,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-65_blel_, node=_Load-XGLS-65_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395335,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-66_blel_, node=_Load-XGLS-66_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395342,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-67_blel_, node=_Load-XGLS-67_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395349,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-68_blel_, node=_Load-XGLS-68_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395356,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-69_blel_, node=_Load-XGLS-69_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395363,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-70_blel_, node=_Load-XGLS-70_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395370,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-71_blel_, node=_Load-XGLS-71_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395377,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-72_blel_, node=_Load-XGLS-72_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395384,
+          "part": "*Part, name=XG0913",
+          "card": "*Elastic",
+          "data": [
+            "206000., 0.3"
+          ]
+        },
+        {
+          "line": 395391,
+          "part": "*Part, name=XG0913",
+          "card": "*Friction, slip tolerance=0.005",
+          "data": [
+            "0.3,"
+          ]
+        },
+        {
+          "line": 395393,
+          "part": "*Part, name=XG0913",
+          "card": "*Surface Behavior, pressure-overclosure=HARD",
+          "data": []
+        }
+      ]
+    },
+    {
+      "job": "kk_r030",
+      "assembly_element_counts": {
+        "C3D8R": 410618,
+        "B31": 960
+      },
+      "step_counts": {
+        "installation": 4,
+        "service": 30,
+        "total": 34
+      },
+      "steps": [
+        {
+          "line": 395458,
+          "card": "*Step, name=Step-1, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 395787,
+          "card": "*Step, name=Step-2, nlgeom=NO"
+        },
+        {
+          "line": 396314,
+          "card": "*Step, name=Step-3, nlgeom=NO"
+        },
+        {
+          "line": 396841,
+          "card": "*Step, name=Step-4, nlgeom=NO"
+        },
+        {
+          "line": 396932,
+          "card": "*Step, name=Step-5, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397073,
+          "card": "*Step, name=CL002_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397214,
+          "card": "*Step, name=CL003_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397355,
+          "card": "*Step, name=CL004_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397496,
+          "card": "*Step, name=CL005_P05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397637,
+          "card": "*Step, name=CL006_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397778,
+          "card": "*Step, name=CL007_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 397919,
+          "card": "*Step, name=CL008_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398060,
+          "card": "*Step, name=CL009_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398201,
+          "card": "*Step, name=CL010_P00, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398342,
+          "card": "*Step, name=CL011_M01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398483,
+          "card": "*Step, name=CL012_M02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398624,
+          "card": "*Step, name=CL013_M03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398765,
+          "card": "*Step, name=CL014_M04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 398906,
+          "card": "*Step, name=CL015_M05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399047,
+          "card": "*Step, name=CL016_M04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399188,
+          "card": "*Step, name=CL017_M03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399329,
+          "card": "*Step, name=CL018_M02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399470,
+          "card": "*Step, name=CL019_M01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399611,
+          "card": "*Step, name=CL020_P00, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399752,
+          "card": "*Step, name=CL021_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 399893,
+          "card": "*Step, name=CL022_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400034,
+          "card": "*Step, name=CL023_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400175,
+          "card": "*Step, name=CL024_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400316,
+          "card": "*Step, name=CL025_P05, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400457,
+          "card": "*Step, name=CL026_P04, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400598,
+          "card": "*Step, name=CL027_P03, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400739,
+          "card": "*Step, name=CL028_P02, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 400880,
+          "card": "*Step, name=CL029_P01, nlgeom=NO, inc=1000000"
+        },
+        {
+          "line": 401021,
+          "card": "*Step, name=CL030_P00, nlgeom=NO, inc=1000000"
+        }
+      ],
+      "selected_cards": [
+        {
+          "line": 15543,
+          "part": "*Part, name=LS1",
+          "card": "*Beam Section, elset=_PickedSet3, material=Material-1, poisson = 0.28, temperature=GRADIENTS, section=CIRC",
+          "data": [
+            "12.095",
+            "0.,0.,-1."
+          ]
+        },
+        {
+          "line": 16063,
+          "part": "*Part, name=LS2",
+          "card": "*Beam Section, elset=_PickedSet4, material=Material-1, poisson = 0.28, temperature=GRADIENTS, section=CIRC",
+          "data": [
+            "21.653",
+            "0.,-1.,0."
+          ]
+        },
+        {
+          "line": 394712,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-1_blel_, node=_Load-BOLT-1_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394719,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-2_blel_, node=_Load-BOLT-2_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394726,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-3_blel_, node=_Load-BOLT-3_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394733,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-4_blel_, node=_Load-BOLT-4_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394740,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-5_blel_, node=_Load-BOLT-5_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394747,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-6_blel_, node=_Load-BOLT-6_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394754,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-7_blel_, node=_Load-BOLT-7_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394761,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-8_blel_, node=_Load-BOLT-8_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394768,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-9_blel_, node=_Load-BOLT-9_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394775,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-10_blel_, node=_Load-BOLT-10_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394782,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-11_blel_, node=_Load-BOLT-11_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394789,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-12_blel_, node=_Load-BOLT-12_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394796,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-13_blel_, node=_Load-BOLT-13_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394803,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-14_blel_, node=_Load-BOLT-14_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394810,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-15_blel_, node=_Load-BOLT-15_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394817,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-16_blel_, node=_Load-BOLT-16_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394824,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-17_blel_, node=_Load-BOLT-17_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394831,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-18_blel_, node=_Load-BOLT-18_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394838,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-19_blel_, node=_Load-BOLT-19_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394845,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-20_blel_, node=_Load-BOLT-20_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394852,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-21_blel_, node=_Load-BOLT-21_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394859,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-22_blel_, node=_Load-BOLT-22_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394866,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-23_blel_, node=_Load-BOLT-23_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394873,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS2-1._Load-BOLT-24_blel_, node=_Load-BOLT-24_blrn_",
+          "data": [
+            "0.,           0.,          -1."
+          ]
+        },
+        {
+          "line": 394880,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-1_blel_, node=_Load-XGLS-1_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394887,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-2_blel_, node=_Load-XGLS-2_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394894,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-3_blel_, node=_Load-XGLS-3_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394901,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-4_blel_, node=_Load-XGLS-4_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394908,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-5_blel_, node=_Load-XGLS-5_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394915,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-6_blel_, node=_Load-XGLS-6_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394922,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-7_blel_, node=_Load-XGLS-7_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394929,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-8_blel_, node=_Load-XGLS-8_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394936,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-9_blel_, node=_Load-XGLS-9_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394943,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-10_blel_, node=_Load-XGLS-10_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394950,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-11_blel_, node=_Load-XGLS-11_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394957,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-12_blel_, node=_Load-XGLS-12_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394964,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-13_blel_, node=_Load-XGLS-13_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394971,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-14_blel_, node=_Load-XGLS-14_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394978,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-15_blel_, node=_Load-XGLS-15_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394985,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-16_blel_, node=_Load-XGLS-16_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394992,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-17_blel_, node=_Load-XGLS-17_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 394999,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-18_blel_, node=_Load-XGLS-18_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395006,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-19_blel_, node=_Load-XGLS-19_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395013,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-20_blel_, node=_Load-XGLS-20_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395020,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-21_blel_, node=_Load-XGLS-21_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395027,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-22_blel_, node=_Load-XGLS-22_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395034,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-23_blel_, node=_Load-XGLS-23_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395041,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-24_blel_, node=_Load-XGLS-24_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395048,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-25_blel_, node=_Load-XGLS-25_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395055,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-26_blel_, node=_Load-XGLS-26_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395062,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-27_blel_, node=_Load-XGLS-27_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395069,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-28_blel_, node=_Load-XGLS-28_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395076,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-29_blel_, node=_Load-XGLS-29_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395083,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-30_blel_, node=_Load-XGLS-30_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395090,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-31_blel_, node=_Load-XGLS-31_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395097,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-32_blel_, node=_Load-XGLS-32_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395104,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-33_blel_, node=_Load-XGLS-33_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395111,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-34_blel_, node=_Load-XGLS-34_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395118,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-35_blel_, node=_Load-XGLS-35_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395125,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-36_blel_, node=_Load-XGLS-36_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395132,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-37_blel_, node=_Load-XGLS-37_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395139,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-38_blel_, node=_Load-XGLS-38_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395146,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-39_blel_, node=_Load-XGLS-39_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395153,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-40_blel_, node=_Load-XGLS-40_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395160,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-41_blel_, node=_Load-XGLS-41_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395167,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-42_blel_, node=_Load-XGLS-42_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395174,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-43_blel_, node=_Load-XGLS-43_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395181,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-44_blel_, node=_Load-XGLS-44_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395188,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-45_blel_, node=_Load-XGLS-45_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395195,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-46_blel_, node=_Load-XGLS-46_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395202,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-47_blel_, node=_Load-XGLS-47_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395209,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-48_blel_, node=_Load-XGLS-48_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395216,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-49_blel_, node=_Load-XGLS-49_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395223,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-50_blel_, node=_Load-XGLS-50_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395230,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-51_blel_, node=_Load-XGLS-51_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395237,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-52_blel_, node=_Load-XGLS-52_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395244,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-53_blel_, node=_Load-XGLS-53_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395251,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-54_blel_, node=_Load-XGLS-54_blrn_",
+          "data": [
+            "0.,          -1.,           0."
+          ]
+        },
+        {
+          "line": 395258,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-55_blel_, node=_Load-XGLS-55_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395265,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-56_blel_, node=_Load-XGLS-56_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395272,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-57_blel_, node=_Load-XGLS-57_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395279,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-58_blel_, node=_Load-XGLS-58_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395286,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-59_blel_, node=_Load-XGLS-59_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395293,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-60_blel_, node=_Load-XGLS-60_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395300,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-61_blel_, node=_Load-XGLS-61_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395307,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-62_blel_, node=_Load-XGLS-62_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395314,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-63_blel_, node=_Load-XGLS-63_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395321,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-64_blel_, node=_Load-XGLS-64_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395328,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-65_blel_, node=_Load-XGLS-65_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395335,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-66_blel_, node=_Load-XGLS-66_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395342,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-67_blel_, node=_Load-XGLS-67_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395349,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-68_blel_, node=_Load-XGLS-68_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395356,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-69_blel_, node=_Load-XGLS-69_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395363,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-70_blel_, node=_Load-XGLS-70_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395370,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-71_blel_, node=_Load-XGLS-71_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395377,
+          "part": "*Part, name=XG0913",
+          "card": "*Pre-tension Section, element= LS1-1._Load-XGLS-72_blel_, node=_Load-XGLS-72_blrn_",
+          "data": [
+            "-1.,           0.,           0."
+          ]
+        },
+        {
+          "line": 395384,
+          "part": "*Part, name=XG0913",
+          "card": "*Elastic",
+          "data": [
+            "206000., 0.3"
+          ]
+        },
+        {
+          "line": 395391,
+          "part": "*Part, name=XG0913",
+          "card": "*Friction, slip tolerance=0.005",
+          "data": [
+            "0.3,"
+          ]
+        },
+        {
+          "line": 395393,
+          "part": "*Part, name=XG0913",
+          "card": "*Surface Behavior, pressure-overclosure=HARD",
+          "data": []
+        }
+      ]
+    }
+  ]
+}

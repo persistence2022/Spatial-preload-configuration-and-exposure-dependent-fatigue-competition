@@ -1,0 +1,67 @@
+{
+  "source_sha256": "1afeb8e6b61ff48376df6d1eed672356b635a333676f37e4fec6a6414ef3486c",
+  "scope": {
+    "source_cell": [
+      51,
+      2
+    ],
+    "signed_My_vertices_kNm": [
+      0,
+      -8125,
+      -9375,
+      -8125,
+      0
+    ],
+    "functional_window": "near -8125 to far -9375 to near -8125; original separate entering and exiting/install paths not substituted",
+    "candidate_case": "My1516ON51x2Fine01",
+    "reference_case": "My1516ON51x2FineRefFresh01",
+    "source_native_K": {
+      "candidate": 1220,
+      "reference": 2414
+    },
+    "window_K": {
+      "candidate": 167,
+      "reference": 325
+    },
+    "window_positive_K": {
+      "candidate": 165,
+      "reference": 323
+    },
+    "own_original_zero_keys": [
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "definition": "Registered discrete geometry-conormal Snn; original complete EN-adjacency mean, frozen four weights, own geometry Q, original IIW and DNV Method A extrapolation/IDs/own thickness/curve",
+    "original_IDs": 2872,
+    "numeric_methods": 2778,
+    "typed_refusals_without_values": 94,
+    "actual_allpoint_counts": {
+      "range_pass": 2778,
+      "damage_per_block_SIGNIFICANT_REFERENCE_POINT_pass": 222,
+      "half_cycle_damage_OBSERVATION_ONLY_observation": 2778,
+      "damage_per_block_LOW_REFERENCE_CONTRIBUTION_pass": 2556
+    },
+    "all_family_control_sets_equal": true
+  },
+  "input_identity": {
+    "same_240_original_CLOAD_words": true,
+    "same_eight_NLGEOM_YES": true,
+    "same_installation_prefix_bytes": 23300913,
+    "same_installation_prefix_SHA256": "bc7fe01220bcf211daf70218ff15cfb98d632ff60d2135066db8037a62051273",
+    "only_four_service_static_maximum_cap_lines_halved": [
+      400193,
+      400382,
+      400571,
+      400760
+    ],
+    "own_independent_installation_not_restart_spliced": true
+  },
+  "operands": "Both registered geometry-conormal Snn method functionals; nominal EC3/F1/W3 is neither operand nor g.",
+  "damage_reference": "Fresh325 maximum total damage within the same registered IIW or DNV Method A family."
+}

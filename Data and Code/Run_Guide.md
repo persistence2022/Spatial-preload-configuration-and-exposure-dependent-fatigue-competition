@@ -1,0 +1,114 @@
+# Data and code
+
+The package contains the numerical analyses, full-precision scientific records and editable sources for 15 main figures and 38 supplementary figures. `../Figure_Register.json` maps each publication number to its panels, numerical data, native source and programs. `../Figure_Captions.json` is the single caption collection.
+
+## Layout
+
+| Location | Contents |
+|---|---|
+| `Research_Assets` | MATLAB and Python analysis modules, local input tables, compressed cycle records and native figure sources |
+| `baseline_tools` | Numerical source manifest, isolated execution launcher and result comparison program |
+| `Numerical_Tables` | Complete companion tables, fatigue parameters and five finite-element input decks |
+| `Baseline_Data` | Scientific source records associated with the data identifiers in `../Data_Index.json` |
+| `../Figures/Main` | The 15 numbered main figures |
+| `../Figures/Supplementary` | The 38 numbered supplementary figures |
+
+Keep the directory names and their relative arrangement intact when extracting or moving the package. Native source filenames identify the computational assets. Publication numbers are provided by the register.
+
+## Software and numerical entry
+
+The numerical workflow uses Windows, MATLAB R2024b, Python, PowerShell and PyMuPDF. The standard-library numerical checker and launcher target Python 3.10 or newer. The complete figure-export environment uses PyMuPDF 2.2 and requires Python 3.11 or newer. The delivered Python workflow was executed with Python 3.12.14. The launcher accepts a separate figure-export Python executable through --figure-python. It does not require the MATLAB Parallel Computing Toolbox. The tested MATLAB version is 24.2.0.2712019. Install and license the selected software locally, and preserve the Unicode filenames.
+
+Run the following commands from `Data and Code`. Replace executable paths with the corresponding local installations. Source verification uses the 263 files listed in `baseline_tools/numerical_assets_manifest.json`.
+
+```powershell
+python -B baseline_tools/verify_baseline.py --root Research_Assets --mode source --output ../../Reproduction/Source_verification.json
+```
+
+Run the numerical workflow in a new output directory.
+
+```powershell
+python -B baseline_tools/reproduce_baseline.py --source-root Research_Assets --work-dir ../../Reproduction/run01 --matlab "C:/Path/To/MATLAB/R2024b/bin/matlab.exe" --figure-python "C:/Path/To/Python/python.exe"
+```
+
+The launcher checks input hashes, measures live physical memory, copies the numerical sources, runs MATLAB and performs independent Python comparisons. It requires physical memory occupancy at or below 85 percent, measured with `GlobalMemoryStatusEx`. Use a new output directory for each run. `--prepare-only` performs the source and isolated-copy checks without running the analyses.
+
+The workflow regenerates numerical tables and its quantitative module figures. It compares 58 deterministic output CSV files and five cycle tables. The result directory contains the MATLAB log, module outputs, `Reproduced_Cycles` and `baseline_verification.json`. No finite-element solution is submitted.
+
+| Module | Computation |
+|---|---|
+| `02_分析代码与数据` | Fatigue competition, branch and resistance comparisons, interval perturbations, and quantitative figures |
+| `03_来源与材料点包络` | Fixed-point envelope coefficients and independent full-population evaluation |
+| `11_空间预紧实测分析` | Decoding and comparison of 192 retained axial-force words |
+| `13_谱暴露与损伤集中` | Concentration and population overlap for 48 fixed-point assessment records across 1516 spectrum bins |
+| `14_循环激活机制` | Selected material-point cycle pairing and activity transitions from local gzip records |
+
+`run_project('all')` is the unified MATLAB entry. Other supported modes are `modules`, `smoke`, `formal` and `verify_sources`. The exact saved-decimal envelope constructor is `03_来源与材料点包络/run_exact_pointwise_envelopes.py`. Run it in an isolated source copy to regenerate its segment and summary tables.
+
+The configuration is `02_分析代码与数据/config/analysis.json`. Deterministic analyses initialize the Twister generator with seed 20261130, while the main workflow uses no random sampling. The separate conditional-capacity programs declare their own integration and Monte Carlo settings. Input, code and configuration hashes identify reusable caches. The complete launcher forces numerical recomputation before comparing the outputs.
+
+Damage and normalized exposure are dimensionless. Forces use N, stresses MPa, lengths mm and moments N mm. Plot labels state display-unit conversions. The nominal preload ratio describes the imposed main-bolt command. It is distinct from the retained equilibrated force. `Numerical_Tables/Fatigue_parameters.json` contains the fatigue-curve and section parameters.
+
+Scalar reconstruction comparisons use `abs(x - y) <= 2e-12 * max(1, abs(x))`, where `x` is the independently reconstructed reference value. This combines an absolute tolerance floor with relative scaling. Spectrum total-damage and cell-allocation comparisons use a relative limit of `2e-12` with exact zero-pattern checks, while population-overlap and cumulative-share comparisons use an absolute limit of `2e-12`. Logarithmic interval checks use an absolute limit of `2e-14`. Source hashes, saved binary words, counts and exact-zero conditions use exact comparisons. These implementation tolerances are separate from physical discretization and sampling errors. CSV byte comparisons apply to the stated MATLAB release and deterministic serialization.
+
+## Editable figures and re-export
+
+Publication exports remain separate from the analysis output directory. The numerical launcher does not rebuild all illustrations and inherited source graphics. Use `Research_Assets/figure_source_index.json` and `../Figure_Register.json` to select the appropriate native exporter.
+
+The native source types are MATLAB FIG, editable SVG and PowerPoint. MATLAB FIG files retain their plotted arrays and graphic objects. SVG files retain vector geometry and text or outlined text. Figures 1, 3, S23 and S34 include the actual PowerPoint compositions. Figure S23 combines a quantitative SVG layer with a free-body diagram made from native PowerPoint shapes and text. Its MATLAB FIG retains the corresponding numerical graphics.
+
+Microsoft PowerPoint on Windows is required for the PowerPoint export steps. Requirements for the vector programs are listed in `Research_Assets/requirements-figures.txt`. Method-illustration programs are in `Research_Assets/04_方法与机制图`. Quantitative and composite reconstruction programs are in `Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction`.
+
+Run the following command from `Research_Assets` to check the 36 inherited result sources handled by that exporter against the single caption collection.
+
+```powershell
+python -B "05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py" --check-only
+```
+
+After editing and exporting a selected source, finalize its physical canvas.
+
+```powershell
+python -B "05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py" --ids "Figure S24"
+```
+
+The finalizer uses a width of 183 mm and the source-index height. It preserves EMF drawing records. The `--root`, `--index` and `--captions` arguments can supply explicit paths. The other 17 figures use their registered numerical-module or PowerPoint exporters.
+
+For Figure S23, run the complete composition sequence after modifying its quantitative source or native free-body diagram.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File "05_继承图表与源数据/03_code/visual_reconstruction/rebuild_S33_powerpoint.ps1" -Root (Get-Location).Path -Matlab matlab -Python python
+```
+
+This entry extracts the quantitative panels, constructs the native PowerPoint diagram, binds the exact SVG layer, opens the composition in PowerPoint and exports PDF and EMF. Use these PowerPoint exports for the final Figure S23. The finalizer reads the Figure S23 entry in the publication-root caption JSON. A later MATLAB change requires this full sequence again.
+
+The PDF exports contain vector graphics. EMF exports retain editable drawing records and nested vector metafiles. Some EMF polygon fills use small pixel-pattern brushes. Those textures are distinct from whole-page bitmap rendering.
+
+## Original model inputs and source-generation programs
+
+`Numerical_Tables/Finite_element_inputs.zip` contains three uniform-preload and two spatial-preload input decks. The uniform cases contain four installation and 30 service steps. Each spatial case contains four installation and four service steps. The archive manifest supplies member sizes, hashes, step cards and keyword counts. The five decks contain their text model definitions without external include-file dependencies.
+
+The local data are sufficient for the documented numerical reproduction and for editing the supplied native figures. The source-generation programs and editable native graphics use the supplied scientific records. Logical source identifiers preserve the identity of the original extractions. Repeating an original Abaqus database extraction requires the corresponding solver database. The compact package does not contain the multi-terabyte solver archive.
+
+A new solution of the input decks requires a compatible licensed Abaqus installation and a separate resource assessment. The numerical launcher and vector finalizer operate on the supplied saved records.
+
+
+## Embedded-font PDF export
+
+After rebuilding MATLAB figure sources, export their final PDFs with the embedded Times New Roman family. This step preserves the registered figure canvas and the plotted numerical arrays. Mathematical symbol fonts remain available for Greek letters and operators.
+
+```powershell
+python "Data and Code/export_figure_pdfs.py" --root . --matlab matlab
+```
+
+Run the command from the publication root. Use `--figures "Figure 2"` to export one selected MATLAB figure. The entry reads the current native sources from `Figure_Register.json` and synchronizes their source PDFs with the corresponding files under `Figures`. It does not replace PowerPoint compositions or their exports. An optional `--receipt` path records the operation outside the publication files. This final step follows any MATLAB renderer that uses `print -dpdf`, because that older export route may substitute unembedded Base14 fonts.
+
+
+## Decision-specific numerical comparisons
+
+The `Validation_Domains` module reproduces the finite-block competition intervals, local increment-refinement criteria, population tie margins and exposure-family summaries used in Tables S6–S8. It uses the supplied full-precision input subset and Python standard-library arithmetic. Run `python Validation_Domains/build_validation_tables.py` from this directory. The module verifies its input hashes and writes its scientific tables to `Validation_Domains/results`. See its README for exact scope and numerical tolerances. The original MATLAB analysis and its source contracts remain available through the entry described above.
+
+## Local software discovery
+
+The MATLAB and figure-export Python executables are supplied to the numerical launcher. PowerPoint is discovered from the local Windows Program Files directory. If Office uses a different installation layout, set `MML2OMML_XSL` to its `MML2OMML.XSL` file when rebuilding native mathematical objects. Optional browser-based SVG utilities accept `CHROME_EXECUTABLE`. Windows font lookup uses `WINDIR` rather than a user-specific path.
+
+The supported numerical source contract contains 263 files. Full-precision data and the expected numerical result tables are included in that contract. Independent output checks are generated in the selected reproduction directory.

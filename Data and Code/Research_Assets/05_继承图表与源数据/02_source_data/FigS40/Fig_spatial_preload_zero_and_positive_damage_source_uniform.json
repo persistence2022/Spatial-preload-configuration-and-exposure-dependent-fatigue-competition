@@ -1,0 +1,558 @@
+[
+  {
+    "population": "main",
+    "resistance": "EC3",
+    "point_count": 34560,
+    "zero_categories": {
+      "00": 18728,
+      "0+": 4854,
+      "+0": 946,
+      "++": 10032
+    },
+    "directions": {
+      "increased": 11838,
+      "decreased": 3994,
+      "unchanged": 18728
+    },
+    "Dg_L0": 3.29723303834029e-07,
+    "Dg_L1": 7.31148616747377e-06,
+    "max_abs_delta_D": 7.073139572608381e-06,
+    "max_abs_delta_over_own_Dg_L0": 21.451742992872436,
+    "max_abs_range_change_MPa": 74.59509846921439,
+    "CSV_exact_controllers_L0": [
+      [
+        "main_03",
+        "LS2-1",
+        30,
+        1,
+        -180.0
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "main",
+    "resistance": "F1",
+    "point_count": 34560,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 34560
+    },
+    "directions": {
+      "increased": 16551,
+      "decreased": 18009,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.89005997806454e-07,
+    "Dg_L1": 4.1911345739368e-06,
+    "max_abs_delta_D": 4.054508089055466e-06,
+    "max_abs_delta_over_own_Dg_L0": 21.451742992872457,
+    "max_abs_range_change_MPa": 74.59509846921439,
+    "CSV_exact_controllers_L0": [
+      [
+        "main_03",
+        "LS2-1",
+        30,
+        1,
+        -180.0
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "main",
+    "resistance": "W3",
+    "point_count": 34560,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 34560
+    },
+    "directions": {
+      "increased": 16551,
+      "decreased": 18009,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.01268781874672e-06,
+    "Dg_L1": 2.24559589590394e-05,
+    "max_abs_delta_D": 2.172391881976724e-05,
+    "max_abs_delta_over_own_Dg_L0": 21.451742992872454,
+    "max_abs_range_change_MPa": 74.59509846921439,
+    "CSV_exact_controllers_L0": [
+      [
+        "main_03",
+        "LS2-1",
+        30,
+        1,
+        -180.0
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "side",
+    "resistance": "EC3",
+    "point_count": 103680,
+    "zero_categories": {
+      "00": 82385,
+      "0+": 23,
+      "+0": 30,
+      "++": 21242
+    },
+    "directions": {
+      "increased": 7919,
+      "decreased": 13376,
+      "unchanged": 82385
+    },
+    "Dg_L0": 3.94592461666436e-06,
+    "Dg_L1": 3.93869857180625e-06,
+    "max_abs_delta_D": 1.7910021142489685e-08,
+    "max_abs_delta_over_own_Dg_L0": 0.004538865508695325,
+    "max_abs_range_change_MPa": 0.3211093729024004,
+    "CSV_exact_controllers_L0": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_control_set_changed": false,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "side",
+    "resistance": "F1",
+    "point_count": 103680,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 103680
+    },
+    "directions": {
+      "increased": 42269,
+      "decreased": 61411,
+      "unchanged": 0
+    },
+    "Dg_L0": 2.09004968078982e-06,
+    "Dg_L1": 2.08622224002087e-06,
+    "max_abs_delta_D": 9.486454407599946e-09,
+    "max_abs_delta_over_own_Dg_L0": 0.004538865508696932,
+    "max_abs_range_change_MPa": 0.3211093729024004,
+    "CSV_exact_controllers_L0": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_control_set_changed": false,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "side",
+    "resistance": "W3",
+    "point_count": 103680,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 103680
+    },
+    "directions": {
+      "increased": 42269,
+      "decreased": 61411,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.11984163300401e-05,
+    "Dg_L1": 1.11779090303317e-05,
+    "max_abs_delta_D": 5.08281056324399e-08,
+    "max_abs_delta_over_own_Dg_L0": 0.004538865508696254,
+    "max_abs_range_change_MPa": 0.3211093729024004,
+    "CSV_exact_controllers_L0": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_control_set_changed": false,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "all96",
+    "resistance": "EC3",
+    "point_count": 138240,
+    "zero_categories": {
+      "00": 101113,
+      "0+": 4877,
+      "+0": 976,
+      "++": 31274
+    },
+    "directions": {
+      "increased": 19757,
+      "decreased": 17370,
+      "unchanged": 101113
+    },
+    "Dg_L0": 3.94592461666436e-06,
+    "Dg_L1": 7.31148616747377e-06,
+    "max_abs_delta_D": 7.073139572608381e-06,
+    "max_abs_delta_over_own_Dg_L0": 1.7925176630940238,
+    "max_abs_range_change_MPa": 74.59509846921439,
+    "CSV_exact_controllers_L0": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "all96",
+    "resistance": "F1",
+    "point_count": 138240,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 138240
+    },
+    "directions": {
+      "increased": 58820,
+      "decreased": 79420,
+      "unchanged": 0
+    },
+    "Dg_L0": 2.09004968078982e-06,
+    "Dg_L1": 4.1911345739368e-06,
+    "max_abs_delta_D": 4.054508089055466e-06,
+    "max_abs_delta_over_own_Dg_L0": 1.9399099104301132,
+    "max_abs_range_change_MPa": 74.59509846921439,
+    "CSV_exact_controllers_L0": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "all96",
+    "resistance": "W3",
+    "point_count": 138240,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 138240
+    },
+    "directions": {
+      "increased": 58820,
+      "decreased": 79420,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.11984163300401e-05,
+    "Dg_L1": 2.24559589590394e-05,
+    "max_abs_delta_D": 2.172391881976724e-05,
+    "max_abs_delta_over_own_Dg_L0": 1.9399099104301163,
+    "max_abs_range_change_MPa": 74.59509846921439,
+    "CSV_exact_controllers_L0": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "weld_DNV_sector",
+    "resistance": "characteristic",
+    "point_count": 68404,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 68404
+    },
+    "directions": {
+      "increased": 30794,
+      "decreased": 37610,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.43806199059715e-05,
+    "Dg_L1": 1.29960131418927e-05,
+    "max_abs_delta_D": 1.3846067640787993e-06,
+    "max_abs_delta_over_own_Dg_L0": 0.09628282877456808,
+    "max_abs_range_change_MPa": 8.947099765655992,
+    "CSV_exact_controllers_L0": [
+      [
+        "TC1-18",
+        0,
+        -22.5
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "TC1-18",
+        0,
+        -22.5
+      ]
+    ],
+    "CSV_control_set_changed": false,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "weld_DNV_normal",
+    "resistance": "characteristic",
+    "point_count": 1396,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 1396
+    },
+    "directions": {
+      "increased": 628,
+      "decreased": 768,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.0674973257261e-05,
+    "Dg_L1": 1.03141808681853e-05,
+    "max_abs_delta_D": 9.868648158994098e-07,
+    "max_abs_delta_over_own_Dg_L0": 0.09244658437229855,
+    "max_abs_range_change_MPa": 7.766447297073995,
+    "CSV_exact_controllers_L0": [
+      [
+        "TC1-18",
+        1,
+        0.0
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "DB3-04",
+        2,
+        0.0
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "weld_IIW_sector",
+    "resistance": "characteristic",
+    "point_count": 69188,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 69188
+    },
+    "directions": {
+      "increased": 31240,
+      "decreased": 37948,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.66813263351618e-05,
+    "Dg_L1": 1.66813792067832e-05,
+    "max_abs_delta_D": 1.5172887618504017e-06,
+    "max_abs_delta_over_own_Dg_L0": 0.09095732146023536,
+    "max_abs_range_change_MPa": 9.254018011720973,
+    "CSV_exact_controllers_L0": [
+      [
+        "DB3_pipe_long_Bplus",
+        1,
+        45.0
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "DB3_pipe_long_Bplus",
+        1,
+        45.0
+      ]
+    ],
+    "CSV_control_set_changed": false,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  },
+  {
+    "population": "weld_IIW_normal",
+    "resistance": "characteristic",
+    "point_count": 1412,
+    "zero_categories": {
+      "00": 0,
+      "0+": 0,
+      "+0": 0,
+      "++": 1412
+    },
+    "directions": {
+      "increased": 642,
+      "decreased": 770,
+      "unchanged": 0
+    },
+    "Dg_L0": 1.15555046768122e-05,
+    "Dg_L1": 1.10214889010043e-05,
+    "max_abs_delta_D": 1.0688068729537008e-06,
+    "max_abs_delta_over_own_Dg_L0": 0.09249330971224624,
+    "max_abs_range_change_MPa": 7.978445913770003,
+    "CSV_exact_controllers_L0": [
+      [
+        "TC1-18",
+        1,
+        0.0
+      ]
+    ],
+    "CSV_exact_controllers_L1": [
+      [
+        "DB3-04",
+        2,
+        0.0
+      ]
+    ],
+    "CSV_control_set_changed": true,
+    "positive_control_defined_L0": true,
+    "positive_control_defined_L1": true,
+    "unserialized_double_tie_set_verified": false,
+    "threshold_for_effect_screening": null
+  }
+]

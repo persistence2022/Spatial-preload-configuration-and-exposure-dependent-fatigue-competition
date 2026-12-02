@@ -1,0 +1,472 @@
+{
+  "datasets": [
+    {
+      "data_key": "Data001",
+      "path": "Data and Code/Baseline_Data/Data001/three_retention_raw_byte_difference_verified.json",
+      "bytes": 1107,
+      "sha256": "fdfaa28208cecdbda18c973c536e4561d6a7d8429b54723e698acebd61aebf53"
+    },
+    {
+      "data_key": "Data002",
+      "path": "Data and Code/Baseline_Data/Data002/preload_and_geometry_contract.csv",
+      "bytes": 633,
+      "sha256": "550324ae89c0dbd53841f7ec893dd3625fb4aab340bc84c10e17475bb0e6d469"
+    },
+    {
+      "data_key": "Data003",
+      "path": "Data and Code/Baseline_Data/Data003/model_contract.csv",
+      "bytes": 29164,
+      "sha256": "5cb16ae030f1d889da33751b8e6b65e065da307d60e94ac28859cd9d71c69f7e"
+    },
+    {
+      "data_key": "Data004",
+      "path": "Data and Code/Baseline_Data/Data004/native_model_cards.json",
+      "bytes": 508406,
+      "sha256": "d083716f051a25bc79e97cda200dfa41ccabb2a1cbe70704832d2ccf5b031f8b"
+    },
+    {
+      "data_key": "Data005",
+      "path": "Data and Code/Baseline_Data/Data005/spatial_pair_native_input_contract.json",
+      "bytes": 8454,
+      "sha256": "51a2e09299ca626c39bb4edf27659ee6c8eec175be44c432ce460a29b466fe62"
+    },
+    {
+      "data_key": "Data006",
+      "path": "Data and Code/Baseline_Data/Data006/spectrum_registration_independent_verified.json",
+      "bytes": 1604,
+      "sha256": "0383d0869e82a312e14eb36412bf2245ed92e191facd9dc04bc7755731bc9f07"
+    },
+    {
+      "data_key": "Data007",
+      "path": "Data and Code/Baseline_Data/Data007/axis_mapping_independently_verified.json",
+      "bytes": 1129,
+      "sha256": "0c37cda1a1daae36c650bbf0322889eeef76fecac5bd79a42691bb500e0ea5f2"
+    },
+    {
+      "data_key": "Data008",
+      "path": "Data and Code/Baseline_Data/Data008/verified_dimensionless_bin_axes.csv",
+      "bytes": 326739,
+      "sha256": "0a98ce5dcff92c284365fcd0634ea02cc33404f41a3a7162f370100e30603a9b"
+    },
+    {
+      "data_key": "Data009",
+      "path": "Data and Code/Baseline_Data/Data009/frozen_pointwise_inputs_manifest.json",
+      "bytes": 5324,
+      "sha256": "ec6e858812d11f2e38d55087bb88f0eb766307260786e122b86bd2375fd7e949"
+    },
+    {
+      "data_key": "Data010",
+      "path": "Data and Code/Baseline_Data/Data010/pointwise_weight_mixture_envelope_summary.csv",
+      "bytes": 10761,
+      "sha256": "27116ecdeaacf0ec12f36fee4014e464f4032886a962d074bb0f5cac3a497dc2"
+    },
+    {
+      "data_key": "Data011",
+      "path": "Data and Code/Baseline_Data/Data011/fixed_controller_kernel_index.json",
+      "bytes": 37711,
+      "sha256": "2f49e01df47cf5f4373fab4943412c650bcd7784bdf6c1f2c55edaf2eb264981"
+    },
+    {
+      "data_key": "Data012",
+      "path": "Data and Code/Baseline_Data/Data012/findings_and_derivations.md",
+      "bytes": 12905,
+      "sha256": "883441ff84fa89731cf46de90a08413bd9c111b92944d7eeb94621876bc9f046"
+    },
+    {
+      "data_key": "Data013",
+      "path": "Data and Code/Baseline_Data/Data013/fixed_controller_kernel_sum_verification.csv",
+      "bytes": 31165,
+      "sha256": "623a989c28b283b84320dd1bf350955bd6d09bcd6476f8acea6c753894a7767b"
+    },
+    {
+      "data_key": "Data014",
+      "path": "Data and Code/Baseline_Data/Data014/preload_pairs.csv",
+      "bytes": 11515,
+      "sha256": "858924727ba5a1aa5f07daefa7ec27c43e4e7690d402fb3896980072460011c4"
+    },
+    {
+      "data_key": "Data015",
+      "path": "Data and Code/Baseline_Data/Data015/cases.csv",
+      "bytes": 21102,
+      "sha256": "f6a259bc2e2a01399665dfc64670a7120570b7b2ecdcc0f27308823d673e99c1"
+    },
+    {
+      "data_key": "Data016",
+      "path": "Data and Code/Baseline_Data/Data016/branches.csv",
+      "bytes": 9816,
+      "sha256": "b81bc19041b04decbbf0c3f3d6c8f9c79812ba022af5556e537112167964ec1f"
+    },
+    {
+      "data_key": "Data017",
+      "path": "Data and Code/Baseline_Data/Data017/spatial_retained_cut_fields.csv",
+      "bytes": 42879,
+      "sha256": "68c9bac33e03ee34a6fe3ac8f6af8b67beabdb2159d4fc1e9ae5c23170fdc593"
+    },
+    {
+      "data_key": "Data018",
+      "path": "Data and Code/Baseline_Data/Data018/spatial_retained_summary.csv",
+      "bytes": 572,
+      "sha256": "dfeb2d63bfcceb1146431969cf41395aa759f857be15f4bea31ac3883ee0e3c6"
+    },
+    {
+      "data_key": "Data019",
+      "path": "Data and Code/Baseline_Data/Data019/spatial_pairs.csv",
+      "bytes": 2545,
+      "sha256": "bbf3fe7937f9db397dfdb53cd4a287f3a3e374de87f473681ecc4543241211f9"
+    },
+    {
+      "data_key": "Data020",
+      "path": "Data and Code/Baseline_Data/Data020/mean_model_bounds.csv",
+      "bytes": 3447,
+      "sha256": "37de4e37e2fe59d08f655f145607ba7f59a570e36f09f30d3b893f2667b5fddd"
+    },
+    {
+      "data_key": "Data021",
+      "path": "Data and Code/Baseline_Data/Data021/selected_material_point_activation.csv",
+      "bytes": 1690010,
+      "sha256": "87a399a018d762ab2ea34237bfd4e0dc75f9e857b4279ed5b0f550a8c194c392"
+    },
+    {
+      "data_key": "Data022",
+      "path": "Data and Code/Baseline_Data/Data022/uniquely_paired_cycle_activation.csv",
+      "bytes": 15342274,
+      "sha256": "65973bd95434427144c37ac87362be9a403d5732edd835045c61571c433d87c8"
+    },
+    {
+      "data_key": "Data023",
+      "path": "Data and Code/Baseline_Data/Data023/unpaired_or_ambiguous_cycles_retained.csv",
+      "bytes": 208563,
+      "sha256": "6332910b1d3211352a3aa1e4752a5f253183dc5709ae63a70168f284e88407d7"
+    },
+    {
+      "data_key": "Data024",
+      "path": "Data and Code/Baseline_Data/Data024/activation_summary_counts.csv",
+      "bytes": 1080,
+      "sha256": "5289d9e84e387f3a5fb4a2cdbf26f8e04a3f254a602ee2b24f2eb690c5086467"
+    },
+    {
+      "data_key": "Data025",
+      "path": "Data and Code/Baseline_Data/Data025/interaction.csv",
+      "bytes": 9820,
+      "sha256": "d7806bceea25014339059979112aee5eb540c7a786bb706cc5fb94d722c12508"
+    },
+    {
+      "data_key": "Data026",
+      "path": "Data and Code/Baseline_Data/Data026/block_tower48_scope_independently_verified.json",
+      "bytes": 4803,
+      "sha256": "ce365222bda3044f47a2af26fd22b1c28d6d24fa746771f554031b668d23c619"
+    },
+    {
+      "data_key": "Data027",
+      "path": "Data and Code/Baseline_Data/Data027/weld_definition.csv",
+      "bytes": 7203,
+      "sha256": "db903e7bceb14af262fb5fd8855e63a77f69a2ead3a293c473fba94c998cb194"
+    },
+    {
+      "data_key": "Data028",
+      "path": "Data and Code/Baseline_Data/Data028/spectrum_distance_weights.csv",
+      "bytes": 128773,
+      "sha256": "9b3e17564971f52d05afc80edd6c53df3865ca014215682a578bd3e42ffbe80a"
+    },
+    {
+      "data_key": "Data029",
+      "path": "Data and Code/Baseline_Data/Data029/group_concentration.csv",
+      "bytes": 18265,
+      "sha256": "b818c848e4e602f8ff68a0af96284f75d5d939091a589d5cddb33880ffb1205e"
+    },
+    {
+      "data_key": "Data030",
+      "path": "Data and Code/Baseline_Data/Data030/bin_damage_allocations.csv",
+      "bytes": 9344429,
+      "sha256": "d225d4025ddc5c0d6995ba6634c24bb38a3838c76e90e34c80d03c69bfeaf52b"
+    },
+    {
+      "data_key": "Data031",
+      "path": "Data and Code/Baseline_Data/Data031/population_allocation_overlap.csv",
+      "bytes": 5028,
+      "sha256": "08e2f51dc1f525658d623fc8a07377b65794f7cb95559ff78ab5e8d7ab64383a"
+    },
+    {
+      "data_key": "Data032",
+      "path": "Data and Code/Baseline_Data/Data032/pointwise_weight_mixture_envelope_summary.csv",
+      "bytes": 10761,
+      "sha256": "27116ecdeaacf0ec12f36fee4014e464f4032886a962d074bb0f5cac3a497dc2"
+    },
+    {
+      "data_key": "Data033",
+      "path": "Data and Code/Baseline_Data/Data033/pointwise_weight_mixture_envelope_segments.csv",
+      "bytes": 33303,
+      "sha256": "606cb7d0cc407cd6b7be5c41d2b965a4af5f2d24ff711034b3fdf40c3cff4ea4"
+    },
+    {
+      "data_key": "Data034",
+      "path": "Data and Code/Baseline_Data/Data034/MATLAB_pointwise_envelope_full_population_checks.csv",
+      "bytes": 11424,
+      "sha256": "849df0dc6ce18f28617779a7da130f97895252de9b41f4701576c913638a5700"
+    },
+    {
+      "data_key": "Data035",
+      "path": "Data and Code/Baseline_Data/Data035/spectrum_distance_switches.csv",
+      "bytes": 4090,
+      "sha256": "6b0fb1b5ca51ac8588a0149ce1509eb0224ea322f4cd81165385408300be3500"
+    },
+    {
+      "data_key": "Data036",
+      "path": "Data and Code/Baseline_Data/Data036/three_group_mixture_summary.csv",
+      "bytes": 4321,
+      "sha256": "7f0a57fadbd02d5a8f9021d9901499cbd022891ec2e0d91eb9ff7f989601a708"
+    },
+    {
+      "data_key": "Data037",
+      "path": "Data and Code/Baseline_Data/Data037/continuous_weight_family_system_verification.json",
+      "bytes": 644,
+      "sha256": "83ff6abf9797caa0c38deab64bd5cf0dede07d4024c5f392f728779c33bc2364"
+    },
+    {
+      "data_key": "Data038",
+      "path": "Data and Code/Baseline_Data/Data038/independent_system_implementations_crosscheck.json",
+      "bytes": 1016,
+      "sha256": "d755886419be10d7e3a30116272787d2725d791bc0ebac3869f5179a0e6615af"
+    },
+    {
+      "data_key": "Data039",
+      "path": "Data and Code/Baseline_Data/Data039/three_group_identity.csv",
+      "bytes": 29640,
+      "sha256": "cde357ebc31910332c8687d213fe4cad54907658c5374b06943c021967daf54a"
+    },
+    {
+      "data_key": "Data040",
+      "path": "Data and Code/Baseline_Data/Data040/stress_test.csv",
+      "bytes": 43353,
+      "sha256": "751b3c10116dd167017d93344d5aac2c2058b809c42df456a54ac9ff759b15da"
+    },
+    {
+      "data_key": "Data041",
+      "path": "Data and Code/Baseline_Data/Data041/selective_group_counts.csv",
+      "bytes": 1202,
+      "sha256": "95c2bf9bbf9e88a3978c04fc88f91365dd90101e3b6290fa41c9bbfb1e8c0c31"
+    },
+    {
+      "data_key": "Data042",
+      "path": "Data and Code/Baseline_Data/Data042/selective_group_perturbations.csv",
+      "bytes": 296134,
+      "sha256": "9d587d669c23703e73cd4867b2a34840cd6743f313134a0bd34f2f1708fc9d51"
+    },
+    {
+      "data_key": "Data043",
+      "path": "Data and Code/Baseline_Data/Data043/group_review_summary.json",
+      "bytes": 269,
+      "sha256": "d75e2ea5b820af7b3f68956b82f1e97e7094bfbb5d9998ec87791e90a4bf9bc3"
+    },
+    {
+      "data_key": "Data048",
+      "path": "Data and Code/Baseline_Data/Data048/claim_source_contract.csv",
+      "bytes": 2060,
+      "sha256": "d9ecdc3836be1fb7d462d3030045901edb73c460bdb6c197e2734abe5c24d513"
+    },
+    {
+      "data_key": "Data049",
+      "path": "Data and Code/Baseline_Data/Data049/resistance_and_analysis_configurations.json",
+      "bytes": 32856,
+      "sha256": "a398345760321514b0daf070d0aff3d9c2c00499367d6a72da75cdba775fc2e0"
+    },
+    {
+      "data_key": "Data050",
+      "path": "Data and Code/Baseline_Data/Data050/figure_data_and_word_readback.json",
+      "bytes": 1441,
+      "sha256": "2061b670f588dd6265ba090fbdabd18fdd235572f73895fd2a88cfa66b8d748b"
+    },
+    {
+      "data_key": "Data051",
+      "path": "Data and Code/Baseline_Data/Data051/Fig_two_cycles_bolt_weld_damage_source_data.mat",
+      "bytes": 3151,
+      "sha256": "535c3f8b276b6cd78bc0d3e23d597fa9ba2580e00145e41e0b21f5b04cdd3abc"
+    },
+    {
+      "data_key": "Data052",
+      "path": "Data and Code/Baseline_Data/Data052/nodal_force_exact_source_and_display.csv",
+      "bytes": 3182209,
+      "sha256": "30d0d9332bc8a7b706770395451a3e3d867bb24f5a6683c17251cd787aa23a10"
+    },
+    {
+      "data_key": "Data053",
+      "path": "Data and Code/Baseline_Data/Data053/Fig_bolt_spatial_damage_and_axial_bending_source_data.mat",
+      "bytes": 17786,
+      "sha256": "53e26e3b310dcb7f485e19fef0e4670b4dc7068e57e05edb44fb711c9fce6100"
+    },
+    {
+      "data_key": "Data054",
+      "path": "Data and Code/Baseline_Data/Data054/Fig08_per_bolt_data.csv",
+      "bytes": 36627,
+      "sha256": "eea745f8b2d3d8458b6351428b0e126c7ae3499000a0acb910c424477c52679f"
+    },
+    {
+      "data_key": "Data055",
+      "path": "Data and Code/Baseline_Data/Data055/Fig08_control_components.csv",
+      "bytes": 2578,
+      "sha256": "957c11c72b9a72325a7a4d8b4700e304af2b7a67428d26d11e61341f2a6acf84"
+    },
+    {
+      "data_key": "Data056",
+      "path": "Data and Code/Baseline_Data/Data056/Fig_registered_weld_damage_gain_source_data.mat",
+      "bytes": 97679,
+      "sha256": "6d2d3546279a572d9caeb32e1d36f869e5f74de6349e2e4effb674c2818e299b"
+    },
+    {
+      "data_key": "Data057",
+      "path": "Data and Code/Baseline_Data/Data057/My1516_fresh_full_pair_own_load_and_response_independently_verified.json",
+      "bytes": 670105,
+      "sha256": "c3ae2e87ddfda361f7b36cfe4cac3637f3f7f9a9cb0e8a863b36ab0242a90e7a"
+    },
+    {
+      "data_key": "Data058",
+      "path": "Data and Code/Baseline_Data/Data058/My1516_ON_NO_own_FIL_section_vectors_in_global_axes_verified.json",
+      "bytes": 2760325,
+      "sha256": "8da67ce428c6fe038b931d6c4378895549a23f6426591db7ea08fdd8718eeace"
+    },
+    {
+      "data_key": "Data059",
+      "path": "Data and Code/Baseline_Data/Data059/Fig19_group_stability_and_local_deviations_data.json",
+      "bytes": 25563,
+      "sha256": "a3f131e326d5cfa968ecb9b945a64e7dc60f48f07e50dd32d128e4fd76dc4346"
+    },
+    {
+      "data_key": "Data060",
+      "path": "Data and Code/Baseline_Data/Data060/Fig19_group_stability_and_local_deviations_point_quantiles.csv",
+      "bytes": 7114,
+      "sha256": "feb4865925767ffd43ee3c76c6376e47c75d2c4662f515348852f4c3793d03a9"
+    },
+    {
+      "data_key": "Data061",
+      "path": "Data and Code/Baseline_Data/Data061/Computational_Cost.json",
+      "bytes": 764,
+      "sha256": "0fe0f523b8789e2785748e28f94abcde998a26a5010dff341cbff83ccaf4caa7"
+    },
+    {
+      "data_key": "Data062",
+      "path": "Data and Code/Research_Assets/05_继承图表与源数据/02_source_data/FigS08/Point_force_endpoint_work_difference.csv",
+      "bytes": 784,
+      "sha256": "1d0ed92dc3f846698aaedb7e9a49dbb865a5427e16cba608fb12315cebb9c146"
+    }
+  ],
+  "graphical_abstract": {
+    "native_source": "Graphical_Abstract.pptx",
+    "vector_export": "Graphical_Abstract.pdf",
+    "data": "Data and Code/Graphical_Abstract/spatial_comparison.csv",
+    "data_sha256": "bbf3fe7937f9db397dfdb53cd4a287f3a3e374de87f473681ecc4543241211f9",
+    "equation": "Data and Code/Graphical_Abstract/exposure_equation.xml",
+    "reproduction_entry": "Data and Code/Graphical_Abstract/rebuild_graphical_abstract.py",
+    "related_data_keys": [
+      "Data005",
+      "Data017",
+      "Data019",
+      "Data032",
+      "Data035",
+      "Data036"
+    ],
+    "chart_coordinate_fields": [
+      "delta_C",
+      "Gnode"
+    ],
+    "records": 12,
+    "comparison": "225-degree arrangement against the 45-degree arrangement under matched finite-block assessment definitions",
+    "exposure_family": "Normalized mixture from source-count to equal-bin weights"
+  },
+  "numerical_comparisons": {
+    "purpose": "Decision-specific validation tables S6-S8",
+    "entry": "Data and Code/Validation_Domains/build_validation_tables.py",
+    "run_guide": "Data and Code/Validation_Domains/README.md",
+    "files": [
+      {
+        "path": "Data and Code/Validation_Domains/Readme.md",
+        "bytes": 1803,
+        "sha256": "8f5fb5e50ba841b36383c8f0157446af1806dbe5fedcad70679688ecaee5a524"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/build_validation_tables.py",
+        "bytes": 14833,
+        "sha256": "84dee81eed28a5e0f8abb5d1a0767eb8d82196d57c58cd2f820495a9f806e08c"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/input_manifest.json",
+        "bytes": 1839,
+        "sha256": "21926959f71fe9a0733d4b298bf4e8771629796d1b212b42719515a91109a486"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/Fig19_group_stability_and_local_deviations_data.json",
+        "bytes": 25563,
+        "sha256": "a3f131e326d5cfa968ecb9b945a64e7dc60f48f07e50dd32d128e4fd76dc4346"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/G04_registered167_325_functional_comparison_exact_words_and_ratios.csv",
+        "bytes": 752690,
+        "sha256": "c4f28b88328f0dc302ff7b4af5a60a24a9e281d1406dfaa7a733e10815161a46"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/component_validation_literature.json",
+        "bytes": 993,
+        "sha256": "ffe118ad09d32500cc62c20b91886068663d26187dc428432d476b2d5876e604"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/current_model_parameters.json",
+        "bytes": 92902,
+        "sha256": "1431894fd4971e670763c827cca2b6b3a8f6aeb33dd87dea04cecf40d44cb941"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/local_refinement_scope.json",
+        "bytes": 2165,
+        "sha256": "1aef177baea438d08b7c767088d4e87aabb57eb6a4d7608977694893949a25b4"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/pointwise_weight_mixture_envelope_summary.csv",
+        "bytes": 10761,
+        "sha256": "27116ecdeaacf0ec12f36fee4014e464f4032886a962d074bb0f5cac3a497dc2"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/spectrum_distance_switches.csv",
+        "bytes": 4090,
+        "sha256": "6b0fb1b5ca51ac8588a0149ce1509eb0224ea322f4cd81165385408300be3500"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/three_group_identity.csv",
+        "bytes": 29640,
+        "sha256": "cde357ebc31910332c8687d213fe4cad54907658c5374b06943c021967daf54a"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/inputs/three_group_mixture_summary.csv",
+        "bytes": 4321,
+        "sha256": "7f0a57fadbd02d5a8f9021d9901499cbd022891ec2e0d91eb9ff7f989601a708"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/results/component_model_applicability.csv",
+        "bytes": 1395,
+        "sha256": "46f720a48db9af05acc9ea9623fa4f39f828688517cf0a151edb2074b5b0b889"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/results/finite_block_competition_envelopes.csv",
+        "bytes": 2365,
+        "sha256": "13626b1d97b7a578f0e18357bbf18f3582372d0ef93867a4ca31117d9e7bbc98"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/results/local_refinement_exact_checks.csv",
+        "bytes": 315911,
+        "sha256": "9ef56290b5f888e2d7fb64f4d054d5f89e7f489b7f26a122fd043578771c2b49"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/results/new_scientific_tables.json",
+        "bytes": 10637,
+        "sha256": "0db19ebcdb48cb81e3166cf9cf2a84919d261c5c2f736cd79c49093abe27fd0a"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/results/three_group_margin_checks.csv",
+        "bytes": 22664,
+        "sha256": "4b2f81684f7edc2e7738cb9d32832b84fb41b56bb7272479fa2915b12a1b2d96"
+      },
+      {
+        "path": "Data and Code/Validation_Domains/results/validation_domains.csv",
+        "bytes": 1704,
+        "sha256": "0251c88dbbb17cae54e7923a9021e1cb2677afb70abba5297d48863d3831dc8c"
+      }
+    ]
+  }
+}

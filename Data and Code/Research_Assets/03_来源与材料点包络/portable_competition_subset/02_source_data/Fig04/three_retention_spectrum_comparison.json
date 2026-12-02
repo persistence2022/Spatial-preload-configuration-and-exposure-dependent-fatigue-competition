@@ -1,0 +1,2655 @@
+{
+  "status": "completed_verified_three_retention_memoryless_comparison",
+  "sources": [
+    {
+      "job": "kk_r100_service",
+      "output_id": "kk_r100_service_tower48",
+      "spectrum_result_sha256": "1e49f356142f8329e086beea7494ed0850bad9bb7e843f9448cb13d41e54bf44",
+      "independent_check_sha256": "1ea804a76feec512065dd6b29d021fe4748137c6ba02b9f249360a4d81645f36",
+      "source_bolt_mat_sha256": "c98759c631d8955cb737458f6a937c32770b32fcf7184b02e5f7749567d31f85",
+      "source_weld_mat_sha256": "d3b7876532a96a4e18b500ab3e593b44b43e51bd4e96c45a0da309cc4c522b20",
+      "source_discretization": "Last converged exported frame per prescribed step; no unobserved intrastep stress extrema invented. Piecewise-linear interpolation between retained native states is not a separately solved response trajectory.",
+      "support_interval_sha256": "fe665f6ef4a24277302c3bdaade5256b0528f6e9933f33964531210460dd44d1"
+    },
+    {
+      "job": "kk_r060",
+      "output_id": "kk_r060_tower48",
+      "spectrum_result_sha256": "67182d9479e012c9d3678b07e25d95b362121317590376ef337dfec1048596bf",
+      "independent_check_sha256": "0e0e7d3307cc45c08a2882f4ae760460f929c4dd7ba30cfc14bb82ab8de96ee0",
+      "source_bolt_mat_sha256": "c3c4beae2177e59bf54ff7fd2e872a312c271e0955b6f1143ef2304ebccea3ba",
+      "source_weld_mat_sha256": "b1e705bb061bc2e23905e01c3b4355f68d99fcb68e1eef40b3aaff3cab8f42c7",
+      "source_discretization": "Last converged exported frame per prescribed step; no unobserved intrastep stress extrema invented. Piecewise-linear interpolation between retained native states is not a separately solved response trajectory.",
+      "support_interval_sha256": "770f073f7bb82b29218a7ecb9393d43465f598dcceca049534778f33589aa1cb"
+    },
+    {
+      "job": "kk_r030",
+      "output_id": "kk_r030_tower48",
+      "spectrum_result_sha256": "166dbd09b60a65d11bbaa979c5ed5314777d7165af2c1fc4929565bef5534aa3",
+      "independent_check_sha256": "12a11c5e02629fae3c5b02154445ed3d3b72c8d994ea3e30a3a63effd7b2b2f2",
+      "source_bolt_mat_sha256": "04891c6946b4cf34e3837d22a3839c2d6955c970483749012786b10dd44d3833",
+      "source_weld_mat_sha256": "f25b01da98c7fe753eaf61ef19e9eb7a4ce607c408a6304b96bd50ad753bf541",
+      "source_discretization": "Last converged exported frame per prescribed step; no unobserved intrastep stress extrema invented. Piecewise-linear interpolation between retained native states is not a separately solved response trajectory.",
+      "support_interval_sha256": "d9d2bf3040d96150185c563877177fb5f9d240e8f25a2f815a7c393d39f3728d"
+    }
+  ],
+  "controllers": [
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "weld95",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "weld95",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "weld95",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "weld95",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "weld_normal",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "population": "weld_normal",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "weld_normal",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "population": "weld_normal",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "weld95",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "weld95",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "weld95",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "weld95",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "weld_normal",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "population": "weld_normal",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "weld_normal",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "population": "weld_normal",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -180
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -177.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -177.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -177.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "weld95",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "weld95",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -180
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_16",
+        "instance": "LS2-1",
+        "element": 160,
+        "integration_point": 1,
+        "angle_deg": -2.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -177.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -177.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "main",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "main_03",
+        "instance": "LS2-1",
+        "element": 30,
+        "integration_point": 1,
+        "angle_deg": -177.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "source_counts",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "EC3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "F1",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "side",
+      "weight_rule": "equal_bin",
+      "scenario": "W3",
+      "point": {
+        "bolt_id": "side_59",
+        "instance": "LS1-1",
+        "element": 590,
+        "integration_point": 1,
+        "angle_deg": 57.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "weld95",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "weld95",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 0,
+        "thickness_mm": 28,
+        "angle_deg": -22.5
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "weld_normal",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "population": "weld_normal",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 1.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "weld_normal",
+      "weight_rule": "source_counts",
+      "scenario": "D",
+      "point": {
+        "hotspot": "DB3-04",
+        "station": 2.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "population": "weld_normal",
+      "weight_rule": "equal_bin",
+      "scenario": "D",
+      "point": {
+        "hotspot": "TC1-18",
+        "station": 1.0,
+        "thickness_mm": 28.0,
+        "angle_deg": 0.0
+      }
+    }
+  ],
+  "coverage": {
+    "hotspot_count": 48,
+    "station_count": 1396,
+    "hotspots": [
+      "DB1-01",
+      "DB1-04",
+      "DB1_pipe_long_Aminus",
+      "DB1_pipe_long_Aplus",
+      "DB1_pipe_long_Bminus",
+      "DB1_pipe_long_Bplus",
+      "DB1_short_B1",
+      "DB1_short_B2",
+      "DB2_pipe_long_Aminus",
+      "DB2_pipe_long_Aplus",
+      "DB2_pipe_long_Bminus",
+      "DB2_pipe_long_Bplus",
+      "DB2_short_A1",
+      "DB2_short_A2",
+      "DB2_short_B1",
+      "DB2_short_B2",
+      "DB3-03",
+      "DB3-04",
+      "DB3_pipe_long_Aminus",
+      "DB3_pipe_long_Aplus",
+      "DB3_pipe_long_Bminus",
+      "DB3_pipe_long_Bplus",
+      "DB3_short_A2",
+      "DB3_short_B2",
+      "DB4-01",
+      "DB4-03",
+      "DB4_pipe_long_Aminus",
+      "DB4_pipe_long_Aplus",
+      "DB4_pipe_long_Bminus",
+      "DB4_pipe_long_Bplus",
+      "DB4_short_A2",
+      "DB4_short_B1",
+      "TC1-12",
+      "TC1-15-2",
+      "TC1-17",
+      "TC1-18",
+      "TC1-29",
+      "TC1_internal_plate_inner_x24",
+      "TC1_internal_plate_inner_y24",
+      "TC1_internal_plate_outer_x24",
+      "TC1_internal_plate_outer_y24",
+      "TC2-12",
+      "TC2-18",
+      "TC2-32",
+      "TC2-9",
+      "TC2_internal_plate_inner_y24",
+      "TC2_internal_plate_outer_x24",
+      "TC2_internal_plate_outer_y24"
+    ],
+    "full_108_hotspot_coverage": false
+  },
+  "rows": [
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "EC3",
+      "main_D": 7.162851653335206e-08,
+      "side_D": 3.944191202628862e-06,
+      "all96_D": 3.944191202628862e-06,
+      "weld95_D": 1.3566080199475272e-05,
+      "toe_normal_weld_D": 1.031089628711585e-05,
+      "C": -1.235328659372478,
+      "C_toe_normal": -0.9609573130815466,
+      "bolt_population": "side",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "F1",
+      "main_D": 4.494166856229814e-08,
+      "side_D": 2.0891315381987917e-06,
+      "all96_D": 2.0891315381987917e-06,
+      "weld95_D": 1.3566080199475272e-05,
+      "toe_normal_weld_D": 1.031089628711585e-05,
+      "C": -1.8708241266490635,
+      "C_toe_normal": -1.596452780358132,
+      "bolt_population": "side",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "W3",
+      "main_D": 3.317336345008569e-07,
+      "side_D": 1.1193496952726165e-05,
+      "all96_D": 1.1193496952726165e-05,
+      "weld95_D": 1.3566080199475272e-05,
+      "toe_normal_weld_D": 1.031089628711585e-05,
+      "C": -0.19223959385640607,
+      "C_toe_normal": 0.08213175243452527,
+      "bolt_population": "side",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "EC3",
+      "main_D": 9.90184101607027e-07,
+      "side_D": 0.006053183137803054,
+      "all96_D": 0.006053183137803054,
+      "weld95_D": 0.17662259450772066,
+      "toe_normal_weld_D": 0.120687867711013,
+      "C": -3.3734309495455648,
+      "C_toe_normal": -2.992623334826619,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "EC3",
+      "main_D": 1.5339889024138203e-07,
+      "side_D": 5.805871299617977e-05,
+      "all96_D": 5.805871299617977e-05,
+      "weld95_D": 0.00022822846430590923,
+      "toe_normal_weld_D": 0.0001739391673254,
+      "C": -1.368892372119566,
+      "C_toe_normal": -1.0972508334522966,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "F1",
+      "main_D": 1.9917192246413798e-05,
+      "side_D": 0.008982637900787056,
+      "all96_D": 0.008982637900787056,
+      "weld95_D": 0.17662259450772066,
+      "toe_normal_weld_D": 0.120687867711013,
+      "C": -2.9787216296570476,
+      "C_toe_normal": -2.5979140149381017,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "F1",
+      "main_D": 2.1680462954779264e-07,
+      "side_D": 3.1480319667159046e-05,
+      "all96_D": 3.1480319667159046e-05,
+      "weld95_D": 0.00022822846430590923,
+      "toe_normal_weld_D": 0.0001739391673254,
+      "C": -1.98098458557169,
+      "C_toe_normal": -1.7093430469044208,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "W3",
+      "main_D": 0.0003253660573925196,
+      "side_D": 0.12831607442686027,
+      "all96_D": 0.12831607442686027,
+      "weld95_D": 0.17662259450772066,
+      "toe_normal_weld_D": 0.120687867711013,
+      "C": -0.31951867011558477,
+      "C_toe_normal": 0.061288944603361185,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "W3",
+      "main_D": 3.2748880571244236e-06,
+      "side_D": 0.00018592652533080264,
+      "all96_D": 0.00018592652533080264,
+      "weld95_D": 0.00022822846430590923,
+      "toe_normal_weld_D": 0.0001739391673254,
+      "C": -0.2049955931134661,
+      "C_toe_normal": 0.0666459455538033,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "EC3",
+      "main_D": 9.895286924068112e-07,
+      "side_D": 0.006054023819446076,
+      "all96_D": 0.006054023819446076,
+      "weld95_D": 0.17662208646535327,
+      "toe_normal_weld_D": 0.120735870745976,
+      "C": -3.373289200183628,
+      "C_toe_normal": -2.992882128141514,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "EC3",
+      "main_D": 1.5329234492433325e-07,
+      "side_D": 5.806498454012521e-05,
+      "all96_D": 5.806498454012521e-05,
+      "weld95_D": 0.0002282280597658791,
+      "toe_normal_weld_D": 0.0001739312460902,
+      "C": -1.3687825847101642,
+      "C_toe_normal": -1.0970972772680219,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "F1",
+      "main_D": 1.9905121190074814e-05,
+      "side_D": 0.008984248883038674,
+      "all96_D": 0.008984248883038674,
+      "weld95_D": 0.17662208646535327,
+      "toe_normal_weld_D": 0.120735870745976,
+      "C": -2.9785394252995956,
+      "C_toe_normal": -2.5981323532574816,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "F1",
+      "main_D": 2.1665533051212624e-07,
+      "side_D": 3.14837684086092e-05,
+      "all96_D": 3.14837684086092e-05,
+      "weld95_D": 0.0002282280597658791,
+      "toe_normal_weld_D": 0.0001739312460902,
+      "C": -1.9808732667474662,
+      "C_toe_normal": -1.7091879593053239,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "W3",
+      "main_D": 0.0003251712274273377,
+      "side_D": 0.12833839571299469,
+      "all96_D": 0.12833839571299469,
+      "weld95_D": 0.17662208646535327,
+      "toe_normal_weld_D": 0.120735870745976,
+      "C": -0.31934185331671755,
+      "C_toe_normal": 0.06106521872539658,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "W3",
+      "main_D": 3.2729941817373293e-06,
+      "side_D": 0.00018594665204079312,
+      "all96_D": 0.00018594665204079312,
+      "weld95_D": 0.0002282280597658791,
+      "toe_normal_weld_D": 0.0001739312460902,
+      "C": -0.20488557556830955,
+      "C_toe_normal": 0.06679973187383288,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "EC3",
+      "main_D": 2.862299052034433e-08,
+      "side_D": 2.5282848449518068e-06,
+      "all96_D": 2.5282848449518068e-06,
+      "weld95_D": 8.695863190520286e-06,
+      "toe_normal_weld_D": 6.684114353401636e-06,
+      "C": -1.2353062712877196,
+      "C_toe_normal": -0.972192573168307,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "F1",
+      "main_D": 1.7958838399621923e-08,
+      "side_D": 1.339164187481171e-06,
+      "all96_D": 1.339164187481171e-06,
+      "weld95_D": 8.695863190520286e-06,
+      "toe_normal_weld_D": 6.684114353401636e-06,
+      "C": -1.870801738564305,
+      "C_toe_normal": -1.6076880404448923,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "W3",
+      "main_D": 1.9132289576780113e-07,
+      "side_D": 7.175196955139801e-06,
+      "all96_D": 7.175196955139801e-06,
+      "weld95_D": 8.695863190520286e-06,
+      "toe_normal_weld_D": 6.684114353401636e-06,
+      "C": -0.19221720577164758,
+      "C_toe_normal": 0.07089649234776509,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "EC3",
+      "main_D": 2.8603265817437404e-08,
+      "side_D": 2.5280092126738924e-06,
+      "all96_D": 2.5280092126738924e-06,
+      "weld95_D": 8.695847876201175e-06,
+      "toe_normal_weld_D": 6.6845951061458914e-06,
+      "C": -1.2354135355968874,
+      "C_toe_normal": -0.9723735206702931,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "F1",
+      "main_D": 1.7946462587537077e-08,
+      "side_D": 1.3390181925090322e-06,
+      "all96_D": 1.3390181925090322e-06,
+      "weld95_D": 8.695847876201175e-06,
+      "toe_normal_weld_D": 6.6845951061458914e-06,
+      "C": -1.8709090028734732,
+      "C_toe_normal": -1.6078689879468788,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r100_service",
+      "retention": 1.0,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "W3",
+      "main_D": 1.912437780900971e-07,
+      "side_D": 7.1744147189589435e-06,
+      "all96_D": 7.1744147189589435e-06,
+      "weld95_D": 8.695847876201175e-06,
+      "toe_normal_weld_D": 6.6845951061458914e-06,
+      "C": -0.19232447008081557,
+      "C_toe_normal": 0.07071554484577858,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "EC3",
+      "main_D": 3.279674681073675e-07,
+      "side_D": 3.9418307372543616e-06,
+      "all96_D": 3.9418307372543616e-06,
+      "weld95_D": 1.4367467644330879e-05,
+      "toe_normal_weld_D": 1.0665715688246704e-05,
+      "C": -1.2933211898760937,
+      "C_toe_normal": -0.9953891864132557,
+      "bolt_population": "side",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "F1",
+      "main_D": 1.8799950697112952e-07,
+      "side_D": 2.087881263451612e-06,
+      "all96_D": 2.087881263451612e-06,
+      "weld95_D": 1.4367467644330879e-05,
+      "toe_normal_weld_D": 1.0665715688246704e-05,
+      "C": -1.9288166571526792,
+      "C_toe_normal": -1.6308846536898414,
+      "bolt_population": "side",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "W3",
+      "main_D": 1.007295074492872e-06,
+      "side_D": 1.1186798022421044e-05,
+      "all96_D": 1.1186798022421044e-05,
+      "weld95_D": 1.4367467644330879e-05,
+      "toe_normal_weld_D": 1.0665715688246704e-05,
+      "C": -0.2502321243600216,
+      "C_toe_normal": 0.047699879102816194,
+      "bolt_population": "side",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "EC3",
+      "main_D": 1.536183525344178e-06,
+      "side_D": 0.006052960051930913,
+      "all96_D": 0.006052960051930913,
+      "weld95_D": 0.17650494007555956,
+      "toe_normal_weld_D": 0.120687852703058,
+      "C": -3.372801447904587,
+      "C_toe_normal": -2.992660065459684,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "EC3",
+      "main_D": 2.391357160486816e-07,
+      "side_D": 5.804836613908637e-05,
+      "all96_D": 5.804836613908637e-05,
+      "weld95_D": 0.00022853266444245815,
+      "toe_normal_weld_D": 0.0001739391673055,
+      "C": -1.3704025897301553,
+      "C_toe_normal": -1.0974290629031807,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "F1",
+      "main_D": 2.12064567413071e-05,
+      "side_D": 0.00898242402540169,
+      "all96_D": 0.00898242402540169,
+      "weld95_D": 0.17650494007555956,
+      "toe_normal_weld_D": 0.120687852703058,
+      "C": -2.97807908317683,
+      "C_toe_normal": -2.597937700731927,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "F1",
+      "main_D": 2.639416523305967e-07,
+      "side_D": 3.147481062224226e-05,
+      "all96_D": 3.147481062224226e-05,
+      "weld95_D": 0.00022853266444245815,
+      "toe_normal_weld_D": 0.0001739391673055,
+      "C": -1.9824915885809955,
+      "C_toe_normal": -1.7095180617540207,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "W3",
+      "main_D": 0.0003454696467303459,
+      "side_D": 0.12831379810734306,
+      "all96_D": 0.12831379810734306,
+      "weld95_D": 0.17650494007555956,
+      "toe_normal_weld_D": 0.120687852703058,
+      "C": -0.31887005358585485,
+      "C_toe_normal": 0.06127132885904802,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "W3",
+      "main_D": 3.791658895115616e-06,
+      "side_D": 0.0001858966527810332,
+      "all96_D": 0.0001858966527810332,
+      "weld95_D": 0.00022853266444245815,
+      "toe_normal_weld_D": 0.0001739391673055,
+      "C": -0.20648826264174916,
+      "C_toe_normal": 0.06648526418522557,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "EC3",
+      "main_D": 1.5376290180553832e-06,
+      "side_D": 0.00605380560265813,
+      "all96_D": 0.00605380560265813,
+      "weld95_D": 0.1764843711208343,
+      "toe_normal_weld_D": 0.120735827201569,
+      "C": -3.372545224040159,
+      "C_toe_normal": -2.992917813049981,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "EC3",
+      "main_D": 2.3942103751239814e-07,
+      "side_D": 5.805454474076506e-05,
+      "all96_D": 5.805454474076506e-05,
+      "weld95_D": 0.00022851271696267304,
+      "toe_normal_weld_D": 0.0001739312426361,
+      "C": -1.370208867701914,
+      "C_toe_normal": -1.0972770686682154,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "F1",
+      "main_D": 2.1210789811639825e-05,
+      "side_D": 0.008984101536368989,
+      "all96_D": 0.008984101536368989,
+      "weld95_D": 0.1764843711208343,
+      "toe_normal_weld_D": 0.120735827201569,
+      "C": -2.977775804278871,
+      "C_toe_normal": -2.598148393288693,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "F1",
+      "main_D": 2.6421794264889184e-07,
+      "side_D": 3.147820868366628e-05,
+      "all96_D": 3.147820868366628e-05,
+      "weld95_D": 0.00022851271696267304,
+      "toe_normal_weld_D": 0.0001739312426361,
+      "C": -1.9822963442733674,
+      "C_toe_normal": -1.7093645452396689,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "W3",
+      "main_D": 0.00034553345800056003,
+      "side_D": 0.1283371840953,
+      "all96_D": 0.1283371840953,
+      "weld95_D": 0.1764843711208343,
+      "toe_normal_weld_D": 0.120735827201569,
+      "C": -0.31857127245530165,
+      "C_toe_normal": 0.06105613853487642,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "W3",
+      "main_D": 3.794533599692713e-06,
+      "side_D": 0.00018591648784447657,
+      "all96_D": 0.00018591648784447657,
+      "weld95_D": 0.00022851271696267304,
+      "toe_normal_weld_D": 0.0001739312426361,
+      "C": -0.20629428008571585,
+      "C_toe_normal": 0.0666375189479828,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "EC3",
+      "main_D": 3.8271054671015275e-08,
+      "side_D": 2.5276419285230532e-06,
+      "all96_D": 2.5276419285230532e-06,
+      "weld95_D": 8.799909704928584e-06,
+      "toe_normal_weld_D": 6.684114478554353e-06,
+      "C": -1.2474546365737003,
+      "C_toe_normal": -0.9724469137845264,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "F1",
+      "main_D": 2.4012294792584483e-08,
+      "side_D": 1.3388236520155372e-06,
+      "all96_D": 1.3388236520155372e-06,
+      "weld95_D": 8.799909704928584e-06,
+      "toe_normal_weld_D": 6.684114478554353e-06,
+      "C": -1.8829501038502858,
+      "C_toe_normal": -1.607942381061112,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "W3",
+      "main_D": 2.2775095140176585e-07,
+      "side_D": 7.173372377497287e-06,
+      "all96_D": 7.173372377497287e-06,
+      "weld95_D": 8.799909704928584e-06,
+      "toe_normal_weld_D": 6.684114478554353e-06,
+      "C": -0.20436557105762837,
+      "C_toe_normal": 0.07064215173154555,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "EC3",
+      "main_D": 3.8322426453986354e-08,
+      "side_D": 2.527359762609797e-06,
+      "all96_D": 2.527359762609797e-06,
+      "weld95_D": 8.799144621481303e-06,
+      "toe_normal_weld_D": 6.684596046493875e-06,
+      "C": -1.247479328907376,
+      "C_toe_normal": -0.9726305961280985,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "F1",
+      "main_D": 2.4044526838639287e-08,
+      "side_D": 1.3386741963532472e-06,
+      "all96_D": 1.3386741963532472e-06,
+      "weld95_D": 8.799144621481303e-06,
+      "toe_normal_weld_D": 6.684596046493875e-06,
+      "C": -1.8829747961839614,
+      "C_toe_normal": -1.608126063404684,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r060",
+      "retention": 0.6,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "W3",
+      "main_D": 2.2793433020078854e-07,
+      "side_D": 7.172571599054272e-06,
+      "all96_D": 7.172571599054272e-06,
+      "weld95_D": 8.799144621481303e-06,
+      "toe_normal_weld_D": 6.684596046493875e-06,
+      "C": -0.20439026339130406,
+      "C_toe_normal": 0.07045846938797341,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "EC3",
+      "main_D": 2.4415107734926123e-05,
+      "side_D": 3.940027791879952e-06,
+      "all96_D": 2.4415107734926123e-05,
+      "weld95_D": 1.9643126689807467e-05,
+      "toe_normal_weld_D": 1.4370206685265551e-05,
+      "C": 0.21747461980965613,
+      "C_toe_normal": 0.5300450270612683,
+      "bolt_population": "main",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "F1",
+      "main_D": 1.3995376563722091e-05,
+      "side_D": 2.0869262919885604e-06,
+      "all96_D": 1.3995376563722091e-05,
+      "weld95_D": 1.9643126689807467e-05,
+      "toe_normal_weld_D": 1.4370206685265551e-05,
+      "C": -0.33900046072356005,
+      "C_toe_normal": -0.02643005347194788,
+      "bolt_population": "main",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "actual_path",
+      "loading_definition": "actual_pm5_block",
+      "scenario": "W3",
+      "main_D": 7.498675983482839e-05,
+      "side_D": 1.1181681317241807e-05,
+      "all96_D": 7.498675983482839e-05,
+      "weld95_D": 1.9643126689807467e-05,
+      "toe_normal_weld_D": 1.4370206685265551e-05,
+      "C": 1.3395840720690972,
+      "C_toe_normal": 1.6521544793207095,
+      "bolt_population": "main",
+      "new_FE_record": true,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "EC3",
+      "main_D": 1.4851248427723028e-05,
+      "side_D": 0.006054243737221605,
+      "all96_D": 0.006054243737221605,
+      "weld95_D": 0.17766039197788264,
+      "toe_normal_weld_D": 0.120687849689042,
+      "C": -3.379114347361778,
+      "C_toe_normal": -2.9924479873451357,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "EC3",
+      "main_D": 5.0451140796408636e-06,
+      "side_D": 5.802269834149423e-05,
+      "all96_D": 5.802269834149423e-05,
+      "weld95_D": 0.00023655319803114332,
+      "toe_normal_weld_D": 0.0001749328280953,
+      "C": -1.405338836753827,
+      "C_toe_normal": -1.1035677760787463,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "F1",
+      "main_D": 2.4164972373686457e-05,
+      "side_D": 0.008984860923520794,
+      "all96_D": 0.008984860923520794,
+      "weld95_D": 0.17766039197788264,
+      "toe_normal_weld_D": 0.120687849689042,
+      "C": -2.9843327763007177,
+      "C_toe_normal": -2.597666416284076,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "F1",
+      "main_D": 2.9717646133028477e-06,
+      "side_D": 3.146133723622103e-05,
+      "all96_D": 3.146133723622103e-05,
+      "weld95_D": 0.00023655319803114332,
+      "toe_normal_weld_D": 0.0001749328280953,
+      "C": -2.0174137188118704,
+      "C_toe_normal": -1.7156426581367896,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "source_counts",
+      "scenario": "W3",
+      "main_D": 0.0003792522363668154,
+      "side_D": 0.12834757616346795,
+      "all96_D": 0.12834757616346795,
+      "weld95_D": 0.17766039197788264,
+      "toe_normal_weld_D": 0.120687849689042,
+      "C": -0.3251317951229443,
+      "C_toe_normal": 0.06153456489369784,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "equal_bin",
+      "scenario": "W3",
+      "main_D": 1.759689532494368e-05,
+      "side_D": 0.0001858259029613857,
+      "all96_D": 0.0001858259029613857,
+      "weld95_D": 0.00023655319803114332,
+      "toe_normal_weld_D": 0.0001749328280953,
+      "C": -0.24136289165545832,
+      "C_toe_normal": 0.0604081690196224,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "EC3",
+      "main_D": 1.455319038206049e-05,
+      "side_D": 0.00605480758367583,
+      "all96_D": 0.00605480758367583,
+      "weld95_D": 0.1771025428408328,
+      "toe_normal_weld_D": 0.120735795623999,
+      "C": -3.3758763044942075,
+      "C_toe_normal": -2.9927520526174307,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "EC3",
+      "main_D": 4.977724526308488e-06,
+      "side_D": 5.8029329870782866e-05,
+      "all96_D": 5.8029329870782866e-05,
+      "weld95_D": 0.00023572035836538012,
+      "toe_normal_weld_D": 0.0001742333376424,
+      "C": -1.4016976101127658,
+      "C_toe_normal": -1.0994468516254408,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "F1",
+      "main_D": 2.6286309138386417e-05,
+      "side_D": 0.008986060228604683,
+      "all96_D": 0.008986060228604683,
+      "weld95_D": 0.1771025428408328,
+      "toe_normal_weld_D": 0.120735795623999,
+      "C": -2.981054389787315,
+      "C_toe_normal": -2.5979301379105384,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "F1",
+      "main_D": 2.9313253484177777e-06,
+      "side_D": 3.1464942354853183e-05,
+      "all96_D": 3.1464942354853183e-05,
+      "weld95_D": 0.00023572035836538012,
+      "toe_normal_weld_D": 0.0001742333376424,
+      "C": -2.01377219533272,
+      "C_toe_normal": -1.7115214368453946,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "source_counts",
+      "scenario": "W3",
+      "main_D": 0.00040625125796337776,
+      "side_D": 0.12836452191272293,
+      "all96_D": 0.12836452191272293,
+      "weld95_D": 0.1771025428408328,
+      "toe_normal_weld_D": 0.120735795623999,
+      "C": -0.3218548589215815,
+      "C_toe_normal": 0.0612693929551954,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 748835686.0768331,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "equal_bin",
+      "scenario": "W3",
+      "main_D": 1.737301352239653e-05,
+      "side_D": 0.00018584645145202033,
+      "all96_D": 0.00018584645145202033,
+      "weld95_D": 0.00023572035836538012,
+      "toe_normal_weld_D": 0.0001742333376424,
+      "C": -0.23772537732172105,
+      "C_toe_normal": 0.06452538116560422,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1516,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "EC3",
+      "main_D": 1.2314384059659092e-06,
+      "side_D": 2.524420943100363e-06,
+      "all96_D": 2.524420943100363e-06,
+      "weld95_D": 9.959785575194031e-06,
+      "toe_normal_weld_D": 7.369905477021945e-06,
+      "C": -1.372543835807689,
+      "C_toe_normal": -1.0713931737867453,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "F1",
+      "main_D": 7.05892613443949e-07,
+      "side_D": 1.3371175830434918e-06,
+      "all96_D": 1.3371175830434918e-06,
+      "weld95_D": 9.959785575194031e-06,
+      "toe_normal_weld_D": 7.369905477021945e-06,
+      "C": -2.0080393030842743,
+      "C_toe_normal": -1.7068886410633306,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "descending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "W3",
+      "main_D": 3.782149028466245e-06,
+      "side_D": 7.164231316970195e-06,
+      "all96_D": 7.164231316970195e-06,
+      "weld95_D": 9.959785575194031e-06,
+      "toe_normal_weld_D": 7.369905477021945e-06,
+      "C": -0.3294547702916169,
+      "C_toe_normal": -0.028304108270673027,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "EC3",
+      "main_D": 1.2173221012370392e-06,
+      "side_D": 2.5243467412245867e-06,
+      "all96_D": 2.5243467412245867e-06,
+      "weld95_D": 9.900782656899806e-06,
+      "toe_normal_weld_D": 7.322233409457066e-06,
+      "C": -1.3666314973604916,
+      "C_toe_normal": -1.0649330791102414,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "F1",
+      "main_D": 6.978007793830994e-07,
+      "side_D": 1.337078280314259e-06,
+      "all96_D": 1.337078280314259e-06,
+      "weld95_D": 9.900782656899806e-06,
+      "toe_normal_weld_D": 7.322233409457066e-06,
+      "C": -2.0021269646370774,
+      "C_toe_normal": -1.700428546386827,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    },
+    {
+      "job": "kk_r030",
+      "retention": 0.3,
+      "branch": "ascending",
+      "loading_definition": "extreme_support_excursion",
+      "scenario": "W3",
+      "main_D": 3.738793252036687e-06,
+      "side_D": 7.1640207342606545e-06,
+      "all96_D": 7.1640207342606545e-06,
+      "weld95_D": 9.900782656899806e-06,
+      "toe_normal_weld_D": 7.322233409457066e-06,
+      "C": -0.32354243184441994,
+      "C_toe_normal": -0.021844013594169584,
+      "bolt_population": "side",
+      "new_FE_record": false,
+      "weight_sum": 1.0,
+      "angle_step_deg": 2.5
+    }
+  ],
+  "source_bin_count": 1516,
+  "material_angle_step_deg": 2.5,
+  "annualized": false,
+  "new_FE_solved_by_this_analysis": false,
+  "definitions": {
+    "actual_pm5_block": "Actual completed coarse-endpoint +5 to -5 to +5 record; 2.5-degree fixed-material envelopes for the same registered populations.",
+    "extreme_support_excursion": "One mapped closed excursion joining extrema of populated support; this need not correspond to one occupied spectrum bin.",
+    "equal_bin": "One cycle in each of the same1516 populated bins; a counterfactual weighting.",
+    "source_counts": "Shared archived20-year bin counts; no chronology reconstructed and no calibrated lifetime inference."
+  },
+  "interpretation": "Only equal-bin versus source-count comparison isolates count weighting on the same bins. Both direction-sector and toe-normal weld indicators are reported. Every contribution is evaluated at a final accumulated fixed controller, not a binwise spatial envelope. Restricting queried support does not erase the source calibration prehistory."
+}

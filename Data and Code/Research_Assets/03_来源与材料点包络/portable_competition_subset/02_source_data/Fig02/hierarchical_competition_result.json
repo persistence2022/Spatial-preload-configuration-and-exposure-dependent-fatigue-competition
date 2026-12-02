@@ -1,0 +1,88 @@
+{
+  "status": "actual_observed_state_decomposition",
+  "source_sha256": "508845fce40076388fcc3c479ba1d13bc0e297e208c3e503c01808ce44d46f2e",
+  "actual_runtime": "24.2.0.2712019 (R2024b)",
+  "scope": {
+    "bolt_count": 96,
+    "main_bolt_count": 24,
+    "side_bolt_count": 72,
+    "weld_hotspot_count": 13,
+    "weld_station_count": 95,
+    "original_candidate_station_count": 96,
+    "excluded_station": "TC2-9 final station: sampling targets outside the actual plate surface",
+    "full_108_hotspot_coverage": false,
+    "weld_thickness_rule": "Actual local station thickness; max(t/25,1)^0.2",
+    "primary_direction_step_deg": 5,
+    "primary_direction_sector_deg": [
+      -60,
+      60
+    ],
+    "block_definition": "First CL005_P05 through CL025_P05,21 ordered states,finite residual half-cycles retained"
+  },
+  "states": [
+    {
+      "nominal_retention": 1,
+      "xi": -0,
+      "u_main": 7.162851653335206E-8,
+      "u_side": 3.9441912026288622E-6,
+      "u_weld": 1.3552061340419558E-5,
+      "u_bolt": 3.9441912026288622E-6,
+      "C_main": -5.2428006729003389,
+      "log_group_offset": 4.0085059236344147,
+      "C_all_bolts": -1.2342947492659242,
+      "active_bolt_group": "side"
+    },
+    {
+      "nominal_retention": 0.6,
+      "xi": 0.51082562376599072,
+      "u_main": 3.2796746810736748E-7,
+      "u_side": 3.9418307372543616E-6,
+      "u_weld": 1.4346474160948672E-5,
+      "u_bolt": 3.9418307372543616E-6,
+      "C_main": -3.7783450670623075,
+      "log_group_offset": 2.486486127633416,
+      "C_all_bolts": -1.2918589394288915,
+      "active_bolt_group": "side"
+    },
+    {
+      "nominal_retention": 0.3,
+      "xi": 1.2039728043259361,
+      "u_main": 2.4415107734926123E-5,
+      "u_side": 3.9400277918799521E-6,
+      "u_weld": 1.9617247152478834E-5,
+      "u_bolt": 2.4415107734926123E-5,
+      "C_main": 0.2187929740963952,
+      "log_group_offset": 0,
+      "C_all_bolts": 0.2187929740963952,
+      "active_bolt_group": "main"
+    }
+  ],
+  "intervals": [
+    {
+      "r_from": 1,
+      "r_to": 0.6,
+      "S_main_interval": 2.9783571532059661,
+      "S_side_interval": -0.0011719173604629095,
+      "S_weld_interval": 0.11151661564338947,
+      "S_bolt_interval": -0.0011719173604629095,
+      "delta_C_main": 1.4644556058380314,
+      "delta_group_offset": -1.5220197960009987,
+      "delta_C_all_bolts": -0.057564190162967321,
+      "identity_residual": 0
+    },
+    {
+      "r_from": 0.6,
+      "r_to": 0.3,
+      "S_main_interval": 6.2180776163464069,
+      "S_side_interval": -0.00066002209666755321,
+      "S_weld_interval": 0.45142638661812223,
+      "S_bolt_interval": 2.6308364107704763,
+      "delta_C_main": 3.9971380411587027,
+      "delta_group_offset": -2.486486127633416,
+      "delta_C_all_bolts": 1.5106519135252867,
+      "identity_residual": 0
+    }
+  ],
+  "maximum_identity_error": 0,
+  "caption": "Hierarchical competition between main-flange bolts, side-connection bolts and the 13 registered weld toes. (a) Exact interval log slopes with xi = -ln(r), evaluated from the observed endpoint damage values for the same prescribed block and EC3/D conditional resistance. (b) The exact identity C = C_M + H, where C_M = ln(u_M/u_W) and H = ln[max(u_M,u_S)/u_M]. The plotted group-envelope change is an algebraic aggregation effect, not a causal damage component. The increase in main-bolt/weld competition from r = 1.0 to 0.6 is offset by the changing main/side envelope, producing a small decrease in the all-bolt/weld index. No intermediate retention or differential slope is inferred from the three discrete FE states. The prescribed symmetric +/-5 calibration block extends beyond the nonzero engineering-spectrum support on its positive side; these values are not actual-spectrum ranking estimates."
+}

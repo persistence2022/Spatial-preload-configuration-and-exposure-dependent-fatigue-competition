@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "independent_implementations": [
+    "verify_continuous_weight_family_competition.py",
+    "compose_three_group_mixture.py"
+  ],
+  "shared_input": "Validated exact pointwise segment coefficients, original frozen point tables are validated separately.",
+  "matched_grid_comparisons": 3636,
+  "max_abs_C_difference": 0.0,
+  "max_relative_damage_difference": 0.0,
+  "controller_mismatches": 0,
+  "endpoints": 72,
+  "max_abs_endpoint_C_difference": 0.0,
+  "all_36_families_group_switches_zero": true,
+  "source_sha256": {
+    "continuous_weight_family_system_grid.csv": "7ff63c7c3c5ff0b71c57d83db9ca737c121347d23a9d16266a1ed054064b0b08",
+    "three_group_mixture_grid.csv": "2f7a7ba78911c89252fa178c252138a6313d54dd1c96d5f456fdd66a9254cdb0",
+    "continuous_weight_family_system_competition.csv": "fba4f5aa4f13ebf27cff7e3b8cf26a672f25b6466abbc7ea3119a8c08ea74644",
+    "three_group_mixture_summary.csv": "7f0a57fadbd02d5a8f9021d9901499cbd022891ec2e0d91eb9ff7f989601a708"
+  }
+}

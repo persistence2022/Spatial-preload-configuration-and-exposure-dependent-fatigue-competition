@@ -1,0 +1,14 @@
+{
+  "study_type": "exploratory_extension_of_previously_inspected_results",
+  "seed": 20261130,
+  "random_sampling_used": false,
+  "target_release": "2024b",
+  "relative_implementation_tolerance": 2e-12,
+  "hypothetical_relative_perturbations": [0.01, 0.025, 0.05, 0.1, 0.2],
+  "physical_memory_used_max_percent": 85,
+  "parallel_policy": "sequential_small_tables_no_parallel_toolbox_needed",
+  "figures": true,
+  "force_recompute": false,
+  "scientific_scope": "saved deterministic scenario results, not independent specimens, actual relaxation trajectories or observed failure events",
+  "cache_contract": "SHA256 of all CSV inputs, code files and config; cache contains full precision derived arrays only"
+}

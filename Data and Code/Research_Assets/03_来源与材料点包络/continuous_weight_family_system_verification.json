@@ -1,0 +1,8 @@
+{
+  "cases": 36,
+  "weld_dominant_all_lambda": 30,
+  "total_exact_vertices": 112,
+  "maximum_C": 0.06679973187355062,
+  "proof": "Within the union of all population envelope segments, each candidate damage is affine. Weld-minus-bolt differences need only be tested at interval endpoints. Main/side crossing points are added for exact competition-index extrema. No continuous-weight conclusions are inferred from an evenly spaced plotting grid.",
+  "scope": "Conditional normalized convex family between uniform positive-bin weights and archived source-count weights. Finite-block data and actual service chronology are not included."
+}

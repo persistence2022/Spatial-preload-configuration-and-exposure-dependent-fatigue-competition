@@ -1,0 +1,518 @@
+[
+  {
+    "group_id": "M01",
+    "asset_ids": [
+      "Figure01_Method"
+    ],
+    "native_base": "04_方法与机制图/Figure01_Method",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  {
+    "group_id": "M08",
+    "asset_ids": [
+      "Scheme S1",
+      "Mechanism02_Selection"
+    ],
+    "native_base": "04_方法与机制图/Mechanism02_Selection",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "M09",
+    "asset_ids": [
+      "Fig. 3",
+      "Mechanism04_MechanicsAndAssessment"
+    ],
+    "native_base": "04_方法与机制图/Figure03_MechanicalInterpretation",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "group_id": "M02",
+    "asset_ids": [
+      "Fig. 2"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig02/Fig02",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "M03",
+    "asset_ids": [
+      "Fig. 4"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig04/Fig04",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "M06",
+    "asset_ids": [
+      "Fig. 5"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig05/Fig05",
+    "panel_labels": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "group_id": "M04",
+    "asset_ids": [
+      "Fig. 6"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig06/Fig06",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "M11",
+    "asset_ids": [
+      "Fig. 8"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig08/Fig08",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "group_id": "M13",
+    "asset_ids": [
+      "Fig. 11"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig11/Fig11",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "group_id": "M07",
+    "asset_ids": [
+      "Fig. 13"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig13/Fig13",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "group_id": "S01",
+    "asset_ids": [
+      "Fig. 14"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig14/Fig14",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "group_id": "S02",
+    "asset_ids": [
+      "Fig. 16"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig16/Fig16",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S03",
+    "asset_ids": [
+      "Fig. 17"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig17/Fig17",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "M24",
+    "asset_ids": [
+      "Fig. 18"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig18/Fig18",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  {
+    "group_id": "M23",
+    "asset_ids": [
+      "Fig. 19"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig19/Fig19",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S08a",
+    "asset_ids": [
+      "Fig. S3"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS03/FigS03",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S08d",
+    "asset_ids": [
+      "Fig. S5"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS05/FigS05",
+    "panel_labels": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "group_id": "S09a",
+    "asset_ids": [
+      "Fig. S6"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS06/FigS06",
+    "panel_labels": [
+      "a"
+    ]
+  },
+  {
+    "group_id": "S09b",
+    "asset_ids": [
+      "Fig. S7"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS07/FigS07",
+    "panel_labels": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "group_id": "S19",
+    "asset_ids": [
+      "Fig. S10"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS10/FigS10",
+    "panel_labels": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "group_id": "S08b",
+    "asset_ids": [
+      "Fig. S11"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS11/FigS11",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S22",
+    "asset_ids": [
+      "Fig. S24"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS24/FigS24",
+    "panel_labels": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "group_id": "S15",
+    "asset_ids": [
+      "Fig. S26"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS26/FigS26",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "group_id": "S17",
+    "asset_ids": [
+      "Fig. S31"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS31/FigS31",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  {
+    "group_id": "S20",
+    "asset_ids": [
+      "Fig. S34"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS34/FigS34",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "group_id": "S21",
+    "asset_ids": [
+      "Fig. S35"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS35/FigS35",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S10",
+    "asset_ids": [
+      "Fig. S8",
+      "Fig. S15"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Contact_moment_routes_and_origin_invariance/Contact_moment_routes_and_origin_invariance",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ]
+  },
+  {
+    "group_id": "S13",
+    "asset_ids": [
+      "Fig. S18",
+      "Fig. S22"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Finite_rotation_and_arc_length_response/Finite_rotation_and_arc_length_response",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  {
+    "group_id": "S12",
+    "asset_ids": [
+      "Fig. S16",
+      "Fig. S17"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Beam_kinematics_and_resultant_recovery/Beam_kinematics_and_resultant_recovery",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  {
+    "group_id": "S06b",
+    "asset_ids": [
+      "Fig. S12",
+      "Fig. S23"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Connector_calibration_and_identifiability/Connector_calibration_and_identifiability",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  {
+    "group_id": "S16",
+    "asset_ids": [
+      "Fig. S28",
+      "Fig. S29",
+      "Fig. S30"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Weld_geometry_and_path_sensitivity/Weld_geometry_and_path_sensitivity",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  {
+    "group_id": "S11",
+    "asset_ids": [
+      "Fig. S13",
+      "Fig. S14(b,c)",
+      "Fig. S27"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Pretension_cut_balance_and_fixed_normal_scope/Pretension_cut_balance_and_fixed_normal_scope",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  {
+    "group_id": "M10",
+    "asset_ids": [
+      "Fig. 7"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig07/Fig07",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S23",
+    "asset_ids": [
+      "Fig. 12"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig12/Fig12",
+    "panel_labels": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "group_id": "S06a",
+    "asset_ids": [
+      "Fig. S1"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS01/FigS01",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S07",
+    "asset_ids": [
+      "Fig. S2"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS02/FigS02",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g"
+    ]
+  },
+  {
+    "group_id": "S08c",
+    "asset_ids": [
+      "Fig. S4"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS04/FigS04",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "group_id": "S14",
+    "asset_ids": [
+      "Fig. S19"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS19/FigS19",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  {
+    "group_id": "S18",
+    "asset_ids": [
+      "Fig. S33"
+    ],
+    "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS33/FigS33",
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  }
+]

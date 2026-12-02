@@ -1,0 +1,144 @@
+{
+  "definitions": [
+    {
+      "population": "main",
+      "curve": "F1",
+      "range_unit": "MPa",
+      "slope_above_knee": 3,
+      "slope_below_knee": 5,
+      "log10_A1": 11.486524078472337,
+      "log10_A2": 14.477873464120563,
+      "knee_MPa": 31.296394990083996,
+      "cutoff_MPa": null,
+      "effective_section": {
+        "CAE_radius_mm": 21.653,
+        "CAE_area_mm2": 1472.9432837322768,
+        "CAE_I_mm4": 172648.25172456208,
+        "fatigue_As_mm2": 1472.9432837322768,
+        "fatigue_deff_mm": 43.306,
+        "fatigue_Zs_mm3": 7973.410230663746
+      },
+      "rule": "range>=delta_D: N=10^log10_A1/range^3; 0<range<delta_D: N=10^log10_A2/range^5; range=0 damage=0. No finite low-range cutoff in this variable-amplitude scenario."
+    },
+    {
+      "population": "side",
+      "curve": "F1",
+      "range_unit": "MPa",
+      "slope_above_knee": 3,
+      "slope_below_knee": 5,
+      "log10_A1": 11.673932183384787,
+      "log10_A2": 14.790220305641313,
+      "knee_MPa": 36.13796414437971,
+      "cutoff_MPa": null,
+      "effective_section": {
+        "CAE_radius_mm": 12.095,
+        "CAE_area_mm2": 459.58052624081364,
+        "CAE_I_mm4": 16807.896773188888,
+        "fatigue_As_mm2": 459.58052624081364,
+        "fatigue_deff_mm": 24.19,
+        "fatigue_Zs_mm3": 1389.6566162206605
+      },
+      "rule": "range>=delta_D: N=10^log10_A1/range^3; 0<range<delta_D: N=10^log10_A2/range^5; range=0 damage=0. No finite low-range cutoff in this variable-amplitude scenario."
+    },
+    {
+      "population": "main",
+      "curve": "W3",
+      "range_unit": "MPa",
+      "slope_above_knee": 3,
+      "slope_below_knee": 5,
+      "log10_A1": 10.757524078472338,
+      "log10_A2": 13.262873464120563,
+      "knee_MPa": 17.882440677015964,
+      "cutoff_MPa": null,
+      "effective_section": {
+        "CAE_radius_mm": 21.653,
+        "CAE_area_mm2": 1472.9432837322768,
+        "CAE_I_mm4": 172648.25172456208,
+        "fatigue_As_mm2": 1472.9432837322768,
+        "fatigue_deff_mm": 43.306,
+        "fatigue_Zs_mm3": 7973.410230663746
+      },
+      "rule": "range>=delta_D: N=10^log10_A1/range^3; 0<range<delta_D: N=10^log10_A2/range^5; range=0 damage=0. No finite low-range cutoff in this variable-amplitude scenario."
+    },
+    {
+      "population": "side",
+      "curve": "W3",
+      "range_unit": "MPa",
+      "slope_above_knee": 3,
+      "slope_below_knee": 5,
+      "log10_A1": 10.944932183384788,
+      "log10_A2": 13.575220305641313,
+      "knee_MPa": 20.64886387728536,
+      "cutoff_MPa": null,
+      "effective_section": {
+        "CAE_radius_mm": 12.095,
+        "CAE_area_mm2": 459.58052624081364,
+        "CAE_I_mm4": 16807.896773188888,
+        "fatigue_As_mm2": 459.58052624081364,
+        "fatigue_deff_mm": 24.19,
+        "fatigue_Zs_mm3": 1389.6566162206605
+      },
+      "rule": "range>=delta_D: N=10^log10_A1/range^3; 0<range<delta_D: N=10^log10_A2/range^5; range=0 damage=0. No finite low-range cutoff in this variable-amplitude scenario."
+    },
+    {
+      "population": "main",
+      "curve": "EC3",
+      "range_unit": "MPa",
+      "slope_above_knee": 3,
+      "slope_below_knee": 5,
+      "log10_A1": 11.244850021680094,
+      "log10_A2": 14.275436699909477,
+      "knee_MPa": 32.75618679983518,
+      "cutoff_MPa": 17.992327183731806,
+      "effective_section": {
+        "CAE_radius_mm": 21.653,
+        "CAE_area_mm2": 1472.9432837322768,
+        "CAE_I_mm4": 172648.25172456208,
+        "fatigue_As_mm2": 1472.9432837322768,
+        "fatigue_deff_mm": 43.306,
+        "fatigue_Zs_mm3": 7973.410230663746
+      },
+      "rule": "N=10^logA1/range^3 for range>=delta_D; N=10^logA2/range^5 for delta_L<=range<delta_D; damage=0 for range<delta_L; equality at delta_L evaluated on m5 branch."
+    },
+    {
+      "population": "side",
+      "curve": "EC3",
+      "range_unit": "MPa",
+      "slope_above_knee": 3,
+      "slope_below_knee": 5,
+      "log10_A1": 11.397940008672037,
+      "log10_A2": 14.530586678229383,
+      "knee_MPa": 36.84031498640387,
+      "cutoff_MPa": 20.23565822351617,
+      "effective_section": {
+        "CAE_radius_mm": 12.095,
+        "CAE_area_mm2": 459.58052624081364,
+        "CAE_I_mm4": 16807.896773188888,
+        "fatigue_As_mm2": 459.58052624081364,
+        "fatigue_deff_mm": 24.19,
+        "fatigue_Zs_mm3": 1389.6566162206605
+      },
+      "rule": "N=10^logA1/range^3 for range>=delta_D; N=10^logA2/range^5 for delta_L<=range<delta_D; damage=0 for range<delta_L; equality at delta_L evaluated on m5 branch."
+    },
+    {
+      "population": "weld",
+      "curve": "D",
+      "range_unit": "MPa",
+      "slopes": [
+        3,
+        5
+      ],
+      "log10_A": [
+        12.164,
+        15.606
+      ],
+      "knee_MPa": 52.63,
+      "finite_positive_range_cutoff": false,
+      "reference_thickness_mm": 25,
+      "thickness_exponent": 0.2,
+      "mean_model": "none"
+    }
+  ],
+  "zero_range_damage": 0,
+  "fatigue_algorithm": "Fixed material point and direction, synchronous signed stress, rainflow count, linear accumulation, then population maximum."
+}

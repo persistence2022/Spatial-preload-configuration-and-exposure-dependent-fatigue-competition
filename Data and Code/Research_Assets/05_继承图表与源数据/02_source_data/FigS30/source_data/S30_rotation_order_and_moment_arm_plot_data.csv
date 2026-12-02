@@ -1,0 +1,18 @@
+panel,phase,rotation_order,response,exact,units
+pose,Start,X then Y minus Y then X,maximum displacement component difference,0,mm
+pose,Shift,X then Y minus Y then X,maximum displacement component difference,0,mm
+pose,First turn,X then Y minus Y then X,maximum displacement component difference,1080863910568919/281474976710656,mm
+pose,Both turns,X then Y minus Y then X,maximum displacement component difference,575607999711259/281474976710656,mm
+pose,Undo second,X then Y minus Y then X,maximum displacement component difference,1080863910568919/281474976710656,mm
+pose,Undo first,X then Y minus Y then X,maximum displacement component difference,0,mm
+pose,Return,X then Y minus Y then X,maximum displacement component difference,0,mm
+moment,Hold after both turns,X then Y,RM2,-221982159147907/9007199254740992,N mm
+moment,Hold after both turns,X then Y,RM3,-8646911284551355/72057594037927936,N mm
+reference,Hold after both turns,X then Y,Arm X,437202256725/2199023255552,mm
+reference,Hold after both turns,X then Y,Arm Y,-1080863910568919/1125899906842624,mm
+reference,Hold after both turns,X then Y,Arm Z,216779452293/1099511627776,mm
+moment,Hold after both turns,Y then X,RM2,-55495539786977/2251799813685248,N mm
+moment,Hold after both turns,Y then X,RM3,-761081688507109/9007199254740992,N mm
+reference,Hold after both turns,Y then X,Arm X,1561436631161/2199023255552,mm
+reference,Hold after both turns,Y then X,Arm Y,-761081688507109/1125899906842624,mm
+reference,Hold after both turns,Y then X,Arm Z,216779452293/1099511627776,mm

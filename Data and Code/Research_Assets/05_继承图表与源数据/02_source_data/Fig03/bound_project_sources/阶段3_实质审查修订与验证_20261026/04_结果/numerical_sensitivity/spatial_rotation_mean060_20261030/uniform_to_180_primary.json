@@ -1,0 +1,350 @@
+[
+  {
+    "population": "main",
+    "resistance": "EC3",
+    "D_before": 3.297233038340288e-07,
+    "D_after": 7.31148616747377e-06,
+    "delta": 6.9817628636397406e-06,
+    "relative_change_if_before_positive": 21.174611507453886,
+    "log_after_over_before": 3.0989480086488914,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "main_03",
+        "LS2-1",
+        30,
+        1,
+        -180.0
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_points": 34560
+  },
+  {
+    "population": "main",
+    "resistance": "F1",
+    "D_before": 1.8900599780645396e-07,
+    "D_after": 4.1911345739367985e-06,
+    "delta": 4.0021285761303445e-06,
+    "relative_change_if_before_positive": 21.17461150745389,
+    "log_after_over_before": 3.0989480086488914,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "main_03",
+        "LS2-1",
+        30,
+        1,
+        -180.0
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_points": 34560
+  },
+  {
+    "population": "main",
+    "resistance": "W3",
+    "D_before": 1.0126878187467183e-06,
+    "D_after": 2.2455958959039358e-05,
+    "delta": 2.144327114029264e-05,
+    "relative_change_if_before_positive": 21.17461150745389,
+    "log_after_over_before": 3.0989480086488914,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "main_03",
+        "LS2-1",
+        30,
+        1,
+        -180.0
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_points": 34560
+  },
+  {
+    "population": "side",
+    "resistance": "EC3",
+    "D_before": 3.945924616664358e-06,
+    "D_after": 3.93869857180625e-06,
+    "delta": -7.226044858107627e-09,
+    "relative_change_if_before_positive": -0.0018312678421657435,
+    "log_after_over_before": -0.0018329466630149227,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_points": 103680
+  },
+  {
+    "population": "side",
+    "resistance": "F1",
+    "D_before": 2.0900496807898245e-06,
+    "D_after": 2.0862222400208656e-06,
+    "delta": -3.82744076895883e-09,
+    "relative_change_if_before_positive": -0.0018312678421655746,
+    "log_after_over_before": -0.0018329466630131463,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_points": 103680
+  },
+  {
+    "population": "side",
+    "resistance": "W3",
+    "D_before": 1.1198416330040125e-05,
+    "D_after": 1.117790903033174e-05,
+    "delta": -2.0507299708385048e-08,
+    "relative_change_if_before_positive": -0.0018312678421656403,
+    "log_after_over_before": -0.0018329466630131463,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "CSV_points": 103680
+  },
+  {
+    "population": "all96",
+    "resistance": "EC3",
+    "D_before": 3.945924616664358e-06,
+    "D_after": 7.31148616747377e-06,
+    "delta": 3.365561550809412e-06,
+    "relative_change_if_before_positive": 0.8529208937738023,
+    "log_after_over_before": 0.6167632554981477,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_points": 138240
+  },
+  {
+    "population": "all96",
+    "resistance": "F1",
+    "D_before": 2.0900496807898245e-06,
+    "D_after": 4.1911345739367985e-06,
+    "delta": 2.101084893146974e-06,
+    "relative_change_if_before_positive": 1.0052798804059908,
+    "log_after_over_before": 0.6957836422415173,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_points": 138240
+  },
+  {
+    "population": "all96",
+    "resistance": "W3",
+    "D_before": 1.1198416330040125e-05,
+    "D_after": 2.2455958959039358e-05,
+    "delta": 1.1257542628999233e-05,
+    "relative_change_if_before_positive": 1.005279880405991,
+    "log_after_over_before": 0.6957836422415173,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "side_59",
+        "LS1-1",
+        590,
+        1,
+        57.5
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "main_04",
+        "LS2-1",
+        40,
+        1,
+        -142.5
+      ]
+    ],
+    "CSV_points": 138240
+  },
+  {
+    "population": "weld_DNV_sector",
+    "resistance": "characteristic",
+    "D_before": 1.4380619905971512e-05,
+    "D_after": 1.2996013141892714e-05,
+    "delta": -1.3846067640787976e-06,
+    "relative_change_if_before_positive": -0.09628282877456788,
+    "log_after_over_before": -0.10123883123069533,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "TC1-18",
+        0,
+        -22.5
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "TC1-18",
+        0,
+        -22.5
+      ]
+    ],
+    "CSV_points": 68404
+  },
+  {
+    "population": "weld_DNV_normal",
+    "resistance": "characteristic",
+    "D_before": 1.0674973257260977e-05,
+    "D_after": 1.031418086818529e-05,
+    "delta": -3.6079238907568687e-07,
+    "relative_change_if_before_positive": -0.03379796655043427,
+    "log_after_over_before": -0.03438232227952298,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "TC1-18",
+        1,
+        0.0
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "DB3-04",
+        2,
+        0.0
+      ]
+    ],
+    "CSV_points": 1396
+  },
+  {
+    "population": "weld_IIW_sector",
+    "resistance": "characteristic",
+    "D_before": 1.6681326335161827e-05,
+    "D_after": 1.668137920678322e-05,
+    "delta": 5.287162139442367e-11,
+    "relative_change_if_before_positive": 3.169509446199007e-06,
+    "log_after_over_before": 3.1695044224733238e-06,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "DB3_pipe_long_Bplus",
+        1,
+        45.0
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "DB3_pipe_long_Bplus",
+        1,
+        45.0
+      ]
+    ],
+    "CSV_points": 69188
+  },
+  {
+    "population": "weld_IIW_normal",
+    "resistance": "characteristic",
+    "D_before": 1.1555504676812216e-05,
+    "D_after": 1.1021488901004325e-05,
+    "delta": -5.340157758078912e-07,
+    "relative_change_if_before_positive": -0.046213107150522875,
+    "log_after_over_before": -0.047315015244855374,
+    "saved_MATLAB_selected_witnesses_before": [
+      [
+        "TC1-18",
+        1,
+        0.0
+      ]
+    ],
+    "saved_MATLAB_selected_witnesses_after": [
+      [
+        "DB3-04",
+        2,
+        0.0
+      ]
+    ],
+    "CSV_points": 1412
+  }
+]

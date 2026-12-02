@@ -1,0 +1,7 @@
+feature,Du_et_al_2025,present_model,applicability
+Geometry and loading,Back-to-back single-bolt specimen under static tensile loading and unloading,KK node under prescribed preload states and finite service paths,Component-level load-transfer evidence
+Elements and bolt connection,"B31 bolts, C3D8R solids and MPC washer-ring coupling","B31 bolts, C3D8R solids and coupled bolt-end interfaces",Shared element families and idealization approach
+Elastic properties,Bolt E = 206 GPa; Q345D solids E = 210 GPa; material nu = 0.30,Bolt and solid E = 206 GPa; material nu = 0.30; beam-section nu = 0.28,The solid modulus and beam-section specification remain case specific
+Contact and prestressing,"Hard normal contact, penalty tangential contact, mu = 0.30 and fixed-length preloading","Hard normal contact, penalty tangential contact, mu = 0.30 and fixed-length preloading",Shared contact coefficient and preload procedure
+Mesh study,Integral-flange mesh sensitivity; global size selected as flange diameter/25,Registered KK discretization and separate local increment checks,The published mesh selection belongs to its flange geometry
+Measured validation outputs,Bolt axial force and flange opening displacement; reported maximum error below 5%,Conditional bolt-weld fatigue metrics derived from saved structural responses,The static discrepancy quantifies the reported specimen observables

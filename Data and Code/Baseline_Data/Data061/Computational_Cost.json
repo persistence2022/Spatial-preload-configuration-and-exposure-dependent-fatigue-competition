@@ -1,0 +1,13 @@
+{
+  "title": "Computational cost of numerical analysis and figure export",
+  "actual_environment": {
+    "MATLAB": "24.2.0.2712019 (R2024b)",
+    "numerical_Python": "3.14.0a1",
+    "verification_Python": "3.12.14"
+  },
+  "MATLAB_analysis_and_export_seconds": 88.9529184,
+  "complete_reproduction_launcher_seconds": 100.79884449999372,
+  "new_finite_element_jobs": 0,
+  "coverage": "The MATLAB duration covers numerical analysis and figure export from the supplied tables. The complete launcher duration additionally includes copying and verification. Both timings exclude finite element solution and Office document production.",
+  "comparison_basis": "Elapsed wall-clock duration of the completed execution under the stated software environment."
+}

@@ -1,0 +1,64 @@
+function count=plot_all(R,root)
+out=fullfile(root,'figures');if ~isfolder(out),mkdir(out);end
+set(groot,'defaultAxesFontName','Times New Roman','defaultTextFontName','Times New Roman','defaultAxesFontSize',10,'defaultTextFontSize',10,'defaultAxesLineWidth',.8,'defaultLineLineWidth',1.3,'defaultFigureColor','w');
+blue=[0 89 163]/255;orange=[5 117 92]/255;green=[209 87 20]/255;purple=[97 110 117]/255;gray=[.35 .35 .35];cols=[blue;purple;green];
+Q=R.preload_pairs;P=R.spatial_pairs;U=R.cases;I=R.interaction;H=R.stress_test;W=R.weld_definition;A=R.branches;
+res=["EC3","F1","W3"];markers={'o','s','^'};
+                                             
+[f,t]=newfig();ax=nexttile(t);hold(ax,'on');
+scatter(ax,Q.Gmain,Q.Gbolt,30,blue,'filled');set(ax,'XScale','log','YScale','log');plot(ax,[1 400],[1 400],'--','Color',gray);xlabel(ax,'Main-bolt group growth factor');ylabel(ax,'All-bolt envelope growth factor');panel(ax,'a');
+ax=nexttile(t);hold(ax,'on');x=1:height(Q);scatter(ax,x,Q.log_main,18,blue,'o');scatter(ax,x,Q.minus_log_weld,18,orange,'s');scatter(ax,x,Q.envelope_shift,18,purple,'^');yline(ax,0,'Color',gray);xlabel(ax,'Registered matched pair');ylabel(ax,'Logarithmic contribution');legend(ax,{'Main bolts','Weld denominator','Bolt envelope'},'Location','northoutside','NumColumns',1,'Box','off');panel(ax,'b');
+ax=nexttile(t);scatter(ax,Q.log_main+Q.minus_log_weld,Q.delta_C,28,blue,'filled');hold(ax,'on');plot(ax,[-1 7],[-1 7],'--','Color',gray);xlabel(ax,'Main-to-weld log-ratio change');ylabel(ax,'Competition-index change');panel(ax,'c');
+ax=nexttile(t);scatter(ax,Q.Gbolt,Q.Gweld,32,orange,'filled');hold(ax,'on');plot(ax,[.8 8],[.8 8],'--','Color',gray);set(ax,'XScale','log','YScale','log');xlabel(ax,'All-bolt envelope growth factor');ylabel(ax,'Weld growth factor');panel(ax,'d');export(f,out,'F20_envelope_decomposition',Q);
+                                              
+[f,t]=newfig();ax=nexttile(t);hold(ax,'on');plot(ax,[P.C45 P.C225]','-','Color',[.7 .7 .7]);scatter(ax,ones(height(P),1),P.C45,30,blue,'filled');scatter(ax,2*ones(height(P),1),P.C225,30,[122 81 149]/255,'filled');xlim(ax,[.7 2.3]);xticks(ax,[1 2]);xticklabels(ax,{'45°','225°'});xlabel(ax,'Weak-sector orientation');ylabel(ax,'Competition index');yline(ax,0,':');panel(ax,'a');
+ax=nexttile(t);bar(ax,P.minimum_worst_absolute_C_error,'FaceColor',blue);xlabel(ax,'Registered spatial pair');ylabel(ax,'Minimum worst absolute error');panel(ax,'b');
+ax=nexttile(t);bar(ax,P.minimum_mean_squared_C_error,'FaceColor',green);xlabel(ax,'Registered spatial pair');ylabel(ax,'Minimum mean squared error');panel(ax,'c');
+ax=nexttile(t);B=R.mean_model_bounds;hold(ax,'on');g=["main_D","side_D","weld_D"];gc=[blue;purple;orange];for j=1:3,scatter(ax,j*ones(sum(B.response==g(j)),1),B.minimax_multiplicative_factor(B.response==g(j)),28,gc(j,:),'filled');end
+xticks(ax,1:3);xticklabels(ax,{'Main bolts','Side bolts','Welds'});ylabel(ax,'Minimum multiplicative error factor');xlim(ax,[.5 3.5]);panel(ax,'d');export(f,out,'F21_nominal_state_identifiability',P);fatigue.writecsvfull(B,fullfile(out,'F21_response_bounds.csv'));
+                                                                      
+[f,t]=newfig();
+for j=1:2
+ ax=nexttile(t);hold(ax,'on');z=I(I.resistance==res(j+1) & I.weld_definition=="sector",:);rvals=[.3 .6 1];rcols=[blue;green;purple];rmk={'s','^','o'};for h=1:3,zz=z(z.retention==rvals(h),:);scatter(ax,(1:height(zz))+.12*(h-2),zz.difference_in_differences,25,rcols(h,:),rmk{h});end
+ yline(ax,0,':','Color',gray);xlabel(ax,'Registered assessment route');ylabel(ax,'Resistance-by-route contrast');legend(ax,{'{\itr} = 0.30','{\itr} = 0.60','{\itr} = 1.00'},'Location','northoutside','NumColumns',3,'Box','off');panel(ax,char('a'+j-1));
+end
+ax=nexttile(t);hold(ax,'on');for j=1:2,z=I(I.resistance==res(j+1),:);scatter(ax,z.block_reference_shift,z.relative_to_EC3,30,cols(j+1,:),'filled');end;plot(ax,[-1 3],[-1 3],'--','Color',gray);xlabel(ax,'Resistance shift in prescribed block');ylabel(ax,'Resistance shift in mapped route');legend(ax,{'F1','W3'},'Location','northoutside','NumColumns',2,'Box','off');panel(ax,'c');
+ax=nexttile(t);z=I(I.exposure~="actual_pm5_block",:);histogram(ax,z.difference_in_differences,12,'FaceColor',blue);xlabel(ax,'Resistance-by-route contrast');ylabel(ax,'Related evaluation entries');panel(ax,'d');export(f,out,'F22_resistance_exposure_interaction',I);
+                                 
+[f,t]=newfig();ax=nexttile(t);scatter(ax,W.C_sector,W.C_normal,30,blue,'filled');hold(ax,'on');lim=[min([W.C_sector;W.C_normal]) max([W.C_sector;W.C_normal])];plot(ax,lim,lim,'--','Color',gray);xline(ax,0,':');yline(ax,0,':');xlabel(ax,'Competition index with sector search');ylabel(ax,'Competition index with fixed normal');panel(ax,'a');
+ax=nexttile(t);hold(ax,'on');for j=1:3,z=W(W.resistance==res(j),:);scatter(ax,1:height(z),z.delta_C,18+14*(j-1),cols(j,:),markers{j});end;xlabel(ax,'Registered state and exposure');ylabel(ax,'Definition-induced index shift');legend(ax,cellstr(res),'Location','northoutside','NumColumns',3,'Box','off');panel(ax,'b');
+ax=nexttile(t);bar(ax,[sum(W.C_sector>0),sum(W.C_normal>0)],'FaceColor',blue);xticks(ax,[1 2]);xticklabels(ax,{'Sector','Normal'});ylabel(ax,'Bolt-controlled entries');panel(ax,'c');
+ax=nexttile(t);z=W(W.flip,:);plot(ax,[z.C_sector z.C_normal]','-o','MarkerSize',4,'Color',orange);xlim(ax,[.7 2.3]);xticks(ax,[1 2]);xticklabels(ax,{'Sector search','Fixed normal'});yline(ax,0,':');ylabel(ax,'Competition index for changed class');panel(ax,'d');export(f,out,'F23_weld_definition_sensitivity',W);
+                                                  
+[f,t]=newfig();ax=nexttile(t);margin=sort(U.margin);plot(ax,100*margin,(1:height(U))/height(U),'Color',blue);xlabel(ax,'Symmetric relative perturbation at tie (%)');ylabel(ax,'Fraction of related entries');panel(ax,'a');
+ax=nexttile(t);e=unique(H.epsilon);cnt=zeros(numel(e),3);for k=1:numel(e),z=H(H.epsilon==e(k),:);cnt(k,:)=[sum(z.robust_class=="weld"),sum(z.robust_class=="bolt"),sum(z.robust_class=="ambiguous")];end;bb=bar(ax,100*e,cnt,'stacked');bb(1).FaceColor=orange;bb(2).FaceColor=blue;bb(3).FaceColor=gray;xlabel(ax,'Assumed relative bound (%)');ylabel(ax,'Related evaluation entries');legend(ax,{'Weld stable','Bolt stable','Unresolved'},'Location','northoutside','NumColumns',3,'Box','off');panel(ax,'b');
+ax=nexttile(t);z=H(H.epsilon==.05,:);[~,ix]=sort(abs(U.C));ix=ix(1:24);hold(ax,'on');for k=1:numel(ix),plot(ax,[z.C_lower(ix(k)) z.C_upper(ix(k))],[k k],'-','Color',blue);end;scatter(ax,U.C(ix),1:numel(ix),15,orange,'filled');xline(ax,0,':');xlabel(ax,'Competition-index interval at assumed 5%');ylabel(ax,'Entry ordered by distance to tie');panel(ax,'c');
+ax=nexttile(t);[~,m]=min(U.margin);egrid=linspace(0,.2,201);lo=U.C(m)+log((1-egrid)./(1+egrid));hi=U.C(m)-log((1-egrid)./(1+egrid));plot(ax,100*egrid,lo,'-','Color',blue);hold(ax,'on');plot(ax,100*egrid,hi,'--','Color',orange);yline(ax,0,':');xlabel(ax,'Assumed relative bound (%)');ylabel(ax,'Nearest-tie index interval');legend(ax,{'Lower bound','Upper bound'},'Location','northoutside','NumColumns',2,'Box','off');panel(ax,'d');export(f,out,'F24_hypothetical_stability',H);fatigue.writecsvfull(U,fullfile(out,'F24_nominal_cases.csv'));
+                               
+[f,t]=newfig();ax=nexttile(t);hold(ax,'on');for j=1:3,z=P(P.resistance==res(j),:);scatter(ax,z.delta_C,z.Gnode,50,cols(j,:),markers{j},'filled');end;yline(ax,1,':');xlabel(ax,'Competition-index change after rotation');ylabel(ax,'Node-maximum damage ratio');legend(ax,cellstr(res),'Location','northoutside','NumColumns',3,'Box','off');panel(ax,'a');
+ax=nexttile(t);scatter(ax,1:height(P),P.Gmain,28,blue,'o');hold(ax,'on');scatter(ax,1:height(P),P.Gside,28,purple,'s');scatter(ax,1:height(P),P.Gweld,28,orange,'^');set(ax,'YScale','log');xlabel(ax,'Registered spatial pair');ylabel(ax,'Damage growth factor');legend(ax,{'Main bolts','Side bolts','Welds'},'Location','northoutside','NumColumns',3,'Box','off');panel(ax,'b');
+ax=nexttile(t);bar(ax,100*(P.Gnode-1),'FaceColor',green);xlabel(ax,'Registered spatial pair');ylabel(ax,'Change in node maximum (%)');yline(ax,0,':');panel(ax,'c');
+ax=nexttile(t);scatter(ax,P.C45,P.C225,45,blue,'filled');hold(ax,'on');lim=[min(P.C45)-.1,max(P.C225)+.1];plot(ax,lim,lim,'--','Color',gray);xline(ax,0,':');yline(ax,0,':');xlabel(ax,'Competition index at 45°');ylabel(ax,'Competition index at 225°');panel(ax,'d');export(f,out,'F25_spatial_objectives',P);
+                                                                    
+[f,t]=newfig();exposures=["actual_pm5_block","source_counts","equal_bin","extreme_support_excursion"];ec=[gray;blue;orange;green];for j=1:3,ax=nexttile(t);hold(ax,'on');z=Q(Q.resistance==res(j) & Q.weld_definition=="sector",:);handles=gobjects(0);labels={};for k=1:height(z),kk=find(exposures==z.exposure(k));sty=':';mk='d';if z.branch(k)=="descending",sty='--';mk='s';elseif z.branch(k)=="ascending",sty='-';mk='o';end;handles(end+1)=plot(ax,[.3 .6 1],[z.C030(k) z.C060(k) z.C100(k)],'LineStyle',sty,'Marker',mk,'Color',ec(kk,:),'MarkerSize',4);labels{end+1}=char(shortExposure(z.exposure(k))+" "+replace(replace(replace(z.branch(k),"descending","D"),"ascending","A"),"actual_path",""));end;yline(ax,0,':','HandleVisibility','off');xlabel(ax,'Nominal main-bolt preload retention');ylabel(ax,'Competition index');xticks(ax,[.3 .6 1]);xlim(ax,[.26 1.04]);if j==1,lg=legend(ax,handles,labels,'Location','northoutside','NumColumns',4,'Box','off','FontSize',9);lg.Layout.Tile='north';end;panel(ax,char('a'+j-1));end
+ax=nexttile(t);grp=unique(Q.exposure,'stable');c=zeros(numel(grp),2);for k=1:numel(grp),z=Q(Q.exposure==grp(k),:);c(k,:)=[sum(z.nonmonotonic),sum(z.flip)];end;bb=bar(ax,c);bb(1).FaceColor=blue;bb(2).FaceColor=orange;xticks(ax,1:numel(grp));xticklabels(ax,shortExposure(grp));xtickangle(ax,20);ylabel(ax,'Matched evaluation pairs');legend(ax,{'Nonmonotonic','Changed class'},'Location','northoutside','NumColumns',2,'Box','off');panel(ax,'d');export(f,out,'F26_discrete_preload_states',Q);
+                                           
+[f,t]=newfig();ax=nexttile(t);scatter(ax,A.Cdesc,A.Casc,25,blue,'filled');hold(ax,'on');lim=[min([A.Cdesc;A.Casc]) max([A.Cdesc;A.Casc])];plot(ax,lim,lim,'--','Color',gray);xlabel(ax,'Descending-branch competition index');ylabel(ax,'Ascending-branch competition index');panel(ax,'a');
+ax=nexttile(t);hold(ax,'on');grp=unique(A.exposure,'stable');for k=1:numel(grp),z=A(A.exposure==grp(k),:);exposures=["source_counts","equal_bin","extreme_support_excursion"];ec=[blue;orange;green];kk=find(exposures==grp(k));assert(isscalar(kk));scatter(ax,k*ones(height(z),1),z.delta_C,25,ec(kk,:),'filled');end;xlim(ax,[.5 numel(grp)+.5]);xticks(ax,1:numel(grp));xticklabels(ax,shortExposure(grp));xtickangle(ax,15);ylabel(ax,'Ascending minus descending index');panel(ax,'b');
+ax=nexttile(t);scatter(ax,1:height(A),A.log_main_ratio,18,blue,'o');hold(ax,'on');scatter(ax,1:height(A),A.log_side_ratio,18,purple,'s');scatter(ax,1:height(A),A.log_weld_ratio,18,orange,'^');xlabel(ax,'Registered matched branch pair');ylabel(ax,'Logarithm of ascending / descending');legend(ax,{'Main bolts','Side bolts','Welds'},'Location','northoutside','NumColumns',3,'Box','off');panel(ax,'c');
+ax=nexttile(t);scatter(ax,A.log_main_ratio-A.log_weld_ratio,A.delta_C,28,green,'filled');xlabel(ax,'Main-to-weld branch log-ratio difference');ylabel(ax,'Node competition-index difference');xline(ax,0,':');yline(ax,0,':');panel(ax,'d');export(f,out,'F27_branch_mapping_scope',A);
+names={'F20_envelope_decomposition','F21_nominal_state_identifiability','F22_resistance_exposure_interaction','F23_weld_definition_sensitivity','F24_hypothetical_stability','F25_spatial_objectives','F26_discrete_preload_states','F27_branch_mapping_scope'};
+count=0;for k=1:numel(names),assert(isfile(fullfile(out,[names{k} '.fig'])) && isfile(fullfile(out,[names{k} '.pdf'])) && isfile(fullfile(out,[names{k} '.svg'])));count=count+1;end
+end
+function [f,t]=newfig()
+f=figure('Visible','off','Units','centimeters','Position',[2 2 19 15]);t=tiledlayout(f,2,2,'TileSpacing','compact','Padding','loose');
+end
+function panel(ax,letter)
+box(ax,'off');grid(ax,'off');ax.TickDir='out';lim=ylim(ax);if strcmp(ax.YScale,'log'),ll=log(lim);ylim(ax,exp([ll(1) ll(2)+.12*diff(ll)]));else,ylim(ax,[lim(1) lim(2)+.12*diff(lim)]);end;text(ax,.015,.98,['(' letter ')'],'Units','normalized','VerticalAlignment','top','FontWeight','bold','FontSize',11,'BackgroundColor','w','Margin',1);
+end
+function x=shortExposure(x)
+x=replace(x,"actual_pm5_block","Block");x=replace(x,"source_counts","Counts");x=replace(x,"equal_bin","Equal bins");x=replace(x,"extreme_support_excursion","Extremes");
+end
+function export(f,out,name,data)
+fatigue.export_figure(f,out,name);fatigue.writecsvfull(data,fullfile(out,[name '_data.csv']));close(f);
+end

@@ -1,0 +1,18 @@
+{
+  "positive_bins": 1516,
+  "total_count_exact": "748835686076833/1000000",
+  "total_variation_source_to_uniform_exact": "450691701781625203/567617450046239414",
+  "total_variation_source_to_uniform": 0.7940060717740633,
+  "inverse_simpson_bin_count": 28.395185610780118,
+  "largest_bin_share": 0.17093202471505448,
+  "top10_share": 0.32850998499924533,
+  "material_point_switches": 19,
+  "minimum_switch_TV": 2.9198864231749464e-06,
+  "maximum_switch_TV": 0.02423460080183077,
+  "scientific_scope": "Deterministic distance along two normalized weight vectors. Bin count or inverse concentration is not an independent specimen count. No general arbitrary-spectrum robustness or annual exposure claim.",
+  "sources": {
+    "frozen_pointwise_inputs.zip": "996e69127f6b4a089bc3b806c607cf3fb4d68559418ddb79576ab8bd8946da13",
+    "pointwise_weight_mixture_envelope_segments.csv": "606cb7d0cc407cd6b7be5c41d2b965a4af5f2d24ff711034b3fdf40c3cff4ea4",
+    "pointwise_weight_mixture_envelope_summary.csv": "27116ecdeaacf0ec12f36fee4014e464f4032886a962d074bb0f5cac3a497dc2"
+  }
+}

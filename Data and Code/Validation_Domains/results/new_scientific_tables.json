@@ -1,0 +1,186 @@
+{
+  "tables": [
+    {
+      "suggested_number": "S6",
+      "title": "Domains and conclusions of the numerical comparisons",
+      "rows": [
+        {
+          "comparison": "Saved-state sampling",
+          "domain": "r = 0.30 finite block, 347 accepted states and 21 endpoints of the same solution",
+          "observed_result": "One of 18889 significant sector-weld points differs by 5.1678%; group maxima agree",
+          "supported_conclusion": "Pointwise sampling sensitivity and envelope agreement describe different quantities"
+        },
+        {
+          "comparison": "Endpoint solver settings",
+          "domain": "r = 0.30 finite block, two independently obtained endpoint records",
+          "observed_result": "2544/27798 main and 21/21302 side EC3 points exceed 5%; all six competition-index envelopes retain their signs",
+          "supported_conclusion": "The six finite-block classifications remain stable within these recorded comparisons"
+        },
+        {
+          "comparison": "Local increment refinement",
+          "domain": "Cell [51,2], geometry-conormal stress, 167 and 325 states with updated geometry",
+          "observed_result": "2778/2778 range and total-damage tests pass; 222 significant and 2556 low-reference entries; 94 typed exclusions",
+          "supported_conclusion": "The specified finite-window functionals satisfy their increment-refinement criteria"
+        },
+        {
+          "comparison": "Three-group perturbation margins",
+          "domain": "126 resistance, preload, loading-route and weld-definition combinations",
+          "observed_result": "Minimum tie radius 1.0922% for ascending W3 support-extreme loading at r = 0.30 with fixed-normal weld evaluation",
+          "supported_conclusion": "Classification sensitivity is evaluated under stated multiplicative bounds"
+        },
+        {
+          "comparison": "Fixed-point exposure envelopes",
+          "domain": "48 point-population families on the source-count to equal-bin weight segment",
+          "observed_result": "19 switches in 16 families; nearest source-weight switch at total-variation distance 2.9199e-6",
+          "supported_conclusion": "The maximizing material point can change within this prescribed weight segment"
+        },
+        {
+          "comparison": "Joint exposure envelopes",
+          "domain": "36 paired three-group families on the same weight segment",
+          "observed_result": "No controlling-group switch",
+          "supported_conclusion": "Material-point migration coexists with stable group classification for these families"
+        }
+      ],
+      "note": "The six finite-block intervals enclose the observed group maxima from three records. The 126-condition perturbation margins and exposure-family switches are conditional analyses with different inputs and observables."
+    },
+    {
+      "suggested_number": "S7",
+      "title": "Applicability of the published flange-component validation to the present model",
+      "rows": [
+        {
+          "feature": "Geometry and loading",
+          "Du_et_al_2025": "Back-to-back single-bolt specimen under static tensile loading and unloading",
+          "present_model": "KK node under prescribed preload states and finite service paths",
+          "applicability": "Component-level load-transfer evidence"
+        },
+        {
+          "feature": "Elements and bolt connection",
+          "Du_et_al_2025": "B31 bolts, C3D8R solids and MPC washer-ring coupling",
+          "present_model": "B31 bolts, C3D8R solids and coupled bolt-end interfaces",
+          "applicability": "Shared element families and idealization approach"
+        },
+        {
+          "feature": "Elastic properties",
+          "Du_et_al_2025": "Bolt E = 206 GPa; Q345D solids E = 210 GPa; material nu = 0.30",
+          "present_model": "Bolt and solid E = 206 GPa; material nu = 0.30; beam-section nu = 0.28",
+          "applicability": "The solid modulus and beam-section specification remain case specific"
+        },
+        {
+          "feature": "Contact and prestressing",
+          "Du_et_al_2025": "Hard normal contact, penalty tangential contact, mu = 0.30 and fixed-length preloading",
+          "present_model": "Hard normal contact, penalty tangential contact, mu = 0.30 and fixed-length preloading",
+          "applicability": "Shared contact coefficient and preload procedure"
+        },
+        {
+          "feature": "Mesh study",
+          "Du_et_al_2025": "Integral-flange mesh sensitivity; global size selected as flange diameter/25",
+          "present_model": "Registered KK discretization and separate local increment checks",
+          "applicability": "The published mesh selection belongs to its flange geometry"
+        },
+        {
+          "feature": "Measured validation outputs",
+          "Du_et_al_2025": "Bolt axial force and flange opening displacement; reported maximum error below 5%",
+          "present_model": "Conditional bolt-weld fatigue metrics derived from saved structural responses",
+          "applicability": "The static discrepancy quantifies the reported specimen observables"
+        }
+      ],
+      "note": "Du et al., Structures 81 (2025) 110224, pp. 4-6. The comparison distinguishes shared modeling choices from case-specific geometry, material properties and observed quantities."
+    }
+  ],
+  "finite_block_competition_envelopes": [
+    {
+      "resistance": "EC3",
+      "weld_definition": "sector",
+      "C_all_accepted_states": "0.219247199076959776048711583691600996135385008701953174236884",
+      "C_same_solution_endpoints": "0.219247199076959776048711583691600996135385008701953174236884",
+      "C_separate_endpoint_control": "0.217474619809653487995465370576257919147351830913970377426943",
+      "C_envelope_lower": "0.216851248850034764516432378142945766026991710655642098690625",
+      "C_envelope_upper": "0.219870570036578499527744576124913149255745128960281452973205",
+      "distance_of_envelope_from_zero": "0.2168512488500347645164323781",
+      "stable_controller": "bolt"
+    },
+    {
+      "resistance": "EC3",
+      "weld_definition": "normal",
+      "C_all_accepted_states": "0.533552233911917187354072760807947677490443063298691551440420",
+      "C_same_solution_endpoints": "0.533552233911917187354072760807947677490443063298691551440420",
+      "C_separate_endpoint_control": "0.530045027061264077374817707754875644390525310087798051042998",
+      "C_envelope_lower": "0.530045027061264077374817707754875644390525310087798051042998",
+      "C_envelope_upper": "0.533552233911917187354072760807947677490443063298691551440420",
+      "distance_of_envelope_from_zero": "0.5300450270612640773748177078",
+      "stable_controller": "bolt"
+    },
+    {
+      "resistance": "F1",
+      "weld_definition": "sector",
+      "C_all_accepted_states": "-0.337227881456261971854827658783480011673373400779119832379736",
+      "C_same_solution_endpoints": "-0.337227881456261971854827658783480011673373400779119832379736",
+      "C_separate_endpoint_control": "-0.339000460723561182880216947031356611683709602731073802320283",
+      "C_envelope_lower": "-0.339623831683179906359249939464668764804069722989402081056598",
+      "C_envelope_upper": "-0.336604510496643248375794666350167858553013280520791553643420",
+      "distance_of_envelope_from_zero": "0.3366045104966432483757946664",
+      "stable_controller": "weld"
+    },
+    {
+      "resistance": "F1",
+      "weld_definition": "normal",
+      "C_all_accepted_states": "-0.0229228466213045605494664816671333303183153461823814551762012",
+      "C_same_solution_endpoints": "-0.0229228466213045605494664816671333303183153461823814551762012",
+      "C_separate_endpoint_control": "-0.0264300534719505935008646098527388864405361235572461287042240",
+      "C_envelope_lower": "-0.0264300534719505935008646098527388864405361235572461287042240",
+      "C_envelope_upper": "-0.0229228466213045605494664816671333303183153461823814551762012",
+      "distance_of_envelope_from_zero": "0.02292284662130456054946648167",
+      "stable_controller": "weld"
+    },
+    {
+      "resistance": "W3",
+      "weld_definition": "sector",
+      "C_all_accepted_states": "1.34135665133639952904628025547785292602723511983943947606585",
+      "C_same_solution_endpoints": "1.34135665133639952904628025547785292602723511983943947606585",
+      "C_separate_endpoint_control": "1.33958407206909575425826277129491327331689604257778367394989",
+      "C_envelope_lower": "1.33896070110947703077922977886160112019653592231945539521357",
+      "C_envelope_upper": "1.34198002229601825252531324791116507914759524009776775480217",
+      "distance_of_envelope_from_zero": "1.338960701109477030779229779",
+      "stable_controller": "bolt"
+    },
+    {
+      "resistance": "W3",
+      "weld_definition": "normal",
+      "C_all_accepted_states": "1.65566168617135694035164143259419960738229317443617785326939",
+      "C_same_solution_endpoints": "1.65566168617135694035164143259419960738229317443617785326939",
+      "C_separate_endpoint_control": "1.65215447932070634363761510847353099856006952175161134756595",
+      "C_envelope_lower": "1.65215447932070634363761510847353099856006952175161134756595",
+      "C_envelope_upper": "1.65566168617135694035164143259419960738229317443617785326939",
+      "distance_of_envelope_from_zero": "1.652154479320706343637615108",
+      "stable_controller": "bolt"
+    }
+  ],
+  "local_refinement_summary": {
+    "numeric_entries": 2778,
+    "significant_reference": 222,
+    "low_reference": 2556,
+    "exact_rational_range_matches": 2778,
+    "exact_rational_damage_matches": 2778,
+    "maximum_range_ratio": 3.529035780047707e-05,
+    "maximum_damage_ratio": 0.0003282082057521495,
+    "typed_exclusions": 94
+  },
+  "minimum_three_group_margin": {
+    "retention": "0.29999999999999999",
+    "resistance": "W3",
+    "branch": "ascending",
+    "exposure": "extreme_support_excursion",
+    "weld_definition": "normal",
+    "tie_radius": "0.0109215725215634139670139565623073138492381106170502529823706",
+    "C": "-0.0218440135941696051287616483154931923342184112770270752219649"
+  },
+  "exposure_family_summary": {
+    "point_families": 48,
+    "point_switches": 19,
+    "families_with_point_switches": 16,
+    "joint_families": 36,
+    "joint_group_switches": 0,
+    "minimum_TV_exact": "842474338974465226952876843000000000/288529831944079007094983146404502614026187",
+    "minimum_TV": 2.9198864231749464e-06
+  }
+}

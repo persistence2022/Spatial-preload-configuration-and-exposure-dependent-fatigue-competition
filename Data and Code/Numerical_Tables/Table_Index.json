@@ -1,0 +1,286 @@
+{
+  "tables": [
+    {
+      "file": "Descriptor_separation_bounds.csv",
+      "sha256": "bbf3fe7937f9db397dfdb53cd4a287f3a3e374de87f473681ecc4543241211f9",
+      "bytes": 2545,
+      "rows": 12,
+      "columns": [
+        "resistance",
+        "weld_definition",
+        "C45",
+        "C225",
+        "delta_C",
+        "minimum_worst_absolute_C_error",
+        "minimum_mean_squared_C_error",
+        "Gmain",
+        "Gside",
+        "Gweld",
+        "Gnode"
+      ],
+      "purpose": "Twelve spatial-layout definition pairs and descriptor-only error bounds.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/spatial_pairs.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Multiplicative_response_bounds.csv",
+      "sha256": "37de4e37e2fe59d08f655f145607ba7f59a570e36f09f30d3b893f2667b5fddd",
+      "bytes": 3447,
+      "rows": 36,
+      "columns": [
+        "resistance",
+        "weld_definition",
+        "response",
+        "log_ratio",
+        "minimum_worst_log_error",
+        "minimax_multiplicative_factor"
+      ],
+      "purpose": "Thirty-six response comparisons and their minimax multiplicative factors.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/mean_model_bounds.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Exact_envelope_summary.csv",
+      "sha256": "27116ecdeaacf0ec12f36fee4014e464f4032886a962d074bb0f5cac3a497dc2",
+      "bytes": 10761,
+      "rows": 48,
+      "columns": [
+        "job",
+        "branch",
+        "population",
+        "scenario",
+        "point_rows",
+        "source_table_sha256",
+        "active_segments",
+        "interior_switches",
+        "maxima_mix_max_absolute_overestimate",
+        "maxima_mix_relative_overestimate_at_max_gap",
+        "max_gap_lambda",
+        "max_gap_lambda_exact",
+        "global_max_relative_overestimate",
+        "global_max_relative_lambda",
+        "global_max_relative_lambda_exact",
+        "grid1001_absolute_gap_underestimate",
+        "endpoint_dominance_integer_comparisons",
+        "exact_vertex_dominance_passed"
+      ],
+      "purpose": "Forty-eight full-material-point weight-mixture families.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/pointwise_weight_mixture_envelope_summary.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Exact_active_segments.csv",
+      "sha256": "0a6af48b8b78a2fe2d53d427ee8ab8117bdce8b1fb02d40ad3089b27c8ac2913",
+      "bytes": 33312,
+      "rows": 67,
+      "columns": [
+        "job",
+        "retention",
+        "branch",
+        "population",
+        "scenario",
+        "lambda_start",
+        "lambda_end",
+        "lambda_start_exact",
+        "lambda_end_exact",
+        "fixed_point",
+        "D_equal",
+        "D_count",
+        "normalized_equal",
+        "normalized_source",
+        "coefficient_intercept_integer",
+        "coefficient_slope_integer",
+        "common_denominator",
+        "source_archive_member"
+      ],
+      "purpose": "Sixty-seven exact active segments with rational endpoints and complete material-point keys.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/pointwise_weight_mixture_envelope_segments.csv",
+      "scientific_values_preserved": true,
+      "representation": {
+        "field": "source_table",
+        "replacement_field": "source_archive_member",
+        "rule": "Exact registered archive member replaces machine-specific source path. All scientific cell strings unchanged."
+      }
+    },
+    {
+      "file": "Population_control_intervals.csv",
+      "sha256": "8c33b2106fcbfcec0c2e9e28a48b3aff19777f4209807956b5d0a5d6a4e47b55",
+      "bytes": 17622,
+      "rows": 76,
+      "columns": [
+        "job",
+        "retention",
+        "branch",
+        "resistance",
+        "weld_definition",
+        "lambda_start",
+        "lambda_end",
+        "lambda_start_exact",
+        "lambda_end_exact",
+        "controlling_group",
+        "tied_groups",
+        "winning_fixed_point"
+      ],
+      "purpose": "Seventy-six intervals covering the 36 joint-control families.",
+      "analysis_asset": "../Code_and_data/Research_Assets/03_来源与材料点包络/three_group_mixture_segments.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Population_control_summary.csv",
+      "sha256": "7f0a57fadbd02d5a8f9021d9901499cbd022891ec2e0d91eb9ff7f989601a708",
+      "bytes": 4321,
+      "rows": 36,
+      "columns": [
+        "job",
+        "retention",
+        "branch",
+        "resistance",
+        "weld_definition",
+        "elementary_segments",
+        "group_switches",
+        "bolt_weld_switches",
+        "equal_weight_controller",
+        "source_weight_controller",
+        "C_equal",
+        "C_source",
+        "node_source_over_equal"
+      ],
+      "purpose": "Thirty-six joint-control families and their endpoint and interval summaries.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/three_group_mixture_summary.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Complete_population_perturbations.csv",
+      "sha256": "9d587d669c23703e73cd4867b2a34840cd6743f313134a0bd34f2f1708fc9d51",
+      "bytes": 296134,
+      "rows": 3780,
+      "columns": [
+        "case_index",
+        "model",
+        "epsilon",
+        "C_lower",
+        "C_upper",
+        "ambiguous",
+        "main_possible",
+        "side_possible",
+        "weld_possible"
+      ],
+      "purpose": "3780 rows covering 126 assessment cases, six perturbation levels and five dependence patterns.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/selective_group_perturbations.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Population_perturbation_counts.csv",
+      "sha256": "95c2bf9bbf9e88a3978c04fc88f91365dd90101e3b6290fa41c9bbfb1e8c0c31",
+      "bytes": 1202,
+      "rows": 30,
+      "columns": [
+        "model",
+        "epsilon",
+        "ambiguous",
+        "main_possible",
+        "side_possible",
+        "weld_possible"
+      ],
+      "purpose": "Thirty dependence-pattern and perturbation-level summaries.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/selective_group_counts.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Assessment_definition_pairs.csv",
+      "sha256": "db903e7bceb14af262fb5fd8855e63a77f69a2ead3a293c473fba94c998cb194",
+      "bytes": 7203,
+      "rows": 63,
+      "columns": [
+        "retention",
+        "resistance",
+        "branch",
+        "exposure",
+        "C_sector",
+        "C_normal",
+        "delta_C",
+        "flip"
+      ],
+      "purpose": "Sixty-three paired sector and fixed-normal weld assessments.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/weld_definition.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Material_point_migration_thresholds.csv",
+      "sha256": "6b0fb1b5ca51ac8588a0149ce1509eb0224ea322f4cd81165385408300be3500",
+      "bytes": 4090,
+      "rows": 19,
+      "columns": [
+        "job",
+        "branch",
+        "population",
+        "scenario",
+        "lambda_exact",
+        "TV_from_source_exact",
+        "TV_from_source",
+        "accumulation_over_source"
+      ],
+      "purpose": "Nineteen exact switching thresholds across sixteen material-point families.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/spectrum_distance_switches.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    },
+    {
+      "file": "Normalized_exposure_distribution.csv",
+      "sha256": "9b3e17564971f52d05afc80edd6c53df3865ca014215682a578bd3e42ffbe80a",
+      "bytes": 128773,
+      "rows": 1516,
+      "columns": [
+        "rank",
+        "bin_fraction",
+        "source_cumulative",
+        "uniform_cumulative",
+        "source_probability"
+      ],
+      "purpose": "1516 positive source-count bins ranked by their normalized source weight.",
+      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/spectrum_distance_weights.csv",
+      "scientific_values_preserved": true,
+      "representation": null
+    }
+  ],
+  "additional_files": [
+    {
+      "file": "Fatigue_parameters.json",
+      "sha256": "84c684a3e283a20e60cbbdd3364bf3bd65c9c87e1a043dc77a310a7734d76eda",
+      "bytes": 5195
+    },
+    {
+      "file": "Finite_element_inputs_manifest.json",
+      "sha256": "7ee3254abc7ed4ed3cb89d5c721ea5e0b2372c316b4df56041528ff9f3212e8e",
+      "bytes": 13315
+    },
+    {
+      "file": "Finite_element_inputs.zip",
+      "sha256": "2adfaf904feb7982d35b05eb9e90eacd3e19fb305cb410e8efadab3f473ee61d",
+      "bytes": 24462765
+    }
+  ],
+  "row_semantics": "Rows refer to related deterministic evaluations, material points or bins. They are not independent specimens.",
+  "units": {
+    "damage": "dimensionless cumulative fatigue damage",
+    "normalized_envelope": "damage per unit normalized mapped exposure",
+    "C": "natural logarithm of bolt-to-weld damage ratio",
+    "lambda": "dimensionless convex-mixture coordinate",
+    "epsilon": "dimensionless relative perturbation",
+    "TV": "dimensionless total-variation distance"
+  },
+  "case_index": {
+    "base": 1,
+    "reference": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/cases.csv",
+    "rule": "case_index identifies the one-based data-row number, excluding the header."
+  },
+  "precision": "Keep exact-rational fields as strings or parse with fractions.Fraction. Ordinary CSV decimals retain their supplied precision."
+}

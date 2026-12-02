@@ -1,0 +1,641 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="154.761905mm" viewBox="0 0 756 650">
+<rect x="0" y="0" width="756" height="650" fill="#FFFFFF"/>
+<text x="12" y="31" font-family="Times New Roman" font-size="15" font-style="normal" font-weight="bold" fill="#172C38" text-anchor="start">(a)</text>
+<text x="112.3710693359375" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">C</text>
+<text x="120.50837402343751" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">sec</text>
+<text x="131.1062744140625" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> = ln(</text>
+<text x="157.6388916015625" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="166.4493408203125" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">b</text>
+<text x="170.5993408203125" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> / </text>
+<text x="180.0888916015625" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="188.8993408203125" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">w,sec</text>
+<text x="207.56623535156248" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">)</text>
+<text x="162" y="51" font-family="Times New Roman" font-size="11.5" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">EC3</text>
+<text x="128.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">1.0</text>
+<text x="172.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.6</text>
+<text x="216.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.3</text>
+<text x="99" y="92" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">±5 block</text>
+<rect x="106" y="74" width="43" height="26" fill="#A4CCC4"/>
+<text x="127.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.235</text>
+<rect x="150" y="74" width="43" height="26" fill="#9FC9C1"/>
+<text x="171.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.293</text>
+<rect x="194" y="74" width="43" height="26" fill="#EAF1F6"/>
+<text x="215.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.217</text>
+<text x="99" y="119" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↓</text>
+<rect x="106" y="101" width="43" height="26" fill="#A4CCC4"/>
+<text x="127.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.235</text>
+<rect x="150" y="101" width="43" height="26" fill="#A3CBC3"/>
+<text x="171.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.247</text>
+<rect x="194" y="101" width="43" height="26" fill="#9AC6BD"/>
+<text x="215.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.373</text>
+<text x="99" y="146" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↑</text>
+<rect x="106" y="128" width="43" height="26" fill="#A4CCC4"/>
+<text x="127.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.235</text>
+<rect x="150" y="128" width="43" height="26" fill="#A3CBC3"/>
+<text x="171.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.247</text>
+<rect x="194" y="128" width="43" height="26" fill="#9AC7BE"/>
+<text x="215.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.367</text>
+<text x="99" y="173" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↓</text>
+<rect x="106" y="155" width="43" height="26" fill="#9AC7BD"/>
+<text x="127.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.369</text>
+<rect x="150" y="155" width="43" height="26" fill="#9AC7BD"/>
+<text x="171.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.370</text>
+<rect x="194" y="155" width="43" height="26" fill="#98C5BC"/>
+<text x="215.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.405</text>
+<text x="99" y="200" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↑</text>
+<rect x="106" y="182" width="43" height="26" fill="#9AC7BD"/>
+<text x="127.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.369</text>
+<rect x="150" y="182" width="43" height="26" fill="#9AC7BD"/>
+<text x="171.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.370</text>
+<rect x="194" y="182" width="43" height="26" fill="#98C5BC"/>
+<text x="215.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.402</text>
+<text x="99" y="227" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↓</text>
+<rect x="106" y="209" width="43" height="26" fill="#0E7A62"/>
+<text x="127.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-3.373</text>
+<rect x="150" y="209" width="43" height="26" fill="#0E7A62"/>
+<text x="171.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-3.373</text>
+<rect x="194" y="209" width="43" height="26" fill="#0D7A62"/>
+<text x="215.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-3.379</text>
+<text x="99" y="254" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↑</text>
+<rect x="106" y="236" width="43" height="26" fill="#0E7A62"/>
+<text x="127.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-3.373</text>
+<rect x="150" y="236" width="43" height="26" fill="#0E7A62"/>
+<text x="171.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-3.373</text>
+<rect x="194" y="236" width="43" height="26" fill="#0E7A62"/>
+<text x="215.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-3.376</text>
+<line x1="17" y1="100.5" x2="237" y2="100.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="17" y1="154.5" x2="237" y2="154.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="17" y1="208.5" x2="237" y2="208.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<text x="53.8525390625" y="288" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">Nominal main-bolt preload ratio, </text>
+<text x="215.4775390625" y="288" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">r</text>
+<text x="264" y="31" font-family="Times New Roman" font-size="15" font-style="normal" font-weight="bold" fill="#172C38" text-anchor="start">(b)</text>
+<text x="364.3710693359375" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">C</text>
+<text x="372.50837402343745" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">sec</text>
+<text x="383.10627441406245" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> = ln(</text>
+<text x="409.6388916015625" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="418.4493408203125" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">b</text>
+<text x="422.5993408203125" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> / </text>
+<text x="432.08889160156247" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="440.8993408203125" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">w,sec</text>
+<text x="459.5662353515625" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">)</text>
+<text x="414" y="51" font-family="Times New Roman" font-size="11.5" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">F1</text>
+<text x="380.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">1.0</text>
+<text x="424.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.6</text>
+<text x="468.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.3</text>
+<text x="351" y="92" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">±5 block</text>
+<rect x="358" y="74" width="43" height="26" fill="#77B3A6"/>
+<text x="379.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.871</text>
+<rect x="402" y="74" width="43" height="26" fill="#73B1A4"/>
+<text x="423.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.929</text>
+<rect x="446" y="74" width="43" height="26" fill="#E2EEED"/>
+<text x="467.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.339</text>
+<text x="351" y="119" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↓</text>
+<rect x="358" y="101" width="43" height="26" fill="#77B3A6"/>
+<text x="379.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.871</text>
+<rect x="402" y="101" width="43" height="26" fill="#76B3A6"/>
+<text x="423.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.883</text>
+<rect x="446" y="101" width="43" height="26" fill="#6DAEA0"/>
+<text x="467.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.008</text>
+<text x="351" y="146" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↑</text>
+<rect x="358" y="128" width="43" height="26" fill="#77B3A6"/>
+<text x="379.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.871</text>
+<rect x="402" y="128" width="43" height="26" fill="#76B3A6"/>
+<text x="423.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.883</text>
+<rect x="446" y="128" width="43" height="26" fill="#6EAEA0"/>
+<text x="467.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.002</text>
+<text x="351" y="173" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↓</text>
+<rect x="358" y="155" width="43" height="26" fill="#6FAFA1"/>
+<text x="379.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.981</text>
+<rect x="402" y="155" width="43" height="26" fill="#6FAFA1"/>
+<text x="423.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.982</text>
+<rect x="446" y="155" width="43" height="26" fill="#6DAEA0"/>
+<text x="467.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.017</text>
+<text x="351" y="200" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↑</text>
+<rect x="358" y="182" width="43" height="26" fill="#6FAFA1"/>
+<text x="379.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.981</text>
+<rect x="402" y="182" width="43" height="26" fill="#6FAFA1"/>
+<text x="423.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.982</text>
+<rect x="446" y="182" width="43" height="26" fill="#6DAEA0"/>
+<text x="467.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.014</text>
+<text x="351" y="227" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↓</text>
+<rect x="358" y="209" width="43" height="26" fill="#298974"/>
+<text x="379.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.979</text>
+<rect x="402" y="209" width="43" height="26" fill="#2A8974"/>
+<text x="423.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.978</text>
+<rect x="446" y="209" width="43" height="26" fill="#298974"/>
+<text x="467.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.984</text>
+<text x="351" y="254" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↑</text>
+<rect x="358" y="236" width="43" height="26" fill="#2A8974"/>
+<text x="379.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.979</text>
+<rect x="402" y="236" width="43" height="26" fill="#2A8974"/>
+<text x="423.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.978</text>
+<rect x="446" y="236" width="43" height="26" fill="#298974"/>
+<text x="467.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.981</text>
+<line x1="269" y1="100.5" x2="489" y2="100.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="269" y1="154.5" x2="489" y2="154.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="269" y1="208.5" x2="489" y2="208.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<text x="305.8525390625" y="288" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">Nominal main-bolt preload ratio, </text>
+<text x="467.4775390625" y="288" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">r</text>
+<text x="516" y="31" font-family="Times New Roman" font-size="15" font-style="normal" font-weight="bold" fill="#172C38" text-anchor="start">(c)</text>
+<text x="616.3710693359375" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">C</text>
+<text x="624.5083740234375" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">sec</text>
+<text x="635.1062744140625" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> = ln(</text>
+<text x="661.6388916015625" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="670.4493408203125" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">b</text>
+<text x="674.5993408203125" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> / </text>
+<text x="684.0888916015625" y="34" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="692.8993408203125" y="37.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">w,sec</text>
+<text x="711.5662353515626" y="34" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">)</text>
+<text x="666" y="51" font-family="Times New Roman" font-size="11.5" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">W3</text>
+<text x="632.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">1.0</text>
+<text x="676.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.6</text>
+<text x="720.0" y="64" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.3</text>
+<text x="603" y="92" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">±5 block</text>
+<rect x="610" y="74" width="43" height="26" fill="#EDF4F3"/>
+<text x="631.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.192</text>
+<rect x="654" y="74" width="43" height="26" fill="#E8F1F1"/>
+<text x="675.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.250</text>
+<rect x="698" y="74" width="43" height="26" fill="#9ABDDA"/>
+<text x="719.5" y="93" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+1.340</text>
+<text x="603" y="119" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↓</text>
+<rect x="610" y="101" width="43" height="26" fill="#EDF4F3"/>
+<text x="631.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.192</text>
+<rect x="654" y="101" width="43" height="26" fill="#ECF3F3"/>
+<text x="675.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.204</text>
+<rect x="698" y="101" width="43" height="26" fill="#E3EEED"/>
+<text x="719.5" y="120" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.329</text>
+<text x="603" y="146" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↑</text>
+<rect x="610" y="128" width="43" height="26" fill="#EDF4F3"/>
+<text x="631.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.192</text>
+<rect x="654" y="128" width="43" height="26" fill="#ECF3F3"/>
+<text x="675.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.204</text>
+<rect x="698" y="128" width="43" height="26" fill="#E3EFED"/>
+<text x="719.5" y="147" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.324</text>
+<text x="603" y="173" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↓</text>
+<rect x="610" y="155" width="43" height="26" fill="#ECF3F3"/>
+<text x="631.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.205</text>
+<rect x="654" y="155" width="43" height="26" fill="#ECF3F3"/>
+<text x="675.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.206</text>
+<rect x="698" y="155" width="43" height="26" fill="#E9F2F1"/>
+<text x="719.5" y="174" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.241</text>
+<text x="603" y="200" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↑</text>
+<rect x="610" y="182" width="43" height="26" fill="#ECF3F3"/>
+<text x="631.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.205</text>
+<rect x="654" y="182" width="43" height="26" fill="#ECF3F3"/>
+<text x="675.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.206</text>
+<rect x="698" y="182" width="43" height="26" fill="#E9F2F1"/>
+<text x="719.5" y="201" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.238</text>
+<text x="603" y="227" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↓</text>
+<rect x="610" y="209" width="43" height="26" fill="#E4EFED"/>
+<text x="631.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.320</text>
+<rect x="654" y="209" width="43" height="26" fill="#E4EFED"/>
+<text x="675.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.319</text>
+<rect x="698" y="209" width="43" height="26" fill="#E3EFED"/>
+<text x="719.5" y="228" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.325</text>
+<text x="603" y="254" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↑</text>
+<rect x="610" y="236" width="43" height="26" fill="#E4EFED"/>
+<text x="631.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.319</text>
+<rect x="654" y="236" width="43" height="26" fill="#E4EFED"/>
+<text x="675.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.319</text>
+<rect x="698" y="236" width="43" height="26" fill="#E3EFED"/>
+<text x="719.5" y="255" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.322</text>
+<line x1="521" y1="100.5" x2="741" y2="100.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="521" y1="154.5" x2="741" y2="154.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="521" y1="208.5" x2="741" y2="208.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<text x="557.8525390625" y="288" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">Nominal main-bolt preload ratio, </text>
+<text x="719.4775390625" y="288" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">r</text>
+<text x="12" y="329" font-family="Times New Roman" font-size="15" font-style="normal" font-weight="bold" fill="#172C38" text-anchor="start">(d)</text>
+<text x="118.8189697265625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">C</text>
+<text x="126.9562744140625" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">n</text>
+<text x="131.1062744140625" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> = ln(</text>
+<text x="157.6388916015625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="166.4493408203125" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">b</text>
+<text x="170.5993408203125" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> / </text>
+<text x="180.0888916015625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="188.8993408203125" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">w,n</text>
+<text x="201.1183349609375" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">)</text>
+<text x="162" y="349" font-family="Times New Roman" font-size="11.5" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">EC3</text>
+<text x="128.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">1.0</text>
+<text x="172.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.6</text>
+<text x="216.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.3</text>
+<text x="99" y="390" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">±5 block</text>
+<rect x="106" y="372" width="43" height="26" fill="#B7D6D0"/>
+<text x="127.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.961</text>
+<rect x="150" y="372" width="43" height="26" fill="#B4D5CE"/>
+<text x="171.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.995</text>
+<rect x="194" y="372" width="43" height="26" fill="#D4E2EF"/>
+<text x="215.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.530</text>
+<text x="99" y="417" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↓</text>
+<rect x="106" y="399" width="43" height="26" fill="#B6D6D0"/>
+<text x="127.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.972</text>
+<rect x="150" y="399" width="43" height="26" fill="#B6D6D0"/>
+<text x="171.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.972</text>
+<rect x="194" y="399" width="43" height="26" fill="#AFD2CB"/>
+<text x="215.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.071</text>
+<text x="99" y="444" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↑</text>
+<rect x="106" y="426" width="43" height="26" fill="#B6D6D0"/>
+<text x="127.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.972</text>
+<rect x="150" y="426" width="43" height="26" fill="#B6D6D0"/>
+<text x="171.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.973</text>
+<rect x="194" y="426" width="43" height="26" fill="#AFD2CB"/>
+<text x="215.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.065</text>
+<text x="99" y="471" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↓</text>
+<rect x="106" y="453" width="43" height="26" fill="#ADD1CA"/>
+<text x="127.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.097</text>
+<rect x="150" y="453" width="43" height="26" fill="#ADD1CA"/>
+<text x="171.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.097</text>
+<rect x="194" y="453" width="43" height="26" fill="#ADD1CA"/>
+<text x="215.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.104</text>
+<text x="99" y="498" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↑</text>
+<rect x="106" y="480" width="43" height="26" fill="#ADD1CA"/>
+<text x="127.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.097</text>
+<rect x="150" y="480" width="43" height="26" fill="#ADD1CA"/>
+<text x="171.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.097</text>
+<rect x="194" y="480" width="43" height="26" fill="#ADD1CA"/>
+<text x="215.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.099</text>
+<text x="99" y="525" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↓</text>
+<rect x="106" y="507" width="43" height="26" fill="#298873"/>
+<text x="127.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.993</text>
+<rect x="150" y="507" width="43" height="26" fill="#298873"/>
+<text x="171.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.993</text>
+<rect x="194" y="507" width="43" height="26" fill="#298873"/>
+<text x="215.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.992</text>
+<text x="99" y="552" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↑</text>
+<rect x="106" y="534" width="43" height="26" fill="#288873"/>
+<text x="127.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.993</text>
+<rect x="150" y="534" width="43" height="26" fill="#288873"/>
+<text x="171.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.993</text>
+<rect x="194" y="534" width="43" height="26" fill="#298873"/>
+<text x="215.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.993</text>
+<line x1="17" y1="398.5" x2="237" y2="398.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="17" y1="452.5" x2="237" y2="452.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="17" y1="506.5" x2="237" y2="506.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<text x="53.8525390625" y="586" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">Nominal main-bolt preload ratio, </text>
+<text x="215.4775390625" y="586" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">r</text>
+<text x="264" y="329" font-family="Times New Roman" font-size="15" font-style="normal" font-weight="bold" fill="#172C38" text-anchor="start">(e)</text>
+<text x="370.8189697265625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">C</text>
+<text x="378.9562744140625" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">n</text>
+<text x="383.10627441406245" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> = ln(</text>
+<text x="409.6388916015625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="418.4493408203125" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">b</text>
+<text x="422.5993408203125" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> / </text>
+<text x="432.08889160156247" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="440.8993408203125" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">w,n</text>
+<text x="453.1183349609375" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">)</text>
+<text x="414" y="349" font-family="Times New Roman" font-size="11.5" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">F1</text>
+<text x="380.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">1.0</text>
+<text x="424.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.6</text>
+<text x="468.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.3</text>
+<text x="351" y="390" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">±5 block</text>
+<rect x="358" y="372" width="43" height="26" fill="#8ABEB3"/>
+<text x="379.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.596</text>
+<rect x="402" y="372" width="43" height="26" fill="#88BDB1"/>
+<text x="423.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.631</text>
+<rect x="446" y="372" width="43" height="26" fill="#F8FAFB"/>
+<text x="467.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.026</text>
+<text x="351" y="417" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↓</text>
+<rect x="358" y="399" width="43" height="26" fill="#89BDB3"/>
+<text x="379.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.608</text>
+<rect x="402" y="399" width="43" height="26" fill="#89BDB2"/>
+<text x="423.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.608</text>
+<rect x="446" y="399" width="43" height="26" fill="#83BAAE"/>
+<text x="467.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.707</text>
+<text x="351" y="444" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↑</text>
+<rect x="358" y="426" width="43" height="26" fill="#89BDB2"/>
+<text x="379.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.608</text>
+<rect x="402" y="426" width="43" height="26" fill="#89BDB2"/>
+<text x="423.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.608</text>
+<rect x="446" y="426" width="43" height="26" fill="#83BAAE"/>
+<text x="467.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.700</text>
+<text x="351" y="471" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↓</text>
+<rect x="358" y="453" width="43" height="26" fill="#82BAAE"/>
+<text x="379.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.709</text>
+<rect x="402" y="453" width="43" height="26" fill="#82BAAE"/>
+<text x="423.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.710</text>
+<rect x="446" y="453" width="43" height="26" fill="#82B9AE"/>
+<text x="467.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.716</text>
+<text x="351" y="498" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↑</text>
+<rect x="358" y="480" width="43" height="26" fill="#82BAAE"/>
+<text x="379.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.709</text>
+<rect x="402" y="480" width="43" height="26" fill="#82BAAE"/>
+<text x="423.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.709</text>
+<rect x="446" y="480" width="43" height="26" fill="#82B9AE"/>
+<text x="467.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-1.712</text>
+<text x="351" y="525" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↓</text>
+<rect x="358" y="507" width="43" height="26" fill="#449885"/>
+<text x="379.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.598</text>
+<rect x="402" y="507" width="43" height="26" fill="#449885"/>
+<text x="423.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.598</text>
+<rect x="446" y="507" width="43" height="26" fill="#449885"/>
+<text x="467.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.598</text>
+<text x="351" y="552" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↑</text>
+<rect x="358" y="534" width="43" height="26" fill="#449885"/>
+<text x="379.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.598</text>
+<rect x="402" y="534" width="43" height="26" fill="#449885"/>
+<text x="423.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.598</text>
+<rect x="446" y="534" width="43" height="26" fill="#449885"/>
+<text x="467.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#FFFFFF" text-anchor="middle">-2.598</text>
+<line x1="269" y1="398.5" x2="489" y2="398.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="269" y1="452.5" x2="489" y2="452.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="269" y1="506.5" x2="489" y2="506.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<text x="305.8525390625" y="586" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">Nominal main-bolt preload ratio, </text>
+<text x="467.4775390625" y="586" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">r</text>
+<text x="516" y="329" font-family="Times New Roman" font-size="15" font-style="normal" font-weight="bold" fill="#172C38" text-anchor="start">(f)</text>
+<text x="622.8189697265625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">C</text>
+<text x="630.9562744140625" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">n</text>
+<text x="635.1062744140625" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> = ln(</text>
+<text x="661.6388916015625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="670.4493408203125" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">b</text>
+<text x="674.5993408203125" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start"> / </text>
+<text x="684.0888916015625" y="332" font-family="Times New Roman" font-size="12.2" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">D</text>
+<text x="692.8993408203125" y="335.3" font-family="Times New Roman" font-size="8.3" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">w,n</text>
+<text x="705.1183349609375" y="332" font-family="Times New Roman" font-size="12.2" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">)</text>
+<text x="666" y="349" font-family="Times New Roman" font-size="11.5" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">W3</text>
+<text x="632.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">1.0</text>
+<text x="676.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.6</text>
+<text x="720.0" y="362" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0.3</text>
+<text x="603" y="390" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">±5 block</text>
+<rect x="610" y="372" width="43" height="26" fill="#F4F7FA"/>
+<text x="631.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.082</text>
+<circle cx="650" cy="376" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="654" y="372" width="43" height="26" fill="#F7F9FB"/>
+<text x="675.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.048</text>
+<circle cx="694" cy="376" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="698" y="372" width="43" height="26" fill="#84AFD2"/>
+<text x="719.5" y="391" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+1.652</text>
+<text x="603" y="417" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↓</text>
+<rect x="610" y="399" width="43" height="26" fill="#F5F8FA"/>
+<text x="631.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.071</text>
+<circle cx="650" cy="403" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="654" y="399" width="43" height="26" fill="#F5F8FA"/>
+<text x="675.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.071</text>
+<circle cx="694" cy="403" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="698" y="399" width="43" height="26" fill="#F8FAFB"/>
+<text x="719.5" y="418" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.028</text>
+<text x="603" y="444" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Support ↑</text>
+<rect x="610" y="426" width="43" height="26" fill="#F5F8FA"/>
+<text x="631.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.071</text>
+<circle cx="650" cy="430" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="654" y="426" width="43" height="26" fill="#F5F8FA"/>
+<text x="675.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.070</text>
+<circle cx="694" cy="430" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="698" y="426" width="43" height="26" fill="#F8FAFB"/>
+<text x="719.5" y="445" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">-0.022</text>
+<text x="603" y="471" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↓</text>
+<rect x="610" y="453" width="43" height="26" fill="#F5F8FA"/>
+<text x="631.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.067</text>
+<circle cx="650" cy="457" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="654" y="453" width="43" height="26" fill="#F5F8FA"/>
+<text x="675.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.066</text>
+<circle cx="694" cy="457" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="698" y="453" width="43" height="26" fill="#F6F8FA"/>
+<text x="719.5" y="472" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.060</text>
+<circle cx="738" cy="457" r="1.75" fill="#172C38" class="changed-control"/>
+<text x="603" y="498" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Equal bins ↑</text>
+<rect x="610" y="480" width="43" height="26" fill="#F5F8FA"/>
+<text x="631.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.067</text>
+<circle cx="650" cy="484" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="654" y="480" width="43" height="26" fill="#F5F8FA"/>
+<text x="675.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.067</text>
+<circle cx="694" cy="484" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="698" y="480" width="43" height="26" fill="#F5F8FA"/>
+<text x="719.5" y="499" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.065</text>
+<circle cx="738" cy="484" r="1.75" fill="#172C38" class="changed-control"/>
+<text x="603" y="525" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↓</text>
+<rect x="610" y="507" width="43" height="26" fill="#F6F8FA"/>
+<text x="631.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.061</text>
+<circle cx="650" cy="511" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="654" y="507" width="43" height="26" fill="#F6F8FA"/>
+<text x="675.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.061</text>
+<circle cx="694" cy="511" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="698" y="507" width="43" height="26" fill="#F6F8FA"/>
+<text x="719.5" y="526" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.062</text>
+<circle cx="738" cy="511" r="1.75" fill="#172C38" class="changed-control"/>
+<text x="603" y="552" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="end">Counts ↑</text>
+<rect x="610" y="534" width="43" height="26" fill="#F6F8FA"/>
+<text x="631.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.061</text>
+<circle cx="650" cy="538" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="654" y="534" width="43" height="26" fill="#F6F8FA"/>
+<text x="675.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.061</text>
+<circle cx="694" cy="538" r="1.75" fill="#172C38" class="changed-control"/>
+<rect x="698" y="534" width="43" height="26" fill="#F6F8FA"/>
+<text x="719.5" y="553" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#152D36" text-anchor="middle">+0.061</text>
+<circle cx="738" cy="538" r="1.75" fill="#172C38" class="changed-control"/>
+<line x1="521" y1="398.5" x2="741" y2="398.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="521" y1="452.5" x2="741" y2="452.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<line x1="521" y1="506.5" x2="741" y2="506.5" stroke="#FFFFFF" stroke-width="2.3"/>
+<text x="557.8525390625" y="586" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">Nominal main-bolt preload ratio, </text>
+<text x="719.4775390625" y="586" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="start">r</text>
+<rect x="115.0" y="613" width="1.05" height="10" fill="#06765D"/>
+<rect x="115.95" y="613" width="1.05" height="10" fill="#09775E"/>
+<rect x="116.9" y="613" width="1.05" height="10" fill="#0B7860"/>
+<rect x="117.85" y="613" width="1.05" height="10" fill="#0E7A62"/>
+<rect x="118.8" y="613" width="1.05" height="10" fill="#107B63"/>
+<rect x="119.75" y="613" width="1.05" height="10" fill="#127C65"/>
+<rect x="120.7" y="613" width="1.05" height="10" fill="#157E66"/>
+<rect x="121.65" y="613" width="1.05" height="10" fill="#177F68"/>
+<rect x="122.6" y="613" width="1.05" height="10" fill="#1A806A"/>
+<rect x="123.55" y="613" width="1.05" height="10" fill="#1C826B"/>
+<rect x="124.5" y="613" width="1.05" height="10" fill="#1F836D"/>
+<rect x="125.45" y="613" width="1.05" height="10" fill="#21846E"/>
+<rect x="126.4" y="613" width="1.05" height="10" fill="#248670"/>
+<rect x="127.35" y="613" width="1.05" height="10" fill="#268772"/>
+<rect x="128.3" y="613" width="1.05" height="10" fill="#298873"/>
+<rect x="129.25" y="613" width="1.05" height="10" fill="#2B8A75"/>
+<rect x="130.2" y="613" width="1.05" height="10" fill="#2D8B76"/>
+<rect x="131.15" y="613" width="1.05" height="10" fill="#308C78"/>
+<rect x="132.1" y="613" width="1.05" height="10" fill="#328E7A"/>
+<rect x="133.05" y="613" width="1.05" height="10" fill="#358F7B"/>
+<rect x="134.0" y="613" width="1.05" height="10" fill="#37907D"/>
+<rect x="134.95" y="613" width="1.05" height="10" fill="#3A927E"/>
+<rect x="135.9" y="613" width="1.05" height="10" fill="#3C9380"/>
+<rect x="136.85" y="613" width="1.05" height="10" fill="#3F9482"/>
+<rect x="137.8" y="613" width="1.05" height="10" fill="#419683"/>
+<rect x="138.75" y="613" width="1.05" height="10" fill="#439785"/>
+<rect x="139.7" y="613" width="1.05" height="10" fill="#469986"/>
+<rect x="140.65" y="613" width="1.05" height="10" fill="#489A88"/>
+<rect x="141.6" y="613" width="1.05" height="10" fill="#4B9B8A"/>
+<rect x="142.55" y="613" width="1.05" height="10" fill="#4D9D8B"/>
+<rect x="143.5" y="613" width="1.05" height="10" fill="#509E8D"/>
+<rect x="144.45" y="613" width="1.05" height="10" fill="#529F8E"/>
+<rect x="145.4" y="613" width="1.05" height="10" fill="#55A190"/>
+<rect x="146.35" y="613" width="1.05" height="10" fill="#57A292"/>
+<rect x="147.3" y="613" width="1.05" height="10" fill="#5AA393"/>
+<rect x="148.25" y="613" width="1.05" height="10" fill="#5CA595"/>
+<rect x="149.2" y="613" width="1.05" height="10" fill="#5EA696"/>
+<rect x="150.15" y="613" width="1.05" height="10" fill="#61A798"/>
+<rect x="151.1" y="613" width="1.05" height="10" fill="#63A99A"/>
+<rect x="152.05" y="613" width="1.05" height="10" fill="#66AA9B"/>
+<rect x="153.0" y="613" width="1.05" height="10" fill="#68AB9D"/>
+<rect x="153.95" y="613" width="1.05" height="10" fill="#6BAD9E"/>
+<rect x="154.9" y="613" width="1.05" height="10" fill="#6DAEA0"/>
+<rect x="155.85" y="613" width="1.05" height="10" fill="#70AFA2"/>
+<rect x="156.8" y="613" width="1.05" height="10" fill="#72B1A3"/>
+<rect x="157.75" y="613" width="1.05" height="10" fill="#74B2A5"/>
+<rect x="158.7" y="613" width="1.05" height="10" fill="#77B3A6"/>
+<rect x="159.65" y="613" width="1.05" height="10" fill="#79B5A8"/>
+<rect x="160.6" y="613" width="1.05" height="10" fill="#7CB6AA"/>
+<rect x="161.55" y="613" width="1.05" height="10" fill="#7EB7AB"/>
+<rect x="162.5" y="613" width="1.05" height="10" fill="#81B9AD"/>
+<rect x="163.45" y="613" width="1.05" height="10" fill="#83BAAE"/>
+<rect x="164.4" y="613" width="1.05" height="10" fill="#86BBB0"/>
+<rect x="165.35" y="613" width="1.05" height="10" fill="#88BDB2"/>
+<rect x="166.3" y="613" width="1.05" height="10" fill="#8BBEB3"/>
+<rect x="167.25" y="613" width="1.05" height="10" fill="#8DBFB5"/>
+<rect x="168.2" y="613" width="1.05" height="10" fill="#8FC1B6"/>
+<rect x="169.15" y="613" width="1.05" height="10" fill="#92C2B8"/>
+<rect x="170.1" y="613" width="1.05" height="10" fill="#94C3BA"/>
+<rect x="171.05" y="613" width="1.05" height="10" fill="#97C5BB"/>
+<rect x="172.0" y="613" width="1.05" height="10" fill="#99C6BD"/>
+<rect x="172.95" y="613" width="1.05" height="10" fill="#9CC7BE"/>
+<rect x="173.9" y="613" width="1.05" height="10" fill="#9EC9C0"/>
+<rect x="174.85" y="613" width="1.05" height="10" fill="#A1CAC2"/>
+<rect x="175.8" y="613" width="1.05" height="10" fill="#A3CBC3"/>
+<rect x="176.75" y="613" width="1.05" height="10" fill="#A5CDC5"/>
+<rect x="177.7" y="613" width="1.05" height="10" fill="#A8CEC6"/>
+<rect x="178.65" y="613" width="1.05" height="10" fill="#AACFC8"/>
+<rect x="179.6" y="613" width="1.05" height="10" fill="#ADD1CA"/>
+<rect x="180.55" y="613" width="1.05" height="10" fill="#AFD2CB"/>
+<rect x="181.5" y="613" width="1.05" height="10" fill="#B2D3CD"/>
+<rect x="182.45" y="613" width="1.05" height="10" fill="#B4D5CE"/>
+<rect x="183.4" y="613" width="1.05" height="10" fill="#B7D6D0"/>
+<rect x="184.35" y="613" width="1.05" height="10" fill="#B9D7D2"/>
+<rect x="185.3" y="613" width="1.05" height="10" fill="#BCD9D3"/>
+<rect x="186.25" y="613" width="1.05" height="10" fill="#BEDAD5"/>
+<rect x="187.2" y="613" width="1.05" height="10" fill="#C0DCD6"/>
+<rect x="188.15" y="613" width="1.05" height="10" fill="#C3DDD8"/>
+<rect x="189.1" y="613" width="1.05" height="10" fill="#C5DEDA"/>
+<rect x="190.05" y="613" width="1.05" height="10" fill="#C8E0DB"/>
+<rect x="191.0" y="613" width="1.05" height="10" fill="#CAE1DD"/>
+<rect x="191.95" y="613" width="1.05" height="10" fill="#CDE2DE"/>
+<rect x="192.9" y="613" width="1.05" height="10" fill="#CFE4E0"/>
+<rect x="193.85" y="613" width="1.05" height="10" fill="#D2E5E2"/>
+<rect x="194.8" y="613" width="1.05" height="10" fill="#D4E6E3"/>
+<rect x="195.75" y="613" width="1.05" height="10" fill="#D6E8E5"/>
+<rect x="196.7" y="613" width="1.05" height="10" fill="#D9E9E6"/>
+<rect x="197.65" y="613" width="1.05" height="10" fill="#DBEAE8"/>
+<rect x="198.6" y="613" width="1.05" height="10" fill="#DEECEA"/>
+<rect x="199.55" y="613" width="1.05" height="10" fill="#E0EDEB"/>
+<rect x="200.5" y="613" width="1.05" height="10" fill="#E3EEED"/>
+<rect x="201.45" y="613" width="1.05" height="10" fill="#E5F0EE"/>
+<rect x="202.4" y="613" width="1.05" height="10" fill="#E8F1F0"/>
+<rect x="203.35" y="613" width="1.05" height="10" fill="#EAF2F2"/>
+<rect x="204.3" y="613" width="1.05" height="10" fill="#EDF4F3"/>
+<rect x="205.25" y="613" width="1.05" height="10" fill="#EFF5F5"/>
+<rect x="206.2" y="613" width="1.05" height="10" fill="#F1F6F6"/>
+<rect x="207.15" y="613" width="1.05" height="10" fill="#F4F8F8"/>
+<rect x="208.1" y="613" width="1.05" height="10" fill="#F6F9FA"/>
+<rect x="209.05" y="613" width="1.05" height="10" fill="#F9FAFB"/>
+<rect x="210.0" y="613" width="1.05" height="10" fill="#F9FAFC"/>
+<rect x="210.95" y="613" width="1.05" height="10" fill="#F6F9FB"/>
+<rect x="211.9" y="613" width="1.05" height="10" fill="#F4F7FA"/>
+<rect x="212.85" y="613" width="1.05" height="10" fill="#F1F5F9"/>
+<rect x="213.8" y="613" width="1.05" height="10" fill="#EFF4F8"/>
+<rect x="214.75" y="613" width="1.05" height="10" fill="#ECF2F7"/>
+<rect x="215.7" y="613" width="1.05" height="10" fill="#EAF0F6"/>
+<rect x="216.65" y="613" width="1.05" height="10" fill="#E7EFF5"/>
+<rect x="217.6" y="613" width="1.05" height="10" fill="#E5EDF4"/>
+<rect x="218.55" y="613" width="1.05" height="10" fill="#E2ECF4"/>
+<rect x="219.5" y="613" width="1.05" height="10" fill="#E0EAF3"/>
+<rect x="220.45" y="613" width="1.05" height="10" fill="#DDE8F2"/>
+<rect x="221.4" y="613" width="1.05" height="10" fill="#DBE7F1"/>
+<rect x="222.35" y="613" width="1.05" height="10" fill="#D8E5F0"/>
+<rect x="223.3" y="613" width="1.05" height="10" fill="#D6E4EF"/>
+<rect x="224.25" y="613" width="1.05" height="10" fill="#D3E2EE"/>
+<rect x="225.2" y="613" width="1.05" height="10" fill="#D1E0ED"/>
+<rect x="226.15" y="613" width="1.05" height="10" fill="#CEDFEC"/>
+<rect x="227.1" y="613" width="1.05" height="10" fill="#CCDDEC"/>
+<rect x="228.05" y="613" width="1.05" height="10" fill="#C9DBEB"/>
+<rect x="229.0" y="613" width="1.05" height="10" fill="#C7DAEA"/>
+<rect x="229.95" y="613" width="1.05" height="10" fill="#C4D8E9"/>
+<rect x="230.9" y="613" width="1.05" height="10" fill="#C2D7E8"/>
+<rect x="231.85" y="613" width="1.05" height="10" fill="#BFD5E7"/>
+<rect x="232.8" y="613" width="1.05" height="10" fill="#BDD3E6"/>
+<rect x="233.75" y="613" width="1.05" height="10" fill="#BAD2E5"/>
+<rect x="234.7" y="613" width="1.05" height="10" fill="#B8D0E4"/>
+<rect x="235.65" y="613" width="1.05" height="10" fill="#B5CEE4"/>
+<rect x="236.6" y="613" width="1.05" height="10" fill="#B3CDE3"/>
+<rect x="237.55" y="613" width="1.05" height="10" fill="#B0CBE2"/>
+<rect x="238.5" y="613" width="1.05" height="10" fill="#AECAE1"/>
+<rect x="239.45" y="613" width="1.05" height="10" fill="#ABC8E0"/>
+<rect x="240.4" y="613" width="1.05" height="10" fill="#A9C6DF"/>
+<rect x="241.35" y="613" width="1.05" height="10" fill="#A6C5DE"/>
+<rect x="242.3" y="613" width="1.05" height="10" fill="#A4C3DD"/>
+<rect x="243.25" y="613" width="1.05" height="10" fill="#A1C1DC"/>
+<rect x="244.2" y="613" width="1.05" height="10" fill="#9FC0DC"/>
+<rect x="245.15" y="613" width="1.05" height="10" fill="#9CBEDB"/>
+<rect x="246.1" y="613" width="1.05" height="10" fill="#9ABDDA"/>
+<rect x="247.05" y="613" width="1.05" height="10" fill="#97BBD9"/>
+<rect x="248.0" y="613" width="1.05" height="10" fill="#95B9D8"/>
+<rect x="248.95" y="613" width="1.05" height="10" fill="#92B8D7"/>
+<rect x="249.9" y="613" width="1.05" height="10" fill="#90B6D6"/>
+<rect x="250.85" y="613" width="1.05" height="10" fill="#8DB5D5"/>
+<rect x="251.8" y="613" width="1.05" height="10" fill="#8BB3D4"/>
+<rect x="252.75" y="613" width="1.05" height="10" fill="#88B1D4"/>
+<rect x="253.7" y="613" width="1.05" height="10" fill="#86B0D3"/>
+<rect x="254.65" y="613" width="1.05" height="10" fill="#83AED2"/>
+<rect x="255.6" y="613" width="1.05" height="10" fill="#81ACD1"/>
+<rect x="256.55" y="613" width="1.05" height="10" fill="#7EABD0"/>
+<rect x="257.5" y="613" width="1.05" height="10" fill="#7CA9CF"/>
+<rect x="258.45" y="613" width="1.05" height="10" fill="#79A8CE"/>
+<rect x="259.4" y="613" width="1.05" height="10" fill="#77A6CD"/>
+<rect x="260.35" y="613" width="1.05" height="10" fill="#74A4CC"/>
+<rect x="261.3" y="613" width="1.05" height="10" fill="#72A3CB"/>
+<rect x="262.25" y="613" width="1.05" height="10" fill="#6FA1CB"/>
+<rect x="263.2" y="613" width="1.05" height="10" fill="#6D9FCA"/>
+<rect x="264.15" y="613" width="1.05" height="10" fill="#6A9EC9"/>
+<rect x="265.1" y="613" width="1.05" height="10" fill="#689CC8"/>
+<rect x="266.05" y="613" width="1.05" height="10" fill="#659BC7"/>
+<rect x="267.0" y="613" width="1.05" height="10" fill="#6399C6"/>
+<rect x="267.95" y="613" width="1.05" height="10" fill="#6097C5"/>
+<rect x="268.9" y="613" width="1.05" height="10" fill="#5E96C4"/>
+<rect x="269.85" y="613" width="1.05" height="10" fill="#5B94C3"/>
+<rect x="270.8" y="613" width="1.05" height="10" fill="#5993C3"/>
+<rect x="271.75" y="613" width="1.05" height="10" fill="#5691C2"/>
+<rect x="272.7" y="613" width="1.05" height="10" fill="#548FC1"/>
+<rect x="273.65" y="613" width="1.05" height="10" fill="#518EC0"/>
+<rect x="274.6" y="613" width="1.05" height="10" fill="#4F8CBF"/>
+<rect x="275.55" y="613" width="1.05" height="10" fill="#4C8ABE"/>
+<rect x="276.5" y="613" width="1.05" height="10" fill="#4A89BD"/>
+<rect x="277.45" y="613" width="1.05" height="10" fill="#4787BC"/>
+<rect x="278.4" y="613" width="1.05" height="10" fill="#4586BB"/>
+<rect x="279.35" y="613" width="1.05" height="10" fill="#4284BB"/>
+<rect x="280.3" y="613" width="1.05" height="10" fill="#4082BA"/>
+<rect x="281.25" y="613" width="1.05" height="10" fill="#3D81B9"/>
+<rect x="282.2" y="613" width="1.05" height="10" fill="#3B7FB8"/>
+<rect x="283.15" y="613" width="1.05" height="10" fill="#387DB7"/>
+<rect x="284.1" y="613" width="1.05" height="10" fill="#367CB6"/>
+<rect x="285.05" y="613" width="1.05" height="10" fill="#337AB5"/>
+<rect x="286.0" y="613" width="1.05" height="10" fill="#3179B4"/>
+<rect x="286.95" y="613" width="1.05" height="10" fill="#2E77B3"/>
+<rect x="287.9" y="613" width="1.05" height="10" fill="#2C75B3"/>
+<rect x="288.85" y="613" width="1.05" height="10" fill="#2974B2"/>
+<rect x="289.8" y="613" width="1.05" height="10" fill="#2772B1"/>
+<rect x="290.75" y="613" width="1.05" height="10" fill="#2470B0"/>
+<rect x="291.7" y="613" width="1.05" height="10" fill="#226FAF"/>
+<rect x="292.65" y="613" width="1.05" height="10" fill="#1F6DAE"/>
+<rect x="293.6" y="613" width="1.05" height="10" fill="#1D6CAD"/>
+<rect x="294.55" y="613" width="1.05" height="10" fill="#1A6AAC"/>
+<rect x="295.5" y="613" width="1.05" height="10" fill="#1868AB"/>
+<rect x="296.45" y="613" width="1.05" height="10" fill="#1567AB"/>
+<rect x="297.4" y="613" width="1.05" height="10" fill="#1365AA"/>
+<rect x="298.35" y="613" width="1.05" height="10" fill="#1064A9"/>
+<rect x="299.3" y="613" width="1.05" height="10" fill="#0E62A8"/>
+<rect x="300.25" y="613" width="1.05" height="10" fill="#0B60A7"/>
+<rect x="301.2" y="613" width="1.05" height="10" fill="#095FA6"/>
+<rect x="302.15" y="613" width="1.05" height="10" fill="#065DA5"/>
+<rect x="303.1" y="613" width="1.05" height="10" fill="#045BA4"/>
+<rect x="304.05" y="613" width="1.05" height="10" fill="#015AA3"/>
+<line x1="115.0" y1="623" x2="115.0" y2="626" stroke="#4B5B62" stroke-width="0.6"/>
+<text x="115.0" y="640" font-family="Times New Roman" font-size="11.8" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">-3.5</text>
+<line x1="210.0" y1="623" x2="210.0" y2="626" stroke="#4B5B62" stroke-width="0.6"/>
+<text x="210.0" y="640" font-family="Times New Roman" font-size="11.8" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">0</text>
+<line x1="305.0" y1="623" x2="305.0" y2="626" stroke="#4B5B62" stroke-width="0.6"/>
+<text x="305.0" y="640" font-family="Times New Roman" font-size="11.8" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="middle">3.5</text>
+<text x="22" y="622" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#05755C" text-anchor="start">Weld control</text>
+<text x="315" y="622" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#0059A3" text-anchor="start">Bolt control</text>
+<text x="210" y="607" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="normal" fill="#172C38" text-anchor="middle">C</text>
+<circle cx="442" cy="617" r="2.4" fill="#172C38" />
+<text x="452" y="622" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">Control differs from sector</text>
+<text x="442" y="640" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="normal" fill="#172C38" text-anchor="start">↓ Descending map   ↑ Ascending map</text>
+</svg>

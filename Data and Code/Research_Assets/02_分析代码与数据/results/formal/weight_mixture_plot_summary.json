@@ -1,0 +1,8 @@
+{
+  "lineages": 48,
+  "certified_segments": 67,
+  "lineages_with_point_switch": 16,
+  "plot_rows": 14515,
+  "condition": "Convex mixture of two normalized saved accumulations only",
+  "maximum_relative_overestimate_on_augmented_grid": 0.49739992677350109
+}

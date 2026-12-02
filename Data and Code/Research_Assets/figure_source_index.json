@@ -1,0 +1,798 @@
+{
+  "figures": [
+    {
+      "formal_label": "Figure 1",
+      "stable_id": "fig_engineering_geometry_exposure_representation_and_the_analysis_hierarchy_for_fatigue_competition",
+      "native_base": "04_方法与机制图/Figure01_Method",
+      "native_source_type": "PowerPoint",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "height_mm": 141.81666666666666,
+      "caption_entry": "Figure 1",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 2",
+      "stable_id": "fig_nominal_arrangement_and_retained_force_distributions_after_installation",
+      "native_base": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 137.00000330607094,
+      "caption_entry": "Figure 2",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 3",
+      "stable_id": "fig_fixed_point_accumulation_hierarchical_selection_and_distinct_decision_outputs",
+      "native_base": "04_方法与机制图/Mechanism02_Selection",
+      "native_source_type": "PowerPoint",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 129.46944444444443,
+      "caption_entry": "Figure 3",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 4",
+      "stable_id": "fig_directional_redistribution_of_signed_moment_transfer",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig05/Fig05",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "height_mm": 71.99999796549479,
+      "caption_entry": "Figure 4",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 5",
+      "stable_id": "fig_spatial_bolt_fatigue_damage_and_axial_bending_contributions",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig07/Fig07",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 115.00000033908421,
+      "caption_entry": "Figure 5",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 6",
+      "stable_id": "fig_weld_fatigue_amplification_and_absolute_demand",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig08/Fig08",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 110.99999686347114,
+      "caption_entry": "Figure 6",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 7",
+      "stable_id": "fig_local_damage_amplification_and_the_controlling_fatigue_envelope_growth_factors_compare_nominal_main_bolt_p",
+      "native_base": "02_分析代码与数据/figures/F20_envelope_decomposition",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 180.99999847412107,
+      "caption_entry": "Figure 7",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 8",
+      "stable_id": "fig_spatial_information_and_competing_engineering_objectives_two_24_main_bolt_command_fields_place_the_reduced",
+      "native_base": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 182.0000020345052,
+      "caption_entry": "Figure 8",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 9",
+      "stable_id": "fig_cycle_endpoint_continuity_and_cutoff_activation_under_spatial_preload_rearrangement",
+      "native_base": "14_循环激活机制/figures/F38_endpoint_matched_cutoff_activation",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 183.00000559488933,
+      "caption_entry": "Figure 9",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 10",
+      "stable_id": "fig_joint_dependence_of_fatigue_control_on_resistance_and_assessment_route_the_competition_index_is_c_ln_d_mat",
+      "native_base": "02_分析代码与数据/figures/F22_resistance_exposure_interaction",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 170.00000237358938,
+      "caption_entry": "Figure 10",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 11",
+      "stable_id": "fig_source_frequency_and_fixed_point_damage_concentration",
+      "native_base": "13_谱暴露与损伤集中/figures/F36_exposure_damage_concentration",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 152.9999956766764,
+      "caption_entry": "Figure 11",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 12",
+      "stable_id": "fig_different_source_cells_drive_the_competing_fatigue_populations",
+      "native_base": "13_谱暴露与损伤集中/figures/F37_population_spectrum_overlap",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "height_mm": 155.99999559190536,
+      "caption_entry": "Figure 12",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 13",
+      "stable_id": "fig_taking_the_material_point_maximum_does_not_commute_with_mixing_exposures_weights_vary_only_along_the_norma",
+      "native_base": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 138.9999996609158,
+      "caption_entry": "Figure 13",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 14",
+      "stable_id": "fig_material_point_migration_can_coexist_with_unchanged_population_control_the_competition_index_is_c_ln_d_mat",
+      "native_base": "02_分析代码与数据/figures/F29_point_and_group_competition",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "height_mm": 168.99999881320528,
+      "caption_entry": "Figure 14",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure 15",
+      "stable_id": "fig_three_group_control_margins_and_selective_multiplicative_perturbations_main_bolt_side_bolt_and_weld_group",
+      "native_base": "02_分析代码与数据/figures/M22_three_group_stability_and_selective_perturbations",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 180.99999847412107,
+      "caption_entry": "Figure 15",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S1",
+      "stable_id": "fig_fatigue_control_under_two_finite_pure_moment_cycles",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig14/Fig14",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 137.00000330607094,
+      "caption_entry": "Figure S1",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S2",
+      "stable_id": "fig_cutoff_activation_and_migration_of_the_controlling_material_point",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig16/Fig16",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 116.00000389946831,
+      "caption_entry": "Figure S2",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S3",
+      "stable_id": "fig_sensitivity_to_contact_slip_tolerance_at_two_nominal_main_bolt_preloads",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig17/Fig17",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 116.00000389946831,
+      "caption_entry": "Figure S3",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S4",
+      "stable_id": "fig_nonmonotonicity_is_resolved_by_the_two_actual_preload_state_changes_the_competition_index_is_c_ln_d_mathrm",
+      "native_base": "02_分析代码与数据/figures/F26_discrete_preload_states",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 113.00000398423936,
+      "caption_entry": "Figure S4",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S5",
+      "stable_id": "fig_branch_effects_on_competition_differ_from_local_damage_effects_every_row_matches_nominal_preload_bolt_resi",
+      "native_base": "02_分析代码与数据/figures/F27_branch_mapping_scope",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 158.0000027126736,
+      "caption_entry": "Figure S5",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S6",
+      "stable_id": "fig_penalty_contact_work_in_a_single_element_benchmark_a_10_10_10_mm_linear_elastic_element_in_contact_with_a",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS01/FigS01",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 122.00000372992622,
+      "caption_entry": "Figure S6",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S7",
+      "stable_id": "fig_connector_calibration_and_the_information_supplied_by_local_force_measurements",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Connector_calibration_and_identifiability/Connector_calibration_and_identifiability",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "height_mm": 131.99999627007378,
+      "caption_entry": "Figure S7",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S8",
+      "stable_id": "fig_six_component_equilibrium_checks_for_the_saved_assembly_and_loading_states",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS02/FigS02",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g"
+      ],
+      "height_mm": 164.99999533759222,
+      "caption_entry": "Figure S8",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S9",
+      "stable_id": "fig_sampling_chords_and_the_resolved_response_between_load_peaks",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS03/FigS03",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 161.64999525282118,
+      "caption_entry": "Figure S9",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S10",
+      "stable_id": "fig_numerical_sensitivity_of_pointwise_fatigue_damage_and_control",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS11/FigS11",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 205.36666361490884,
+      "caption_entry": "Figure S10",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S11",
+      "stable_id": "fig_whole_model_saved_energies_for_the_51_2_baseline_and_the_independently_solved_half_cap_refinement",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS04/FigS04",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 122.00000372992622,
+      "caption_entry": "Figure S11",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S12",
+      "stable_id": "fig_total_rainflow_records_and_exact_record_retention_across_nested_windows_in_the_same_68_2_solution",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS05/FigS05",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "height_mm": 71.99999796549479,
+      "caption_entry": "Figure S12",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S13",
+      "stable_id": "fig_point_force_work_and_dependence_on_the_reference_location",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS06/FigS06",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a"
+      ],
+      "height_mm": 99.41988974677191,
+      "caption_entry": "Figure S13",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S14",
+      "stable_id": "fig_spatial_partition_of_saved_flange_contact_quantities_for_the_accepted_installation_state_at_step_4_increme",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS07/FigS07",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "height_mm": 89.06953099568685,
+      "caption_entry": "Figure S14",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S15",
+      "stable_id": "fig_contact_moment_recovery_and_origin_independent_discrepancies",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Contact_moment_routes_and_origin_invariance/Contact_moment_routes_and_origin_invariance",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "height_mm": 166.0219290839301,
+      "caption_entry": "Figure S15",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S16",
+      "stable_id": "fig_pretension_cut_balance_and_the_scope_of_fixed_normal_corrections",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Pretension_cut_balance_and_fixed_normal_scope/Pretension_cut_balance_and_fixed_normal_scope",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "height_mm": 173.99999508327906,
+      "caption_entry": "Figure S16",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S17",
+      "stable_id": "fig_beam_kinematics_and_recovery_of_section_resultants",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Beam_kinematics_and_resultant_recovery/Beam_kinematics_and_resultant_recovery",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "height_mm": 144.99999949137367,
+      "caption_entry": "Figure S17",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S18",
+      "stable_id": "fig_finite_rotation_beam_directions_and_accepted_arc_length_response",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Finite_rotation_and_arc_length_response/Finite_rotation_and_arc_length_response",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "height_mm": 210.68647240532766,
+      "caption_entry": "Figure S18",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S19",
+      "stable_id": "fig_first_increment_change_of_saved_solid_stresses_under_service_loading_components_in",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS19/FigS19",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "height_mm": 155.00000279744464,
+      "caption_entry": "Figure S19",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S20",
+      "stable_id": "fig_geometry_dependent_weld_stress_projection_at_fixed_surface_offsets",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS26/FigS26",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 125.05000059339734,
+      "caption_entry": "Figure S20",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S21",
+      "stable_id": "fig_weld_response_sensitivity_to_geometric_formulation_and_finite_loading_path",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Weld_geometry_and_path_sensitivity/Weld_geometry_and_path_sensitivity",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "height_mm": 167.00000245836043,
+      "caption_entry": "Figure S21",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S22",
+      "stable_id": "fig_contact_force_consistency_between_two_surface_resultants",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS31/FigS31",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "height_mm": 90.21126793755425,
+      "caption_entry": "Figure S22",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S23",
+      "stable_id": "fig_upper_half_free_body_reference_and_signed_moment_partition_at_the_saved_load_peaks",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS33/FigS33",
+      "native_source_type": "PowerPoint composition with MATLAB numeric source",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 125.00000364515515,
+      "caption_entry": "Figure S23",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S24",
+      "stable_id": "fig_conditional_bolt_weld_control_when_the_same_assumed_capacity_factors_are_shared_across_two_dn63_cycles",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS10/FigS10",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "height_mm": 74.99999788072374,
+      "caption_entry": "Figure S24",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S25",
+      "stable_id": "fig_conditional_fatigue_control_changes_under_shared_capacity_uncertainty",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS34/FigS34",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 89.99999745686848,
+      "caption_entry": "Figure S25",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S26",
+      "stable_id": "fig_conditional_fatigue_capacity_sensitivity_under_assumed_lognormal_capacities_group_capacity_factors_r_g_hav",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS35/FigS35",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 150.4668923272027,
+      "caption_entry": "Figure S26",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S27",
+      "stable_id": "fig_order_dependence_under_finite_three_dimensional_rotations",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/FigS24/FigS24",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "height_mm": 126.06666980319554,
+      "caption_entry": "Figure S27",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S28",
+      "stable_id": "fig_activation_and_deactivation_of_material_point_fatigue_damage",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig12/Fig12",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "height_mm": 79.99999953375921,
+      "caption_entry": "Figure S28",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S29",
+      "stable_id": "fig_registered_weld_toe_geometry_and_surface_sampling",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig02/Fig02",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 119.99999660915799,
+      "caption_entry": "Figure S29",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S30",
+      "stable_id": "fig_assembly_preload_and_contact_support",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig04/Fig04",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 113.99999677870008,
+      "caption_entry": "Figure S30",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S31",
+      "stable_id": "fig_component_and_fixed_point_fatigue_damage_over_two_finite_bending_cycles",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig13/Fig13",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 137.00000330607094,
+      "caption_entry": "Figure S31",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S32",
+      "stable_id": "fig_comparison_of_two_independently_solved_records_for_the_registered_load_cell_51_2",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig19/Fig19",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 116.00000389946831,
+      "caption_entry": "Figure S32",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S33",
+      "stable_id": "fig_spatial_distributions_of_normal_and_tangential_contact_forces",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig06/Fig06",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 180.4046752081977,
+      "caption_entry": "Figure S33",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S34",
+      "stable_id": "fig_mechanical_coupling_and_the_distinct_role_of_fatigue_assessment_choices",
+      "native_base": "04_方法与机制图/Figure03_MechanicalInterpretation",
+      "native_source_type": "PowerPoint",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 108.65555555555555,
+      "caption_entry": "Figure S34",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S35",
+      "stable_id": "fig_spatial_preload_redistribution_and_conditional_fatigue_competition",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig11/Fig11",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 116.99999669392903,
+      "caption_entry": "Figure S35",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S36",
+      "stable_id": "fig_weld_assessment_changes_the_classification_without_changing_structural_response_the_competition_index_is_c",
+      "native_base": "02_分析代码与数据/figures/F23_weld_definition_sensitivity",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "height_mm": 144.99999949137367,
+      "caption_entry": "Figure S36",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S37",
+      "stable_id": "fig_weight_concentration_and_the_distance_to_material_point_migration_normalized_source_count_and_equal_bin_ve",
+      "native_base": "02_分析代码与数据/figures/F31_weight_distance_and_migration",
+      "native_source_type": "MATLAB FIG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "height_mm": 165.99999889797633,
+      "caption_entry": "Figure S37",
+      "caption_path": "../../Figure_Captions.json"
+    },
+    {
+      "formal_label": "Figure S38",
+      "stable_id": "fig_saved_response_components_and_section_forces_over_four_service_steps",
+      "native_base": "05_继承图表与源数据/07_reconstructed_results/Fig18/Fig18",
+      "native_source_type": "Editable SVG",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "height_mm": 132.7647105746799,
+      "caption_entry": "Figure S38",
+      "caption_path": "../../Figure_Captions.json"
+    }
+  ],
+  "caption_authority": "../../Figure_Captions.json"
+}

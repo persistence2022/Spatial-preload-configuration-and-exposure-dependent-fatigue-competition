@@ -1,0 +1,28 @@
+{
+  "citation": "Du et al., Structures 81 (2025) 110224",
+  "doi": "10.1016/j.istruc.2025.110224",
+  "source_sha256": "07149f8d165e02f918f3d5b63b69bad160fee8db934bae4d5a5b0fb3fb603efb",
+  "page_references": [
+    4,
+    5,
+    6
+  ],
+  "specimen": "Back-to-back single-bolt joint",
+  "bolt_element": "B31",
+  "solid_element": "C3D8R",
+  "bolt_E_MPa": 206000,
+  "solid_E_MPa": 210000,
+  "material_nu": 0.3,
+  "friction_coefficient": 0.3,
+  "normal_contact": "Hard contact",
+  "tangential_contact": "Penalty",
+  "bolt_connection": "MPC at the washer ring",
+  "preload_method": "Bolt loading followed by fixed current length",
+  "test_loading": "Static tensile loading and unloading in 10 kN increments to 80% of bolt yield stress",
+  "observed_outputs": [
+    "Bolt axial force",
+    "Flange opening displacement"
+  ],
+  "reported_maximum_relative_error": "below 5%",
+  "mesh_sensitivity": "Integral-flange global mesh size selected as 1/25 of the flange diameter"
+}

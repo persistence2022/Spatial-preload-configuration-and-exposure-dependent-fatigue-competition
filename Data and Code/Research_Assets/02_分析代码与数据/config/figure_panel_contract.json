@@ -1,0 +1,76 @@
+{
+  "figures": [
+    {
+      "figure": "F20_envelope_decomposition",
+      "panels": 4,
+      "active": true
+    },
+    {
+      "figure": "F21_nominal_state_identifiability",
+      "panels": 3,
+      "active": false
+    },
+    {
+      "figure": "F22_resistance_exposure_interaction",
+      "panels": 3,
+      "active": true
+    },
+    {
+      "figure": "F23_weld_definition_sensitivity",
+      "panels": 3,
+      "active": true
+    },
+    {
+      "figure": "F24_hypothetical_stability",
+      "panels": 3,
+      "active": false
+    },
+    {
+      "figure": "F25_spatial_objectives",
+      "panels": 2,
+      "active": false
+    },
+    {
+      "figure": "F26_discrete_preload_states",
+      "panels": 3,
+      "active": true
+    },
+    {
+      "figure": "F27_branch_mapping_scope",
+      "panels": 4,
+      "active": true
+    },
+    {
+      "figure": "F28_pointwise_spectrum_mixture",
+      "panels": 3,
+      "active": true
+    },
+    {
+      "figure": "F29_point_and_group_competition",
+      "panels": 5,
+      "active": true
+    },
+    {
+      "figure": "F30_selective_group_uncertainty",
+      "panels": 4,
+      "active": false
+    },
+    {
+      "figure": "F31_weight_distance_and_migration",
+      "panels": 4,
+      "active": true
+    },
+    {
+      "figure": "M14_spatial_information_and_design_objectives",
+      "panels": 4,
+      "active": true
+    },
+    {
+      "figure": "M22_three_group_stability_and_selective_perturbations",
+      "panels": 4,
+      "active": true
+    }
+  ],
+  "expected_native_figures": 14,
+  "expected_active_figures": 10
+}

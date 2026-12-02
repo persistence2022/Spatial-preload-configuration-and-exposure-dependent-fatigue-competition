@@ -1,0 +1,110 @@
+{
+  "schema": "selected-cycle-scientific-source-bundle",
+  "scope": "Twelve scientific data files and the exact cycle-source contract. SHA256 and byte counts named uncompressed describe the original data bytes. Gzip files use an empty name and zero mtime.",
+  "files": [
+    {
+      "packaged_relative_path": "raw_sources/spatial000/spatial000_mandatory_EC3_cycle_topology.csv",
+      "uncompressed_sha256": "e789680e15b759da4be43c75e8999e66800cdb392bad149dc87a1da4cbac02af",
+      "uncompressed_bytes": 666612,
+      "packaged_sha256": "e789680e15b759da4be43c75e8999e66800cdb392bad149dc87a1da4cbac02af",
+      "packaged_bytes": 666612,
+      "gzip": false
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial000/uniform_selected_cycles.jsonl.gz",
+      "uncompressed_sha256": "21a4e45a2032dc15c0ef60549b5eda4974d59ae5e84c95f6687866e059434a89",
+      "uncompressed_bytes": 62131618,
+      "packaged_sha256": "eedbdf3aadb3e5dfba6db4b2fe0b3a61d4cfa3a67e6e341457a9da53bbb3a5ab",
+      "packaged_bytes": 4231942,
+      "gzip": true
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial000/spatial000_selected_cycles.jsonl.gz",
+      "uncompressed_sha256": "a9ecb3f3129d04568c58eece6d6e864bee054ad66924961bc26ea01dac1339ef",
+      "uncompressed_bytes": 64676370,
+      "packaged_sha256": "1a56363b40017c0a9428f1b56755b0f98c780b3e3a8403d4ffcfaf6b173cd3b1",
+      "packaged_bytes": 4299630,
+      "gzip": true
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial180/spatial180_mandatory_EC3_cycle_topology.csv",
+      "uncompressed_sha256": "560802174e55b83d8bd8c50723cb4cc884386cd486762f29a02d5d802620aa17",
+      "uncompressed_bytes": 672965,
+      "packaged_sha256": "560802174e55b83d8bd8c50723cb4cc884386cd486762f29a02d5d802620aa17",
+      "packaged_bytes": 672965,
+      "gzip": false
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial180/uniform_selected_cycles.jsonl.gz",
+      "uncompressed_sha256": "b633582c91cbd683a394a9ddf56a55235feac31f318ed2bd47f447c3129e59b7",
+      "uncompressed_bytes": 62961301,
+      "packaged_sha256": "8e4ffadde49d90b9b6e8c6c638ac3a30787d4700a605c6fc51fb79bc1fb09121",
+      "packaged_bytes": 4119870,
+      "gzip": true
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial180/spatial180_selected_cycles.jsonl.gz",
+      "uncompressed_sha256": "40f08379f2a969352309dcc0ab498ad6884ee5c10835118985440702b87bd9c5",
+      "uncompressed_bytes": 65405061,
+      "packaged_sha256": "663202afed79e084ff45d4df67842a5f463ad5722b58ede465b495df8e3da50a",
+      "packaged_bytes": 4554685,
+      "gzip": true
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial_pair_native_input_contract.json",
+      "uncompressed_sha256": "51a2e09299ca626c39bb4edf27659ee6c8eec175be44c432ce460a29b466fe62",
+      "uncompressed_bytes": 10744,
+      "packaged_sha256": "51a2e09299ca626c39bb4edf27659ee6c8eec175be44c432ce460a29b466fe62",
+      "packaged_bytes": 10744,
+      "gzip": false
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial000/native_input.inp.gz",
+      "uncompressed_sha256": "efc81e4dd19387092e2be982676d77cc77d58a75c0d8f6b516bd909ccfe41d6c",
+      "uncompressed_bytes": 23272813,
+      "packaged_sha256": "2d02f34c7ff4e91bfaa5a692037000a7ae919832f6cd48fe062d56155af981ba",
+      "packaged_bytes": 4910354,
+      "gzip": true
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial000/bolt_pretension_mapping_verified.csv",
+      "uncompressed_sha256": "345198a20a4b45cc94e8d813012051f728b01496ea633b5ffb34affcb8d200f1",
+      "uncompressed_bytes": 25482,
+      "packaged_sha256": "345198a20a4b45cc94e8d813012051f728b01496ea633b5ffb34affcb8d200f1",
+      "packaged_bytes": 25482,
+      "gzip": false
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial180/native_input.inp.gz",
+      "uncompressed_sha256": "2b0bf3c17e4983a1b70212dd380f78c7cc59bdc4f52464d888ae571f2bbd7cc4",
+      "uncompressed_bytes": 23272813,
+      "packaged_sha256": "e01025435a127e8890432ebb6d75fd13bc34f97f449cfec92083f3230dc1f415",
+      "packaged_bytes": 4910355,
+      "gzip": true
+    },
+    {
+      "packaged_relative_path": "raw_sources/spatial180/bolt_pretension_mapping_verified.csv",
+      "uncompressed_sha256": "345198a20a4b45cc94e8d813012051f728b01496ea633b5ffb34affcb8d200f1",
+      "uncompressed_bytes": 25482,
+      "packaged_sha256": "345198a20a4b45cc94e8d813012051f728b01496ea633b5ffb34affcb8d200f1",
+      "packaged_bytes": 25482,
+      "gzip": false
+    },
+    {
+      "packaged_relative_path": "raw_sources/main_bolt_azimuth.csv",
+      "uncompressed_sha256": "c1caf42b32c287be1d3555d8fde64e1600daf800ed35f2cb6552bed99ca8b624",
+      "uncompressed_bytes": 2944,
+      "packaged_sha256": "c1caf42b32c287be1d3555d8fde64e1600daf800ed35f2cb6552bed99ca8b624",
+      "packaged_bytes": 2944,
+      "gzip": false
+    },
+    {
+      "packaged_relative_path": "raw_sources/cycle_source_contract.json",
+      "uncompressed_sha256": "27560a1560ff673b4f208022bd386fa702ea562d9abb4f03aa14b77796c300dd",
+      "uncompressed_bytes": 759,
+      "packaged_sha256": "27560a1560ff673b4f208022bd386fa702ea562d9abb4f03aa14b77796c300dd",
+      "packaged_bytes": 759,
+      "gzip": false
+    }
+  ]
+}

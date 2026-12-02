@@ -1,0 +1,4 @@
+{"kernel_sha256": "eadf823fe11f78e409f1d6e7ce6d6d8587e70a26ab4e7ab64f12b0e9382285f5",
+"axes_sha256": "0a98ce5dcff92c284365fcd0634ea02cc33404f41a3a7162f370100e30603a9b",
+"kernel_origin": "The exact frozen kernel source was rechecked against the preceding verified delivery manifest before reuse.",
+"axes_origin": "Original cell coordinates and count words, with independently checked exact rational dimensionless mapping. See axis_mapping_independently_verified.json."}

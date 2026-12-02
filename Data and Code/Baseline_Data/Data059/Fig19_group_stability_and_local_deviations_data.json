@@ -1,0 +1,815 @@
+{
+  "group_maxima": [
+    {
+      "group": "Main bolts",
+      "metric": "main_D",
+      "damages": [
+        2.447367525225455e-05,
+        2.447367525225455e-05,
+        2.4415107734926123e-05
+      ],
+      "percent_change_from_full": [
+        0.0,
+        0.0,
+        -0.23930822291610143
+      ]
+    },
+    {
+      "group": "Side bolts",
+      "metric": "side_D",
+      "damages": [
+        3.9438936667041505e-06,
+        3.9438936667041505e-06,
+        3.940027791879952e-06
+      ],
+      "percent_change_from_full": [
+        0.0,
+        0.0,
+        -0.0980217812877604
+      ]
+    },
+    {
+      "group": "Weld direction",
+      "metric": "weld_sector_D",
+      "damages": [
+        1.96553754619098e-05,
+        1.96553754619098e-05,
+        1.96431266898075e-05
+      ],
+      "percent_change_from_full": [
+        0.0,
+        0.0,
+        -0.0623176704308559
+      ]
+    },
+    {
+      "group": "Weld normal",
+      "metric": "weld_normal_D",
+      "damages": [
+        1.4354246567438e-05,
+        1.4354246567438e-05,
+        1.43702066852656e-05
+      ],
+      "percent_change_from_full": [
+        0.0,
+        0.0,
+        0.11118742981470753
+      ]
+    }
+  ],
+  "point_distributions": [
+    {
+      "comparison": "same_solution_sampling",
+      "population": "main",
+      "metric": "D_EC3",
+      "point_count": 34560,
+      "reference_group_max": 2.44736752522546e-05,
+      "candidate_group_max": 2.44736752522546e-05,
+      "significant_count": 27798,
+      "damage_target_exceeded": 0,
+      "low_count": 6762,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.21443470766628778,
+        "100": 2.684547482840804
+      },
+      "maximum_range_target_ratio": 3.3685854586203767,
+      "range_target_exceeded": 330,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.9409992146029084,
+        "100": 3.3685854586203767
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 1,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "same_solution_sampling",
+      "population": "main",
+      "metric": "D_F1",
+      "point_count": 34560,
+      "reference_group_max": 1.40289489922492e-05,
+      "candidate_group_max": 1.40289489922492e-05,
+      "significant_count": 27952,
+      "damage_target_exceeded": 0,
+      "low_count": 6608,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.23248768251114071,
+        "100": 2.6845484262068178
+      },
+      "maximum_range_target_ratio": 3.3685854586203767,
+      "range_target_exceeded": 330,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.9409992146029084,
+        "100": 3.3685854586203767
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "same_solution_sampling",
+      "population": "main",
+      "metric": "D_W3",
+      "point_count": 34560,
+      "reference_group_max": 7.5166639784723e-05,
+      "candidate_group_max": 7.5166639784723e-05,
+      "significant_count": 29663,
+      "damage_target_exceeded": 0,
+      "low_count": 4897,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.30995914175825157,
+        "100": 2.8174223288434685
+      },
+      "maximum_range_target_ratio": 3.3685854586203767,
+      "range_target_exceeded": 330,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.9409992146029084,
+        "100": 3.3685854586203767
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "same_solution_sampling",
+      "population": "side",
+      "metric": "D_EC3",
+      "point_count": 103680,
+      "reference_group_max": 3.94389366670415e-06,
+      "candidate_group_max": 3.94389366670415e-06,
+      "significant_count": 21302,
+      "damage_target_exceeded": 0,
+      "low_count": 82378,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.0,
+        "100": 0.0
+      },
+      "maximum_range_target_ratio": 0.25468880771883,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.00150897139187745,
+        "100": 0.25468880771883
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "same_solution_sampling",
+      "population": "side",
+      "metric": "D_F1",
+      "point_count": 103680,
+      "reference_group_max": 2.08897394145661e-06,
+      "candidate_group_max": 2.08897394145661e-06,
+      "significant_count": 28088,
+      "damage_target_exceeded": 0,
+      "low_count": 75592,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.0,
+        "100": 0.0
+      },
+      "maximum_range_target_ratio": 0.25468880771883,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.00150897139187745,
+        "100": 0.25468880771883
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "same_solution_sampling",
+      "population": "side",
+      "metric": "D_W3",
+      "point_count": 103680,
+      "reference_group_max": 1.11926525546492e-05,
+      "candidate_group_max": 1.11926525546492e-05,
+      "significant_count": 38338,
+      "damage_target_exceeded": 0,
+      "low_count": 65342,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.0,
+        "100": 0.0
+      },
+      "maximum_range_target_ratio": 0.25468880771883,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.00150897139187745,
+        "100": 0.25468880771883
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "same_solution_sampling",
+      "population": "weld_sector",
+      "metric": "damage_per_block",
+      "point_count": 68404,
+      "reference_group_max": 1.96553754619098e-05,
+      "candidate_group_max": 1.96553754619098e-05,
+      "significant_count": 18889,
+      "damage_target_exceeded": 1,
+      "low_count": 49515,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.0,
+        "100": 5.16775530509529
+      },
+      "maximum_range_target_ratio": 3.040495040352917,
+      "range_target_exceeded": 21,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.0,
+        "100": 3.040495040352917
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "same_solution_sampling",
+      "population": "weld_normal",
+      "metric": "damage_per_block",
+      "point_count": 1396,
+      "reference_group_max": 1.4354246567438e-05,
+      "candidate_group_max": 1.4354246567438e-05,
+      "significant_count": 374,
+      "damage_target_exceeded": 0,
+      "low_count": 1022,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.0,
+        "100": 0.0
+      },
+      "maximum_range_target_ratio": 1.4581407639203992,
+      "range_target_exceeded": 1,
+      "range_target_ratio_quantiles": {
+        "0": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "95": 0.0,
+        "99": 0.0,
+        "100": 1.4581407639203992
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_all_converged",
+      "candidate_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "main",
+      "metric": "D_EC3",
+      "point_count": 34560,
+      "reference_group_max": 2.44736752522546e-05,
+      "candidate_group_max": 2.44151077349261e-05,
+      "significant_count": 27798,
+      "damage_target_exceeded": 2544,
+      "low_count": 6762,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 9.059768482410637e-06,
+        "25": 0.11953493276973674,
+        "50": 0.34891816564011835,
+        "75": 1.2592719576058657,
+        "95": 7.532853169131974,
+        "99": 14.143762910679545,
+        "100": 33.888365221643575
+      },
+      "maximum_range_target_ratio": 14.09550815063726,
+      "range_target_exceeded": 7491,
+      "range_target_ratio_quantiles": {
+        "0": 2.081222672413577e-06,
+        "25": 0.049662393954868135,
+        "50": 0.17360379997617903,
+        "75": 0.7997567691698058,
+        "95": 3.5410188698903178,
+        "99": 6.7523200343752094,
+        "100": 14.09550815063726
+      },
+      "zero_reference_positive_candidate": 90,
+      "positive_reference_zero_candidate": 41,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "main",
+      "metric": "D_F1",
+      "point_count": 34560,
+      "reference_group_max": 1.40289489922492e-05,
+      "candidate_group_max": 1.39953765637221e-05,
+      "significant_count": 27951,
+      "damage_target_exceeded": 2530,
+      "low_count": 6609,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 9.059768763099045e-06,
+        "25": 0.12019649544281855,
+        "50": 0.3519925719292645,
+        "75": 1.2780551453397888,
+        "95": 7.504926448175487,
+        "99": 14.142226017389486,
+        "100": 33.240133525527405
+      },
+      "maximum_range_target_ratio": 14.09550815063726,
+      "range_target_exceeded": 7491,
+      "range_target_ratio_quantiles": {
+        "0": 2.081222672413577e-06,
+        "25": 0.049662393954868135,
+        "50": 0.17360379997617903,
+        "75": 0.7997567691698058,
+        "95": 3.5410188698903178,
+        "99": 6.7523200343752094,
+        "100": 14.09550815063726
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "main",
+      "metric": "D_W3",
+      "point_count": 34560,
+      "reference_group_max": 7.5166639784723e-05,
+      "candidate_group_max": 7.49867598348284e-05,
+      "significant_count": 29661,
+      "damage_target_exceeded": 2442,
+      "low_count": 4899,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 9.059768498665274e-06,
+        "25": 0.12898908953884747,
+        "50": 0.3833125846058064,
+        "75": 1.412482486804398,
+        "95": 6.755234695383011,
+        "99": 11.75945268406551,
+        "100": 31.9500915441082
+      },
+      "maximum_range_target_ratio": 14.09550815063726,
+      "range_target_exceeded": 7491,
+      "range_target_ratio_quantiles": {
+        "0": 2.081222672413577e-06,
+        "25": 0.049662393954868135,
+        "50": 0.17360379997617903,
+        "75": 0.7997567691698058,
+        "95": 3.5410188698903178,
+        "99": 6.7523200343752094,
+        "100": 14.09550815063726
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "side",
+      "metric": "D_EC3",
+      "point_count": 103680,
+      "reference_group_max": 3.94389366670415e-06,
+      "candidate_group_max": 3.94002779187995e-06,
+      "significant_count": 21302,
+      "damage_target_exceeded": 21,
+      "low_count": 82378,
+      "low_target_exceeded": 2,
+      "damage_error_percent_quantiles": {
+        "0": 1.8047450368361896e-05,
+        "25": 0.030065397735111986,
+        "50": 0.0941093849446494,
+        "75": 0.4546240446379056,
+        "95": 1.4181644268233018,
+        "99": 2.1124521060927224,
+        "100": 100.0
+      },
+      "maximum_range_target_ratio": 0.9483276189359024,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 5.2463720051082277e-08,
+        "25": 0.006302525283295896,
+        "50": 0.018350420694398517,
+        "75": 0.06154649761160525,
+        "95": 0.24642454581128695,
+        "99": 0.4933063428105716,
+        "100": 0.9483276189359024
+      },
+      "zero_reference_positive_candidate": 2,
+      "positive_reference_zero_candidate": 15,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "side",
+      "metric": "D_F1",
+      "point_count": 103680,
+      "reference_group_max": 2.08897394145661e-06,
+      "candidate_group_max": 2.08692629198856e-06,
+      "significant_count": 28088,
+      "damage_target_exceeded": 0,
+      "low_count": 75592,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 7.2250999183339355e-06,
+        "25": 0.028167944373438274,
+        "50": 0.08994741092639158,
+        "75": 0.4308053917868091,
+        "95": 1.4224057923956892,
+        "99": 2.2032616472525985,
+        "100": 3.329860934170497
+      },
+      "maximum_range_target_ratio": 0.9483276189359024,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 5.2463720051082277e-08,
+        "25": 0.006302525283295896,
+        "50": 0.018350420694398517,
+        "75": 0.06154649761160525,
+        "95": 0.24642454581128695,
+        "99": 0.4933063428105716,
+        "100": 0.9483276189359024
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "side",
+      "metric": "D_W3",
+      "point_count": 103680,
+      "reference_group_max": 1.11926525546492e-05,
+      "candidate_group_max": 1.11816813172418e-05,
+      "significant_count": 38338,
+      "damage_target_exceeded": 0,
+      "low_count": 65342,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 1.5836421314189232e-06,
+        "25": 0.02420777602162975,
+        "50": 0.07535687195365792,
+        "75": 0.30232509561952725,
+        "95": 1.0021161202185833,
+        "99": 2.153928140330802,
+        "100": 3.7546969566914132
+      },
+      "maximum_range_target_ratio": 0.9483276189359024,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 5.2463720051082277e-08,
+        "25": 0.006302525283295896,
+        "50": 0.018350420694398517,
+        "75": 0.06154649761160525,
+        "95": 0.24642454581128695,
+        "99": 0.4933063428105716,
+        "100": 0.9483276189359024
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "weld_sector",
+      "metric": "damage_per_block",
+      "point_count": 68404,
+      "reference_group_max": 1.96553754619098e-05,
+      "candidate_group_max": 1.96431266898075e-05,
+      "significant_count": 18889,
+      "damage_target_exceeded": 0,
+      "low_count": 49515,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 5.914760945140368e-08,
+        "25": 0.002198704391140333,
+        "50": 0.008982298238425768,
+        "75": 0.022604040550716475,
+        "95": 0.07512574645538901,
+        "99": 0.17735248265530162,
+        "100": 0.6269790610383604
+      },
+      "maximum_range_target_ratio": 0.5278451481177004,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 7.678522744581505e-08,
+        "25": 0.0007149140289461912,
+        "50": 0.002321655455048699,
+        "75": 0.006199206368212804,
+        "95": 0.02867829902331901,
+        "99": 0.07590288515697974,
+        "100": 0.5278451481177004
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    },
+    {
+      "comparison": "endpoint_solver_control",
+      "population": "weld_normal",
+      "metric": "damage_per_block",
+      "point_count": 1396,
+      "reference_group_max": 1.4354246567438e-05,
+      "candidate_group_max": 1.43702066852656e-05,
+      "significant_count": 374,
+      "damage_target_exceeded": 0,
+      "low_count": 1022,
+      "low_target_exceeded": 0,
+      "damage_error_percent_quantiles": {
+        "0": 2.1330107615963962e-05,
+        "25": 0.0034438835317293654,
+        "50": 0.015644147943975457,
+        "75": 0.027659337607200907,
+        "95": 0.08534674190924756,
+        "99": 0.16297941191820453,
+        "100": 0.2631211791186788
+      },
+      "maximum_range_target_ratio": 0.2188000591875104,
+      "range_target_exceeded": 0,
+      "range_target_ratio_quantiles": {
+        "0": 7.855862638885132e-07,
+        "25": 0.0015100086034933546,
+        "50": 0.0040751285421978265,
+        "75": 0.007361168102575366,
+        "95": 0.03190311402719008,
+        "99": 0.08198255615668547,
+        "100": 0.2188000591875104
+      },
+      "zero_reference_positive_candidate": 0,
+      "positive_reference_zero_candidate": 0,
+      "reference_output": "kk_r030_original_controls_acceptance_step_endpoints_explicit",
+      "candidate_output": "kk_r030_tower48"
+    }
+  ],
+  "competition": [
+    {
+      "scenario": "EC3",
+      "weld_definition": "sector",
+      "C_values": [
+        0.21924719907695778,
+        0.21924719907695778,
+        0.21747461980965435
+      ],
+      "numerical_envelope": [
+        0.2168512488500356,
+        0.21987057003657637
+      ],
+      "deviation_from_full": [
+        -0.0023959502269221833,
+        0.000623370959618591
+      ],
+      "statistical_CI": false,
+      "mode_sign_stable": true
+    },
+    {
+      "scenario": "EC3",
+      "weld_definition": "normal",
+      "C_values": [
+        0.5335522339119152,
+        0.5335522339119152,
+        0.5300450270612649
+      ],
+      "numerical_envelope": [
+        0.530045027061265,
+        0.5335522339119153
+      ],
+      "deviation_from_full": [
+        -0.003507206850650202,
+        1.1102230246251565e-16
+      ],
+      "statistical_CI": false,
+      "mode_sign_stable": true
+    },
+    {
+      "scenario": "F1",
+      "weld_definition": "sector",
+      "C_values": [
+        -0.3372278814562584,
+        -0.3372278814562584,
+        -0.33900046072356194
+      ],
+      "numerical_envelope": [
+        -0.3396238316831806,
+        -0.3366045104966398
+      ],
+      "deviation_from_full": [
+        -0.0023959502269221833,
+        0.0006233709596186188
+      ],
+      "statistical_CI": false,
+      "mode_sign_stable": true
+    },
+    {
+      "scenario": "F1",
+      "weld_definition": "normal",
+      "C_values": [
+        -0.02292284662130098,
+        -0.02292284662130098,
+        -0.0264300534719513
+      ],
+      "numerical_envelope": [
+        -0.0264300534719513,
+        -0.02292284662130098
+      ],
+      "deviation_from_full": [
+        -0.00350720685065032,
+        0.0
+      ],
+      "statistical_CI": false,
+      "mode_sign_stable": true
+    },
+    {
+      "scenario": "W3",
+      "weld_definition": "sector",
+      "C_values": [
+        1.3413566513363988,
+        1.3413566513363988,
+        1.3395840720690957
+      ],
+      "numerical_envelope": [
+        1.3389607011094768,
+        1.3419800222960176
+      ],
+      "deviation_from_full": [
+        -0.0023959502269219612,
+        0.0006233709596188408
+      ],
+      "statistical_CI": false,
+      "mode_sign_stable": true
+    },
+    {
+      "scenario": "W3",
+      "weld_definition": "normal",
+      "C_values": [
+        1.6556616861713562,
+        1.6556616861713562,
+        1.6521544793207061
+      ],
+      "numerical_envelope": [
+        1.6521544793207061,
+        1.6556616861713562
+      ],
+      "deviation_from_full": [
+        -0.003507206850650091,
+        0.0
+      ],
+      "statistical_CI": false,
+      "mode_sign_stable": true
+    }
+  ],
+  "reference_mapping": {
+    "new_suffix": "r, more finely resolved numerical comparator",
+    "reference_suffix": "c, lower-resolution candidate"
+  },
+  "quantile_method": "numpy.percentile linear interpolation; all significant points retained, no independent-sample assumption",
+  "common_grid_deg": 2.5,
+  "coverage": {
+    "hotspot_count": 48,
+    "station_count": 1396,
+    "hotspots": [
+      "DB1-01",
+      "DB1-04",
+      "DB1_pipe_long_Aminus",
+      "DB1_pipe_long_Aplus",
+      "DB1_pipe_long_Bminus",
+      "DB1_pipe_long_Bplus",
+      "DB1_short_B1",
+      "DB1_short_B2",
+      "DB2_pipe_long_Aminus",
+      "DB2_pipe_long_Aplus",
+      "DB2_pipe_long_Bminus",
+      "DB2_pipe_long_Bplus",
+      "DB2_short_A1",
+      "DB2_short_A2",
+      "DB2_short_B1",
+      "DB2_short_B2",
+      "DB3-03",
+      "DB3-04",
+      "DB3_pipe_long_Aminus",
+      "DB3_pipe_long_Aplus",
+      "DB3_pipe_long_Bminus",
+      "DB3_pipe_long_Bplus",
+      "DB3_short_A2",
+      "DB3_short_B2",
+      "DB4-01",
+      "DB4-03",
+      "DB4_pipe_long_Aminus",
+      "DB4_pipe_long_Aplus",
+      "DB4_pipe_long_Bminus",
+      "DB4_pipe_long_Bplus",
+      "DB4_short_A2",
+      "DB4_short_B1",
+      "TC1-12",
+      "TC1-15-2",
+      "TC1-17",
+      "TC1-18",
+      "TC1-29",
+      "TC1_internal_plate_inner_x24",
+      "TC1_internal_plate_inner_y24",
+      "TC1_internal_plate_outer_x24",
+      "TC1_internal_plate_outer_y24",
+      "TC2-12",
+      "TC2-18",
+      "TC2-32",
+      "TC2-9",
+      "TC2_internal_plate_inner_y24",
+      "TC2_internal_plate_outer_x24",
+      "TC2_internal_plate_outer_y24"
+    ],
+    "full_108_hotspot_coverage": false
+  }
+}

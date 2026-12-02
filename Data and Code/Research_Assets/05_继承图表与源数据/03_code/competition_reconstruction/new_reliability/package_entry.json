@@ -1,0 +1,12 @@
+{"figure_base": "new_reliability/Fig_conditional_fatigue_reliability",
+"caption": "new_reliability/caption_en.md",
+"placement": "supplementary",
+"scientific_purpose": "Distinguish conditional control-mode probability from fatigue limit-state exceedance and quantify sensitivity to group dependence and capacity dispersion without new finite-element analysis.",
+"evidence_claim": "Under the archived mean-one group-level lognormal scenario, control ranking is invariant to proportional damage scaling, whereas threshold exceedance grows; near-equal side-bolt/weld demand creates a larger union event than one dominant group at equal normalized maximum damage.",
+"limitation": "Capacity distributions are scenario assumptions, not calibrated field statistics. The damage multiplier is not elapsed time or a validated repeated loading history. Different bolt resistance views are not pooled, and the plot does not establish full-spectrum first failure, annual life, crack interaction or reference acceptance.",
+"source_data": ["new_reliability/source_finite_cycle_damage.csv",
+"new_reliability/conditional_probability_curves.csv",
+"new_reliability/conditional_joint_exceedance_partition.csv"],
+"code": "new_reliability/build_conditional_reliability.py",
+"validation": "new_reliability/reliability_independent_validation.json",
+"main_text_recommended": false}

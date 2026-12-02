@@ -1,0 +1,5 @@
+﻿prior_frames,new_frames,prior_total,new_total,exact_retained,prior_no_exact_match,new_with_outside_endpoint,new_within_prior_window
+2741,2807,5756,5758,199,5557,5558,1
+2807,2873,5758,5768,202,5556,5566,0
+2873,2939,5768,5774,209,5559,5563,2
+2939,3005,5774,5782,216,5558,5565,1

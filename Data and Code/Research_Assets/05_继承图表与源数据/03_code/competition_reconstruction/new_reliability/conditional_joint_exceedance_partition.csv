@@ -1,0 +1,11 @@
+case,eta,capacity_cv,log_capacity_correlation,event,probability
+DN63,0.7,0.3,0,none,0.7398544516410156
+DN63,0.7,0.3,0,main_only,9.42292015187439e-06
+DN63,0.7,0.3,0,side_only,0.11742324038219108
+DN63,0.7,0.3,0,weld_only,0.12316232311584631
+DN63,0.7,0.3,0,multiple,0.019550561940795186
+Pure Mz,0.7,0.3,0,none,0.8572885638033271
+Pure Mz,0.7,0.3,0,main_only,0.0
+Pure Mz,0.7,0.3,0,side_only,4.6663665469286616e-08
+Pure Mz,0.7,0.3,0,weld_only,0.1427113817649858
+Pure Mz,0.7,0.3,0,multiple,7.768021670351288e-09

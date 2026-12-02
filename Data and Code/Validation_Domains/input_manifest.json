@@ -1,0 +1,49 @@
+{
+  "inputs": [
+    {
+      "file": "inputs/component_validation_literature.json",
+      "sha256": "ffe118ad09d32500cc62c20b91886068663d26187dc428432d476b2d5876e604",
+      "source_id": "component_validation_literature"
+    },
+    {
+      "file": "inputs/current_model_parameters.json",
+      "sha256": "1431894fd4971e670763c827cca2b6b3a8f6aeb33dd87dea04cecf40d44cb941",
+      "source_id": "current_model_parameters"
+    },
+    {
+      "file": "inputs/Fig19_group_stability_and_local_deviations_data.json",
+      "sha256": "a3f131e326d5cfa968ecb9b945a64e7dc60f48f07e50dd32d128e4fd76dc4346",
+      "source_id": "Data059"
+    },
+    {
+      "file": "inputs/G04_registered167_325_functional_comparison_exact_words_and_ratios.csv",
+      "sha256": "c4f28b88328f0dc302ff7b4af5a60a24a9e281d1406dfaa7a733e10815161a46",
+      "source_id": "G04_registered167_325_functional_comparison_exact_words_and_ratios"
+    },
+    {
+      "file": "inputs/local_refinement_scope.json",
+      "sha256": "1aef177baea438d08b7c767088d4e87aabb57eb6a4d7608977694893949a25b4",
+      "source_id": "local_refinement_scope"
+    },
+    {
+      "file": "inputs/pointwise_weight_mixture_envelope_summary.csv",
+      "sha256": "27116ecdeaacf0ec12f36fee4014e464f4032886a962d074bb0f5cac3a497dc2",
+      "source_id": "Data010"
+    },
+    {
+      "file": "inputs/spectrum_distance_switches.csv",
+      "sha256": "6b0fb1b5ca51ac8588a0149ce1509eb0224ea322f4cd81165385408300be3500",
+      "source_id": "Data035"
+    },
+    {
+      "file": "inputs/three_group_identity.csv",
+      "sha256": "cde357ebc31910332c8687d213fe4cad54907658c5374b06943c021967daf54a",
+      "source_id": "Data039"
+    },
+    {
+      "file": "inputs/three_group_mixture_summary.csv",
+      "sha256": "7f0a57fadbd02d5a8f9021d9901499cbd022891ec2e0d91eb9ff7f989601a708",
+      "source_id": "Data036"
+    }
+  ]
+}

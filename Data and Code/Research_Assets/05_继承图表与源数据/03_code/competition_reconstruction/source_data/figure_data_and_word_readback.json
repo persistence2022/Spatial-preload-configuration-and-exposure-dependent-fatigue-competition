@@ -1,0 +1,69 @@
+{
+  "nominal_preload": [
+    1,
+    0.6,
+    0.3
+  ],
+  "first_positive_share_main_contact": [
+    [
+      0.055987165866135252,
+      0.94401791700247717
+    ],
+    [
+      0.19395607872210233,
+      0.80604612233380513
+    ],
+    [
+      1.2635451516527654,
+      -0.26353951300470518
+    ]
+  ],
+  "negative_share_main_contact": [
+    [
+      0.0217532250783727,
+      0.9782516403736079
+    ],
+    [
+      0.021723638373630644,
+      0.97828112835428016
+    ],
+    [
+      0.021211238128193487,
+      0.97879365617690861
+    ]
+  ],
+  "main_side_weld_damage": [
+    [
+      7.162851653335206E-8,
+      3.9441912026288622E-6,
+      1.3552061340419558E-5
+    ],
+    [
+      3.2796746810736748E-7,
+      3.9418307372543616E-6,
+      1.4346474160948672E-5
+    ],
+    [
+      2.4415107734926123E-5,
+      3.9400277918799521E-6,
+      1.9617247152478834E-5
+    ]
+  ],
+  "competition_index": [
+    -1.2342947492659242,
+    -1.2918589394288915,
+    0.2187929740963952
+  ],
+  "controlling_bolt_groups": [
+    "side",
+    "side",
+    "main"
+  ],
+  "projected_share_definition": "dot(delta M_group, -delta M_external)/norm(delta M_external)^2",
+  "prescribed_block": "First CL005_P05 through CL025_P05,21 ordered states,finite residual half-cycles retained",
+  "native_matlab_release": "24.2.0.2712019 (R2024b)",
+  "saved_editable_objects": 10,
+  "exact_native_readback_values": 24,
+  "new_fe_solve": false,
+  "numerical_results_recomputed": false
+}

@@ -1,0 +1,26 @@
+{
+  "spatial000": [
+    {
+      "path": "spatial000_selected_cycles.jsonl",
+      "bytes": 64676370.0,
+      "sha256": "a9ecb3f3129d04568c58eece6d6e864bee054ad66924961bc26ea01dac1339ef"
+    },
+    {
+      "path": "uniform_selected_cycles.jsonl",
+      "bytes": 62131618.0,
+      "sha256": "21a4e45a2032dc15c0ef60549b5eda4974d59ae5e84c95f6687866e059434a89"
+    }
+  ],
+  "spatial180": [
+    {
+      "path": "spatial180_selected_cycles.jsonl",
+      "bytes": 65405061.0,
+      "sha256": "40f08379f2a969352309dcc0ab498ad6884ee5c10835118985440702b87bd9c5"
+    },
+    {
+      "path": "uniform_selected_cycles.jsonl",
+      "bytes": 62961301.0,
+      "sha256": "b633582c91cbd683a394a9ddf56a55235feac31f318ed2bd47f447c3129e59b7"
+    }
+  ]
+}

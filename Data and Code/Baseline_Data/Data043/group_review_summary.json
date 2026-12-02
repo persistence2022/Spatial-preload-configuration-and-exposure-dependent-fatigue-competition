@@ -1,0 +1,8 @@
+{
+  "cases": 126,
+  "interval_rows": 3780,
+  "shared_factor_category_changes": 0,
+  "maximum_margin_difference": 0,
+  "same_group_and_category_thresholds": true,
+  "perturbation_scope": "Deterministic independent boxes or one shared multiplier, no probability model"
+}
