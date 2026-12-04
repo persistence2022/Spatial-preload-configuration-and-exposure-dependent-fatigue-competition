@@ -121,14 +121,29 @@ class VectorPage:
                  "text-anchor": align}
         if angle:
             attrs["transform"] = f"rotate({angle} {x} {y})"
-        node(self.scope, "text", **attrs).text = label
+        label_node = node(self.scope, "text", **attrs)
+        if label.startswith("ΔF at "):
+            label_node.text = "Δ"
+            node(label_node, "tspan", **{"font-style":"italic"}).text = "F"
+            node(label_node, "tspan").text = label[2:]
+        else:
+            label_node.text = label
         p = self.pdf
         p.saveState()
         p.translate(float(x), PAGE_H - float(y))
         p.rotate(-angle)
         p.setFillColor(HexColor(color))
         p.setFont("TNR-Bold" if bold else "TNR", point)
-        {"start": p.drawString, "middle": p.drawCentredString, "end": p.drawRightString}[align](0, 0, label)
+        if label.startswith("ΔF at "):
+            parts = [("Δ", "TNR"), ("F", "TNR-Italic"), (label[2:], "TNR")]
+            widths = [pdfmetrics.stringWidth(v, f, point) for v, f in parts]
+            cursor = -{"start":0, "middle":.5, "end":1}[align] * sum(widths)
+            for (v, f), width in zip(parts, widths):
+                p.setFont(f, point)
+                p.drawString(cursor, 0, v)
+                cursor += width
+        else:
+            {"start": p.drawString, "middle": p.drawCentredString, "end": p.drawRightString}[align](0, 0, label)
         p.restoreState()
 
     def line(self, x1, y1, x2, y2, *, color=INK, width=.45, dash=False):
@@ -324,7 +339,7 @@ def main():
     assert q["source_pair_sha256"] == known_links[0]["recorded_sha256"]
     primary, rings, peaks = read_points(ET.fromstring(b1), ET.fromstring(b2))
     windows_fonts = Path(os.environ.get("WINDIR","C:/Windows"))/"Fonts"
-    for name, leaf in (("TNR", "times.ttf"), ("TNR-Bold", "timesbd.ttf")):
+    for name, leaf in (("TNR", "times.ttf"), ("TNR-Bold", "timesbd.ttf"), ("TNR-Italic", "timesi.ttf")):
         pdfmetrics.registerFont(TTFont(name, str(windows_fonts / leaf)))
     page = VectorPage(pdf)
     for p in PANELS:

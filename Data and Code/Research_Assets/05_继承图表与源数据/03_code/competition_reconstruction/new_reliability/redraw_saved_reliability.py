@@ -25,6 +25,16 @@ def line(points,color=INK,width=.8,dash=None,fill=None):
     if dash:attrs+=' stroke-dasharray="'+','.join(str(x) for x in dash)+'"'
     sv.append('<polyline points="'+' '.join(f'{x:.4f},{y:.4f}' for x,y in points)+'" '+attrs+'/>')
 def text(x,y,s,size=8.5,font='TNR',anchor='start',rotate=0,color=INK):
+    if 'CV' in s:
+        assert rotate == 0
+        lead,trail=s.split('CV',1)
+        parts=[(lead,font,size,0),('C','TNR-I',size,0),('V','TNR',size*.75,size*.2),(trail,font,size,0)]
+        widths=[pdfmetrics.stringWidth(v,f,z) for v,f,z,dy in parts]
+        start=x-({'start':0,'middle':.5,'end':1}[anchor])*sum(widths)
+        for (v,f,z,dy),w in zip(parts,widths):
+            text(start,y+dy,v,z,f,'start',0,color)
+            start+=w
+        return
     pdf.saveState();pdf.translate(x,H-y);pdf.rotate(-rotate);pdf.setFillColorRGB(*rgb(color));pdf.setFont(font,size)
     if anchor=='middle':pdf.drawCentredString(0,0,s)
     elif anchor=='end':pdf.drawRightString(0,0,s)
@@ -65,7 +75,7 @@ for x,name in [(327,'DN63'),(381,'Pure Mz')]:
         y1=top+height*(1-acc);acc+=row['probability'];y2=top+height*(1-acc)
         line([(x,y1),(x+31,y1),(x+31,y2),(x,y2),(x,y1)],INK,.35,fill=eventcols[k])
     if name=='Pure Mz':
-        text(x+6,top+height+13,'Pure',8,anchor='end');text(x+9,top+height+13,'M',8,font='TNR-I');text(x+16.4,top+height+15,'z',6)
+        text(x+6,top+height+13,'Pure',8,anchor='end');text(x+9,top+height+13,'M',8,font='TNR-I');text(x+16.4,top+height+15,'z',6,font='TNR-I')
     else:text(x+15.5,top+height+13,name,8,anchor='middle')
 for k,(label,col) in enumerate(zip(['None','Main only','Side only','Weld only','Multiple'],eventcols)):
     yy=top+12+19*k;line([(428,yy-6),(434,yy-6),(434,yy),(428,yy),(428,yy-6)],INK,.3,fill=col);text(438,yy,label,7.7)

@@ -34,8 +34,8 @@
     },
     {
       "path": "02_分析代码与数据/render_reconstructed.m",
-      "sha256": "29065087e1f2615edbaf6811adb8660351e50b89f20ac7b40bedecec430a4ae5",
-      "bytes": 34924
+      "sha256": "800439735591395b4c35f0168ade47d97c2d73be4c6c5ad8009e81525096548b",
+      "bytes": 34944
     },
     {
       "path": "02_分析代码与数据/run_stage2.m",
@@ -364,23 +364,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.emf",
-      "sha256": "91a7ccb084b992f1336220fa7eea276a8bc5d6b81d76806cee3306a6785d87ee",
-      "bytes": 152200
+      "sha256": "4e8cf5ed16f1b1e1bacf4a917bf3fff873fbcc18ff0ae3cd5c2d42acf185654b",
+      "bytes": 152164
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.fig",
-      "sha256": "5a6cd907335d24f555ecbe45297827bf475a8432a24e544c02ab14762651de58",
-      "bytes": 66487
+      "sha256": "4e175976154015661c8a10fb0d41438383683a473333881f04970e134e190bc8",
+      "bytes": 67111
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.pdf",
-      "sha256": "3f7aeb7048097b366d0a99cff09f960dcc5ef456217115be14d26e0e516a35b5",
-      "bytes": 72738
+      "sha256": "22a69024424d0b1976691054b96b1fd570c9189f1e0550e0fb7a61f697496229",
+      "bytes": 72182
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.svg",
-      "sha256": "afabb4a61b93d69a42297e75aabeabcf60fecbc1fe127246428e6d76af1eb6be",
-      "bytes": 332524
+      "sha256": "552f631b29aa92f1c285c2c1d90ef70097c639a0f3752e4c8579bdcd2eaf6e3c",
+      "bytes": 332635
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture_data.csv",
@@ -389,23 +389,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.emf",
-      "sha256": "551349fa443d11bf2b9378ceaafc21128615f3bceb93c605ad0ae2f96f95fe71",
+      "sha256": "6e23548ab6a28c614470da32d60ab4444f216e67e69a92e8aa929a3155cebe2c",
       "bytes": 215484
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.fig",
-      "sha256": "1c7ad1fd7672f201d1de95fa327fb40f58dad3a90ac148c577c7e7c7772e45bd",
-      "bytes": 70122
+      "sha256": "ae4541da896569c949c4bb2cf52d823f854a5edc685ddc45e7fa0832d923cfc5",
+      "bytes": 70427
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.pdf",
-      "sha256": "aec77610def6436110bc55f6ae56c58950f53d44a453bf03b0b492b28f4791ed",
-      "bytes": 72343
+      "sha256": "8c2d95b124659c5c3138c77dec7bbb9cfcfad05acafcf8329502be42a89f034c",
+      "bytes": 72103
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.svg",
-      "sha256": "b21d68f99b3cd968c60e36e68a043cdcba50f6e6e7cd0dd2414a0772c70a07c5",
-      "bytes": 338838
+      "sha256": "5f406e0c347827768c4f39055d1be523131df59a22157c89aa8b40f58ed7afcc",
+      "bytes": 338916
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition_data.csv",
@@ -674,13 +674,13 @@
     },
     {
       "path": "02_分析代码与数据/code/+fatigue/plot_group_competition.m",
-      "sha256": "efe5174874355689c84cdcaaaeefb36d948fd0cd8467a69ecc5412fb1056dd51",
-      "bytes": 3515
+      "sha256": "887d97aeb5788cbb0f8f19a5b42ea4ed2038a89d8a2e9891738c30a061b65439",
+      "bytes": 3525
     },
     {
       "path": "02_分析代码与数据/code/+fatigue/plot_weight_mixture.m",
-      "sha256": "8bed232cd8d2077e7a2584c977cf136983fcef9891fe3760419fa00aa0c66954",
-      "bytes": 4800
+      "sha256": "321ebdc13b64c4e496ecf80412fd0fdef65f56a7867e2982b531e4deb23c9e38",
+      "bytes": 4815
     },
     {
       "path": "02_分析代码与数据/code/+fatigue/review_analysis.m",
@@ -1319,7 +1319,7 @@
     }
   ],
   "files_count": 263,
-  "total_bytes": 203613494,
+  "total_bytes": 203613825,
   "expected_csvs": [
     {
       "path": "02_分析代码与数据/results/formal/branches.csv",

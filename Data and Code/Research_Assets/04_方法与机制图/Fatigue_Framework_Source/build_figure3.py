@@ -46,8 +46,8 @@ eq={
  'damage_scale':[mr('×','p'),sup('10','−6')],
  'joint_scale':[sub('D','n',True),mr(' × '),sup('10','6')],
  'c_axis':[mr('C')],
- 'dC':[mr('ΔC = +0.8019','i')],
- 'dDn':[frac([mr('Δ'),sub('D','n',True)],[sub('D','n,45°',True)]),mr(' = −16.9560%','p')],
+ 'dC':[mr('Δ','p'),mr('C'),mr(' = +0.8019','p')],
+ 'dDn':[frac([mr('Δ','p'),sub('D','n',True)],[sub('D','n,45°',True)]),mr(' = −16.9560%','p')],
  'correct_max':[sub('M','m',True),mr('('),sup('λ','*'),mr(') = 0.7398 × ','p'),sup('10','−12')],
 }
 with ZipFile(SRC/'chart_source.pptx') as z:parts={n:z.read(n) for n in z.namelist()}

@@ -525,6 +525,8 @@ for i=1:numel(plans)
 
 
  if strcmp(q.id,'FigS33')
+  symbolText=findall(h,'type','text');for symbolIndex=1:numel(symbolText),if ischar(symbolText(symbolIndex).String),symbolText(symbolIndex).String=strrep(strrep(symbolText(symbolIndex).String,'ΔM_x','Δ{\it M}_{\it x}'),'ΔM_y','Δ{\it M}_{\it y}');end,end
+
 
 
 
