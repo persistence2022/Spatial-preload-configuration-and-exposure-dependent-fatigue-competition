@@ -468,5 +468,50 @@
         "sha256": "0251c88dbbb17cae54e7923a9021e1cb2677afb70abba5297d48863d3831dc8c"
       }
     ]
+  },
+  "spatial_and_cyclic_comparisons": {
+    "records": [
+      {
+        "path": "Data and Code/Finite_load_paths/finite_cycles.csv",
+        "bytes": 446,
+        "sha256": "f82bd194a7886ed9c7da37dbd14f836f1c853d38e5a66536224cad7a3f36d7cf"
+      },
+      {
+        "path": "Data and Code/Finite_load_paths/finite_state_histories.csv",
+        "bytes": 48342,
+        "sha256": "e843e8a0d46551c699ffd11bd80eedf68b34793d7587b52fe86b1fa1d3af878c"
+      },
+      {
+        "path": "Data and Code/Spatial_Comparisons/Results/layout_counts.csv",
+        "bytes": 1454,
+        "sha256": "63c5759dae82cee6fecd47aacdf097b6d8517fdc60eaa19376bfbd302755ee43"
+      },
+      {
+        "path": "Data and Code/Spatial_Comparisons/Results/layout_intervals.csv",
+        "bytes": 15132,
+        "sha256": "cb3bb61f11adab84b2d5265b0a2afe90b71e072def7805784654d7dbfd1d328b"
+      },
+      {
+        "path": "Data and Code/Spatial_Comparisons/Results/layout_threshold_ranges.csv",
+        "bytes": 1342,
+        "sha256": "36979a485b7f69a315632437790b805c4323d90aa8b0dd9cb2ba41f4b8d5c723"
+      },
+      {
+        "path": "Data and Code/Spatial_Comparisons/Results/layout_thresholds.csv",
+        "bytes": 3637,
+        "sha256": "eae4b7abdb6f68173a4bb194dcaef086184f512324817b6168fe72eaa7f95180"
+      }
+    ],
+    "analysis": "Data and Code/Spatial_Comparisons/compare_layouts.py",
+    "description": "Data and Code/Analysis_Workflow.md",
+    "supplementary_table": "Table S5",
+    "figures": [
+      "Figure 8",
+      "Figure S1",
+      "Figure S24",
+      "Figure S25",
+      "Figure S26",
+      "Figure S31"
+    ]
   }
 }

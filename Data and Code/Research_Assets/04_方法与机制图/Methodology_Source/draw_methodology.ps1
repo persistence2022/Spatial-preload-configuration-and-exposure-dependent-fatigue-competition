@@ -1,4 +1,4 @@
-param([string]$OutputDirectory=(Split-Path -Parent $PSScriptRoot),[string]$PowerPointPath='')
+﻿param([string]$OutputDirectory=(Split-Path -Parent $PSScriptRoot),[string]$PowerPointPath='')
 $ErrorActionPreference='Stop'
 $src=$PSScriptRoot
 $out=[System.IO.Path]::GetFullPath($OutputDirectory)
@@ -41,7 +41,7 @@ foreach($o in $layout.objects){
  }elseif($o.kind -eq 'line'){
   $sh=$s.Shapes.AddConnector(1,[single]$o.x,[single]$o.y,[single]$o.x2,[single]$o.y2)
   $sh.Line.ForeColor.RGB=RGB $o.color;$sh.Line.Weight=[single]$o.width
-  if($o.arrow){$sh.Line.EndArrowheadStyle=3};if($o.dash){$sh.Line.DashStyle=4}
+  if($o.arrow){$sh.Line.EndArrowheadStyle=3};if($o.dash){$sh.Line.DashStyle=4};if($o.name -eq 'spatial_arrow'){$sh.Line.BeginArrowheadStyle=3}
  }elseif($o.kind -eq 'shape'){
   $sh=$s.Shapes.AddShape([int]$o.type,[single]$o.x,[single]$o.y,[single]$o.w,[single]$o.h)
   $sh.Fill.Solid();$sh.Fill.ForeColor.RGB=RGB $o.fill
@@ -50,7 +50,7 @@ foreach($o in $layout.objects){
   $pts=$o.points;$f=$s.Shapes.BuildFreeform(0,[single]$pts[0][0],[single]$pts[0][1])
   for($j=1;$j -lt $pts.Count;$j++){$f.AddNodes(0,0,[single]$pts[$j][0],[single]$pts[$j][1])}
   $sh=$f.ConvertToShape();$sh.Fill.Visible=0;$sh.Line.ForeColor.RGB=RGB $o.color;$sh.Line.Weight=[single]$o.width
-  if($o.dash){$sh.Line.DashStyle=4}
+  if($o.dash){$sh.Line.DashStyle=4};if($o.name -eq 'spatial_arrow'){$sh.Line.BeginArrowheadStyle=3}
  }
  $sh.Name=$o.name
 }
@@ -58,6 +58,14 @@ foreach($prefix in @('layout45','layout225')){
  $names=@();foreach($sh in $s.Shapes){if($sh.Name.StartsWith($prefix+'_')){$names+=@($sh.Name)}}
  if($names.Count -gt 0){$s.Shapes.Range($names).Group().Name=$prefix}
 }
+$sets=@{
+ plate_contact=@('plate_top','plate_bottom','bolt_shaft581','bolt_shaft702','bolt_nut581','bolt_nut702','bolt_head581','bolt_head702','normal615','normal635','normal655','normal675')
+ fixed_bolt_fiber=@('fixed_section','fiber_radius','fiber_point')
+ fixed_weld_toe=@('weld_section','toe_point','normal_dir')
+ load_path=@('finite_path','finite_axis','finite_peak1','finite_peak2','finite_min')
+ cell_domain=@('cell_v0','cell_v1','cell_v2','cell_v3','cell_v4','cell_v5','cell_v6','cell_h0','cell_h1','cell_h2','cell_h3')
+}
+foreach($g in $sets.Keys){$s.Shapes.Range($sets[$g]).Group().Name=$g}
 $s.NotesPage.Shapes.Placeholders.Item(2).TextFrame.TextRange.Text=$layout.notes.Replace("`n","`r")
 foreach($key in @('Title','Subject','Author','Keywords','Comments','Last Author')){try{$p.BuiltInDocumentProperties.Item($key).Value=''}catch{}}
 $path=Join-Path $out 'Figure_1_Methodology.pptx'

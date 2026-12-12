@@ -120,3 +120,13 @@ The complete methodology figure uses the actual PowerPoint scripts and source ge
 The graphical abstract uses `Graphical_Abstract/Artwork_Source`. Its README describes the source CSV files, native chart workbooks and actual PowerPoint reconstruction sequence. Use these source packages for the delivered Figure 1 and graphical abstract. Other numerical and figure-generation entries retain their documented roles.
 
 For Figure 3, follow `Research_Assets/04_方法与机制图/Fatigue_Framework_Source/README.md`. The provided exact contribution and population examples retain the scientific input precision.
+
+## Paired spatial comparisons
+
+See [Analysis workflow](Analysis_Workflow.md) for the order of the calculations and the interpretation of the finite cycles. The twelve pairs in Fig. 8 are also the inputs for the cross-layout sensitivity analysis in Table S5. Use Python 3.11 or later. From this directory run
+
+```text
+python -B Spatial_Comparisons/compare_layouts.py --output ../../Reproduction/Spatial_Comparisons
+```
+
+The output directory must be new. Compare all four CSV files with [the numerical results](Spatial_Comparisons/Results). [The analysis description](Spatial_Comparisons/README.md) defines each field and the dependence assumptions. The paired bounds are deterministic. The capacity probabilities use a separate model.

@@ -15,7 +15,7 @@
         "d",
         "e"
       ],
-      "title": "Structural response and fixed-material-point fatigue assessment workflow.",
+      "title": "Fatigue assessment of the bolted-welded KK joint.",
       "scientific_purpose": "Connect prescribed equilibrated preload states and contact response to fixed-point fatigue accumulation, hierarchical decisions, exact exposure and targeted verification.",
       "direct_evidence": "24 main and 72 side bolts are separated from weld paths and spectrum-weighted evaluation.",
       "related_figures": [
@@ -80,7 +80,7 @@
         "c",
         "d"
       ],
-      "title": "Nominal arrangement and retained-force distributions after installation.",
+      "title": "Commanded and retained preload.",
       "scientific_purpose": "Equal nominal preload summaries do not imply identical retained states.",
       "direct_evidence": "The 45 and 225 degree cases have identical nominal histograms. The retained main-bolt mean differs by -191/768 N and the maximum sorted difference is 1.6318125 kN.",
       "related_figures": [
@@ -148,7 +148,7 @@
         "c",
         "d"
       ],
-      "title": "Material-point retention, population selection and fatigue decisions.",
+      "title": "From stress history to joint damage.",
       "scientific_purpose": "Resolve the material identity retained by exposure mixing and show how bolt-subpopulation selection differs from whole-joint severity.",
       "direct_evidence": "Exact fixed-point contributions at the normalized W3 envelope intersection and matched EC3/DNV-sector spatial population damage.",
       "related_figures": [
@@ -213,7 +213,7 @@
         "a",
         "b"
       ],
-      "title": "Directional redistribution of signed moment transfer.",
+      "title": "Signed moment redistribution at the first positive and negative peaks.",
       "scientific_purpose": "Signed load sharing is direction dependent and can exceed the unit interval.",
       "direct_evidence": "At r=0.3 the positive-branch bolt and contact shares are 1.263545 and -0.263540, versus 0.021211 and 0.978794 on the negative branch.",
       "related_figures": [
@@ -283,7 +283,7 @@
         "c",
         "d"
       ],
-      "title": "Spatial bolt fatigue damage and axial–bending contributions.",
+      "title": "Bolt damage and stress decomposition.",
       "scientific_purpose": "Main and side bolts respond differently to reduced main-bolt installation commands.",
       "direct_evidence": "Positive EC3 damage occurs in 9, 21 and 24 of the 24 main bolts for r=1,0.6,0.3, while 49 of 72 side bolts remain positive. The main controller changes from main16 to main03 and side59 remains the side controller.",
       "related_figures": [
@@ -356,7 +356,7 @@
         "b",
         "c"
       ],
-      "title": "Weld fatigue amplification and absolute demand.",
+      "title": "Weld amplification.",
       "scientific_purpose": "Largest relative weld amplification is not the same as greatest fatigue severity.",
       "direct_evidence": "DNV has 752 increasing and 644 decreasing fixed points. IIW has 759 increasing and 653 decreasing points. The largest log10 gains, 3.7666 and 5.2197, occur at pooled normalized severities 1.4827e-11 and 5.5823e-12.",
       "related_figures": [
@@ -425,7 +425,7 @@
         "c",
         "d"
       ],
-      "title": "Local damage amplification and the controlling fatigue envelope. Growth factors compare nominal main-bolt preload ratios 0.30 and 1.00 under matched resistance, exposure, response map and weld definition. The index C=ln(Db/Dw) uses Db=max(Dₘ,Dₛ), with positive values indicating bolt control.",
+      "title": "Amplification and envelope selection at nominal main-bolt preload ratio 0.30 relative to 1.00.",
       "scientific_purpose": "Group competition changes through both response ratios and within-bolt-population selection.",
       "direct_evidence": "Across 42 paired weld definitions, the main-bolt growth is positive in every pair but the competition index change has 12 positive and 30 negative signs. Five group-sign changes occur.",
       "related_figures": [
@@ -533,9 +533,9 @@
         "c",
         "d"
       ],
-      "title": "Spatial information and competing engineering objectives. The weak sectors centred at 45∘ and 225∘ have identical nominal main-bolt means and command histograms, with unchanged side-bolt commands. Rows 01–12 combine EC3, F1 and W3 bolt resistance with DNV or IIW weld assessment and sector search or fixed normal, denoted D-S, D-N, I-S and I-N.",
+      "title": "Spatial information at nominally matched 45°/225° layouts.",
       "scientific_purpose": "A coarse nominal summary cannot preserve all spatial-preload decision targets.",
-      "direct_evidence": "Twelve matched comparisons give competition-index deviations requiring lower error bounds of 0.3197 to 0.4405 for a common summary-only predictor. The main-damage multiplicative lower bound is 3.8873.",
+      "direct_evidence": "The ratio of bolt to weld damage increases in all 12 comparisons. Peak damage decreases in eight. Independent ±10% damage bounds preserve all 12 relative increases and the four W3 increases in peak damage.",
       "related_figures": [
         "Figure 2",
         "Figure S35",
@@ -616,7 +616,8 @@
         "Data and Code/Research_Assets/02_分析代码与数据/results/formal/spatial_pairs.csv",
         "Data and Code/Research_Assets/02_分析代码与数据/results/formal/stress_test.csv",
         "Data and Code/Research_Assets/02_分析代码与数据/results/formal/three_group_identity.csv",
-        "Data and Code/Research_Assets/02_分析代码与数据/results/formal/weld_definition.csv"
+        "Data and Code/Research_Assets/02_分析代码与数据/results/formal/weld_definition.csv",
+        "Data and Code/Spatial_Comparisons/Results/layout_thresholds.csv"
       ],
       "reconstruction_code_paths": [
         "Data and Code/Research_Assets/02_分析代码与数据/render_reconstructed.m",
@@ -625,7 +626,9 @@
         "Data and Code/export_registered_figure_pdfs.m",
         "Data and Code/export_pdf_with_embedded_fonts.m"
       ],
-      "data_generation_code_paths": [],
+      "data_generation_code_paths": [
+        "Data and Code/Spatial_Comparisons/compare_layouts.py"
+      ],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
       "caption_entry": "Figure 8"
@@ -640,7 +643,7 @@
         "c",
         "d"
       ],
-      "title": "Cycle-endpoint continuity and cutoff activation under spatial preload rearrangement.",
+      "title": "Matched-half-cycle activation.",
       "scientific_purpose": "Fatigue activation can change without a changed turning-point topology.",
       "direct_evidence": "For selected active-changing points, U-to-45 has 5782 changes and U-to-225 has 5853. Topology is unchanged for 5781 and 5827 respectively. There are 23270 paired half cycles and 94 unpaired inactive ones.",
       "related_figures": [
@@ -707,7 +710,7 @@
         "b",
         "c"
       ],
-      "title": "Separate structural redistribution from changes in the evaluation rule..",
+      "title": "Resistance–route interaction.",
       "scientific_purpose": "Resistance and mapping-route choices alter classified demand under comparable stated inputs.",
       "direct_evidence": "The matrix contains 126 related conditions. Eighty-four matched route/resistance contrasts have a maximum magnitude of 2.010884886 in the logged contrast.",
       "related_figures": [
@@ -815,7 +818,7 @@
         "c",
         "d"
       ],
-      "title": "Source frequency and fixed-point damage concentration.",
+      "title": "Exposure and damage concentration over 1516 cells.",
       "scientific_purpose": "Frequent source bins need not dominate fatigue damage at selected controlling points.",
       "direct_evidence": "The 16 most frequent bins carry 40.8234 percent of total counts but at most 4.4712e-7 of damage share in the selected views. Effective damage-bin counts range from 2.6283 to 162.976 and the bins covering 90 percent of damage range from 4 to 263.",
       "related_figures": [
@@ -887,7 +890,7 @@
         "e",
         "f"
       ],
-      "title": "Different source cells drive the competing fatigue populations.",
+      "title": "Population-specific source allocations.",
       "scientific_purpose": "Bolt and weld populations can be driven by different portions of the same frequency table.",
       "direct_evidence": "For 36 matched conditions, main-to-weld overlap ranges from 0.002325 to 0.835706. Total-variation distance and signed allocation maps resolve how damage is assigned.",
       "related_figures": [
@@ -956,7 +959,7 @@
         "b",
         "c"
       ],
-      "title": "Fixed-point accumulation and the error from mixing endpoint maxima. Weights follow the normalized convex family between source-count and equal-bin vectors, with source-count fraction λ.",
+      "title": "Exposure mixing before maximisation.",
       "scientific_purpose": "Endpoint-controller shortcuts can miss interior material-point migration.",
       "direct_evidence": "Across 48 full-point families, 67 controller intervals include 16 switching families and 19 internal switches. The largest shortcut discrepancy is 49.7399926774 percent at lambda=0.9999481909037348.",
       "related_figures": [
@@ -1064,7 +1067,7 @@
         "d",
         "e"
       ],
-      "title": "Material-point migration with unchanged population control. The index C=ln(Db/Dw) uses Db=max(Dₘ,Dₛ).",
+      "title": "Population control over the complete weight family.",
       "scientific_purpose": "Within-population migration does not imply between-population reversal.",
       "direct_evidence": "Thirty-six three-group families have 76 exact intervals, with 30 weld-controlled and 6 bolt-controlled families and no group reversal along the specified mixtures.",
       "related_figures": [
@@ -1172,7 +1175,7 @@
         "c",
         "d"
       ],
-      "title": "Three-group control margins under selective multiplicative perturbations. Main-bolt, side-bolt and weld damage maxima are Dₘ, Dₛ and Dw. Perturbed values satisfy D~g∈[(1-ε)Dg,(1+ε)Dg] for 0≤ε<1. The 126 evaluations combine three preload ratios, seven loading constructions, three bolt-resistance scenarios and two weld-direction definitions.",
+      "title": "Structured classification margins for Dm, Ds and Dw, bounded by D~g∈[(1-ε)Dg,(1+ε)Dg] with 0≤ε<1.",
       "scientific_purpose": "Classification sensitivity depends on which group is uncertain and on dependence structure.",
       "direct_evidence": "At 5 percent independent multiplicative bounds, 4 conditions are stably bolt controlled, 101 stably weld controlled and 21 unresolved. At 10 percent the counts are 4,98,24. Ten-percent independent/main/side/weld/shared perturbations give 24,1,20,21,0 unresolved cases.",
       "related_figures": [
@@ -1281,7 +1284,7 @@
         "b",
         "c"
       ],
-      "title": "Fatigue control under two finite pure-moment cycles.",
+      "title": "Bolt and weld damage under two torsional cycles.",
       "scientific_purpose": "The response of pure torsional paths differs from that of bending paths.",
       "direct_evidence": "Two finite Mz cycles at r=0.3 and 1 retain zero EC3 main-bolt damage while F1/W3 values and weld envelopes respond differently. The largest relative weld-envelope change is about 7.97e-5 percent.",
       "related_figures": [
@@ -1352,7 +1355,7 @@
         "c",
         "d"
       ],
-      "title": "Cutoff activation and migration of the controlling material point.",
+      "title": "Cutoff activation and migration of the critical main-bolt fibre.",
       "scientific_purpose": "Cutoff activation and already-active growth contribute separately at selected bolt fibres.",
       "direct_evidence": "For the main16 and main03 tracked fibres, 13 or 21 newly active bins account for 72.1 percent or 100 percent of the respective point growth. The main gain separates into approximately 6.36 and 2.36 factors.",
       "related_figures": [
@@ -1423,7 +1426,7 @@
         "c",
         "d"
       ],
-      "title": "Sensitivity to contact slip tolerance at two nominal main-bolt preloads.",
+      "title": "Effect of elastic-slip tolerance on finite-block damage.",
       "scientific_purpose": "Elastic sticking tolerance affects recorded finite-block quantities through a controlled formulation comparison.",
       "direct_evidence": "Four joint analyses vary r between 0.3 and 1 and elastic fraction F_f between 0.005 and 0.001 with friction coefficient 0.3 held fixed.",
       "related_figures": [
@@ -1492,7 +1495,7 @@
         "b",
         "c"
       ],
-      "title": "Nonmonotonic fatigue competition across three prescribed preload states. The competition index is C=ln(Db/Dw), with Db=max(Dₘ,Dₛ). Positive and negative values indicate bolt and weld control of the adopted damage criterion.",
+      "title": "Changes in bolt–weld competition across three nominal main-bolt preload ratios.",
       "scientific_purpose": "Discrete preload reductions need not produce a monotone competition-index change.",
       "direct_evidence": "The r=1 to 0.6 and r=0.6 to 0.3 contrasts can have opposite signs under the compared conditions.",
       "related_figures": [
@@ -1598,7 +1601,7 @@
         "c",
         "d"
       ],
-      "title": "Branch effects on competition differ from local damage effects. Every row matches nominal preload, bolt resistance and weld-direction definition, while columns distinguish Counts, Equal and Extremes.",
+      "title": "Sensitivity to the response branch.",
       "scientific_purpose": "Branch mapping can affect component gains and competition differently.",
       "direct_evidence": "The maximum matched competition-index branch change is 0.0064600947, while component-level relative changes can be larger because of cancellation.",
       "related_figures": [
@@ -1704,7 +1707,7 @@
         "c",
         "d"
       ],
-      "title": "Penalty-contact work in a single-element benchmark. A 10×10×10 mm linear-elastic element in contact with a rigid plane was assessed in 48 completed Abaqus 2025 runs. The Young's modulus was 10⁶ MPa, Poisson's ratio was zero, and the friction coefficient was 0.3, with no stabilization. The design crossed four paths with three allowable elastic slip fractions and four time-increment grids. The paths used constant pressure and reversing displacement, variable pressure and reversing displacement, reversed pressure phase, and variable pressure with fixed nonzero tangential displacement.",
+      "title": "Work in a sticking contact.",
       "scientific_purpose": "A controlled sticking-contact coupon identifies a variable-stiffness contact-work contribution.",
       "direct_evidence": "Forty-eight closed single-element runs span four paths, three elastic fractions and four grids with zero ALLFD. The signed contact-work term follows the corresponding variable-stiffness integral.",
       "related_figures": [
@@ -1775,7 +1778,7 @@
         "d",
         "e"
       ],
-      "title": "Connector calibration and the information supplied by local force measurements.",
+      "title": "Identification of connector stiffness from local forces.",
       "scientific_purpose": "Independent connector checks distinguish local-channel mechanics from a global-only explanation.",
       "direct_evidence": "Thirty-four checks include a 2 micrometre gap, 2/5/3 N/mm stiffnesses and a global-only counterexample.",
       "related_figures": [
@@ -1856,7 +1859,7 @@
         "f",
         "g"
       ],
-      "title": "Six-component equilibrium checks for the saved assembly and loading states.",
+      "title": "Equilibrium of the loaded assembly.",
       "scientific_purpose": "A declared whole-joint force and moment balance can be evaluated across installation and finite endpoints.",
       "direct_evidence": "Twelve states combine three r levels with installation and P1/N/P2 endpoint states. All six components retain the recorded sign convention.",
       "related_figures": [
@@ -1925,7 +1928,7 @@
         "c",
         "d"
       ],
-      "title": "Sampling chords and the resolved response between load peaks.",
+      "title": "Sampling of pressure and opening between load peaks.",
       "scientific_purpose": "Small endpoint differences can conceal large interior contact-path deviations.",
       "direct_evidence": "The 347-frame path has 21 comparison chords. The maximum pressure chord departure is -6.950 MPa, versus a coarse endpoint difference of 0.0212 MPa. Contact-area departure reaches 3.587 percentage points.",
       "related_figures": [
@@ -1986,7 +1989,7 @@
         "c",
         "d"
       ],
-      "title": "Numerical sensitivity of pointwise fatigue damage and control. Records comprise 347 automatic-control frames, 21 same-solution endpoints and 21 coarse-control endpoints.",
+      "title": "Sensitivity of local damage and population control to temporal resolution.",
       "scientific_purpose": "Stable group control does not establish full-path pointwise accuracy.",
       "direct_evidence": "Full and endpoint-sampled group maxima agree, but one significant weld-point damage error is 5.1678 percent. In the coarse comparison, 2544/27798 significant main points and 21/21302 side points exceed the 5 percent damage budget.",
       "related_figures": [
@@ -2049,7 +2052,7 @@
         "c",
         "d"
       ],
-      "title": "Whole-model saved energies for the [51,2] baseline and the independently solved half-cap refinement.",
+      "title": "Energy balance of the full service path for load cell [51,2].",
       "scientific_purpose": "Energy residual interpretation depends on the normalization and window.",
       "direct_evidence": "The [51,2] solutions contain 1220 and 2414 states for the energy comparison. A 361503 N mm work path gives very different ratios from a small net-work denominator.",
       "related_figures": [
@@ -2116,7 +2119,7 @@
         "a",
         "b"
       ],
-      "title": "Total rainflow records and exact record retention across nested windows in the same [68,2] solution.",
+      "title": "Rainflow record identity in nested windows of one solution.",
       "scientific_purpose": "Nested extraction windows can change rainflow record identities markedly.",
       "direct_evidence": "Nine [68,2] windows contain 2741 to 3269 frames. Only 199 to 245 records, or 3.46 to 4.22 percent, are preserved exactly, while 5558 to 5571 newly identified records lie outside the endpoint set.",
       "related_figures": [
@@ -2182,7 +2185,7 @@
       "panel_labels": [
         "a"
       ],
-      "title": "Endpoint point-force work under two load configurations.",
+      "title": "Work of concentrated forces at coincident endpoint coordinates.",
       "scientific_purpose": "A partial point-force work comparison is not a whole-system work identity.",
       "direct_evidence": "Three nodes 2041 to 2043 yield the signed Rev-minus-Pos point-force work subtotal for two constant-force configurations over the compared steps.",
       "related_figures": [
@@ -2241,7 +2244,7 @@
         "a",
         "b"
       ],
-      "title": "Spatial partition of saved flange-contact quantities. For the accepted installation state at Step 4, increment 11, (a) plots the recorded FLX addresses separated by the sign of X.",
+      "title": "Regional partition of flange contact at step 4, increment 11.",
       "scientific_purpose": "Whole-resultant agreement cannot uniquely identify local force application coordinates.",
       "direct_evidence": "Alternative regional coordinate assignments at installation 4/11 preserve all nine whole-moment components.",
       "related_figures": [
@@ -2305,7 +2308,7 @@
         "g",
         "h"
       ],
-      "title": "Contact-moment recovery and origin-independent discrepancies.",
+      "title": "Contact moments and the effect of changing the reference origin.",
       "scientific_purpose": "A change of moment origin cannot always reconcile two saved output operators.",
       "direct_evidence": "Panels a-f compare history and nodal reconstruction at refined step 6, increment 34. Panels g-h show nonzero force-parallel projection intervals at installation step 4, increment 11.",
       "related_figures": [
@@ -2377,7 +2380,7 @@
         "e",
         "f"
       ],
-      "title": "Pretension-cut balance and the scope of fixed-normal corrections.",
+      "title": "Balance at pretension cuts under a fixed-normal offset.",
       "scientific_purpose": "Fixed-normal displacement can explain some cut-moment residuals only conditionally.",
       "direct_evidence": "Installation a-d contains four cuts with eight residual components excluding zero and four including zero. Own positive U1 values admit a conditional fixed-normal offset. Across 96 separate service observations, one fixed-normal comparison is rejected.",
       "related_figures": [
@@ -2462,7 +2465,7 @@
         "d",
         "e"
       ],
-      "title": "Beam kinematics and recovery of section resultants.",
+      "title": "Beam kinematics and section resultants.",
       "scientific_purpose": "Beam strain, section response and integration behavior require formulation-specific checks.",
       "direct_evidence": "Two radii, 12.095 and 21.653 mm, and finite axial displacements are compared with engineering strain. A separate 17-point section-integration comparison checks saved resultants.",
       "related_figures": [
@@ -2544,7 +2547,7 @@
         "e",
         "f"
       ],
-      "title": "Finite rotation, beam directions and accepted arc-length response.",
+      "title": "Rotation of beam axes and arc-length response.",
       "scientific_purpose": "Finite rotations and incomplete continuations delimit what can be inferred from a saved branch.",
       "direct_evidence": "The own beam directions are checked. A separate Riks run has 100 accepted increments and maximum load factor 0.430785, below 0.55. A continuation contributes only a separately bounded 46-increment prefix.",
       "related_figures": [
@@ -2618,7 +2621,7 @@
         "e",
         "f"
       ],
-      "title": "First-increment change of saved solid stresses under service loading. Components in (a–f) are S₁₁, S₂₂, S₃₃, S₁₂, S₁₃ and S₂₃ in the fixed assembly-global basis. The endpoints of each vertical segment are the minimum and maximum signed differences over the registered integration-point addresses of one solid instance. The two saved states belong to step 5, at increment 0 and the first accepted increment, in the geometrically nonlinear flange model with the 68×2 sampling configuration. Across six instances and 9,347 addresses, 56,037 of the 56,082 saved component values change. Two S₃₃ minima share the largest absolute change, 0.001114 MPa. The extrema may occur at different integration points. Instance labels 1–6 correspond to TZ0913-2, TZ0913-2-RAD-2, XG0913-1, XG0913-1-RAD-2, XG0913-1-RAD-2-1 and XG0913-1-RAD-2-RAD-2, respectively..",
+      "title": "Change in solid stresses over the first service increment.",
       "scientific_purpose": "A continuation can alter many saved stress components even when individual changes are small.",
       "direct_evidence": "Across six solid instances and 9347 points, 56037 of 56082 compared components change at the first accepted step, with maximum magnitude 0.001114 MPa.",
       "related_figures": [
@@ -2687,7 +2690,7 @@
         "b",
         "c"
       ],
-      "title": "Geometry-dependent weld stress projection at fixed surface offsets.",
+      "title": "Weld stress projection at four offsets and four service frames.",
       "scientific_purpose": "A change of transported directions can change a reported stress without a new mechanical solve.",
       "direct_evidence": "Four fixed offsets and four frames compare the same saved tensor under co-normal and transported-tangent projections. Differences range roughly from -1.37e-4 to -2.81e-5 MPa.",
       "related_figures": [
@@ -2752,7 +2755,7 @@
         "e",
         "f"
       ],
-      "title": "Weld-response sensitivity to geometric formulation and finite loading path.",
+      "title": "Influence of geometric formulation on weld response.",
       "scientific_purpose": "Geometric stress-recovery alternatives are not uniformly conservative.",
       "direct_evidence": "DNV and IIW domains use 1396 and 1412 points and 49 angles. Among 2808 all-positive pairs, 15 rankings reverse, with 7 favoring updated geometry and 8 favoring fixed geometry in the deep path.",
       "related_figures": [
@@ -2835,7 +2838,7 @@
         "e",
         "f"
       ],
-      "title": "Contact-force consistency between two surface resultants.",
+      "title": "Contact-force balance across the two flange surfaces at step 6, increment 34.",
       "scientific_purpose": "Saved-value intervals can qualify a force-balance comparison without proving moment recovery.",
       "direct_evidence": "At refined step 6, increment 34, nine paired-surface force residual centres are nonzero but their conditional intervals include zero.",
       "related_figures": [
@@ -2894,7 +2897,7 @@
         "c",
         "d"
       ],
-      "title": "Upper-half free-body reference and signed moment partition at the saved load peaks.",
+      "title": "Moment transfer across the upper half of the joint.",
       "scientific_purpose": "Tangential transfer and signed moment balance provide distinct mechanistic views.",
       "direct_evidence": "The finite endpoint comparison separates signed tangential-contact share from the upper-body port schematic and x/y moment components at r=1 and 0.3.",
       "related_figures": [
@@ -2977,7 +2980,7 @@
         "a",
         "b"
       ],
-      "title": "Conditional cycle-to-cycle fatigue control under shared capacity factors.",
+      "title": "Changes in the controlling population over two DN63 bending cycles.",
       "scientific_purpose": "Assumed capacity scatter can change a classified controller even when damage values are fixed.",
       "direct_evidence": "For the two DN63 cycles, 21 coefficients of variation and W3 resistance produce a maximum grid switch probability of 0.3549 percent at CV=0.025 for normal-weld to side-bolt classification.",
       "related_figures": [
@@ -3045,7 +3048,7 @@
         "b",
         "c"
       ],
-      "title": "Conditional fatigue-control changes under shared capacity uncertainty.",
+      "title": "Control probabilities in two torsional cycles.",
       "scientific_purpose": "A separate torsional scenario produces a different conditional switching scale.",
       "direct_evidence": "For pure Mz, the maximum evaluated switch probability is 0.00576014 percent at CV=0.5 for normal-weld to side-bolt classification. EC3 main-bolt damage remains zero.",
       "related_figures": [
@@ -3113,7 +3116,7 @@
         "c",
         "d"
       ],
-      "title": "Conditional fatigue-capacity sensitivity under assumed lognormal capacities. Population capacity factors Rg have mean one and common coefficient of variation CV, with g∈{m,s,w} denoting main bolts, side bolts and welds. The finite-cycle damage values Dg are scaled by α, and η=αmaxgDg.",
+      "title": "Fatigue control and capacity exceedance.",
       "scientific_purpose": "Capacity competition, threshold exceedance and event dependence are separate probability questions.",
       "direct_evidence": "With mean-one lognormal capacities, changing alpha scales U_g=alpha D_g/R_g while leaving the controller probabilities invariant. Exceedance probability and dependence bounds change with the scale and assumed correlation.",
       "related_figures": [
@@ -3182,7 +3185,7 @@
         "a",
         "b"
       ],
-      "title": "Order dependence under finite three-dimensional rotations.",
+      "title": "Effect of finite rotation order.",
       "scientific_purpose": "Rotation order can produce noncommuting intermediate states without residual endpoint displacement.",
       "direct_evidence": "XY and YX paths have seven recorded phases, an intermediate displacement difference up to 2.045 mm and zero returned displacement. The same 1/8 N force gives different recorded RM3 values.",
       "related_figures": [
@@ -3242,7 +3245,7 @@
         "a",
         "b"
       ],
-      "title": "Activation and deactivation of material-point fatigue damage.",
+      "title": "Activation and deactivation of EC3 material points.",
       "scientific_purpose": "Activity changes are concentrated differently in main and side populations across spatial comparisons.",
       "direct_evidence": "U-to-225 and 45-to-225 yield 5853 and 10613 changes, with side-bolt counts 23/30 and 32/44 in the respective categories. Main stress differences reach 74.60/83.42 MPa versus 0.321/0.305 MPa for side bolts.",
       "related_figures": [
@@ -3312,7 +3315,7 @@
         "c",
         "d"
       ],
-      "title": "Registered weld-toe geometry and surface sampling.",
+      "title": "Weld-toe registration and extrapolation.",
       "scientific_purpose": "Weld comparisons require a registered spatial sampling basis.",
       "direct_evidence": "48 paths contain 1436 registered stations, with 1396 eligible DNV points and 1412 eligible IIW points.",
       "related_figures": [
@@ -3380,7 +3383,7 @@
         "c",
         "d"
       ],
-      "title": "Assembly preload and contact support.",
+      "title": "Installed bolt forces and flange contact.",
       "scientific_purpose": "Installation commands and the retained structural state are distinct quantities.",
       "direct_evidence": "The 24 main and 72 side bolts are read after installation. Pressure and opening are evaluated on distinct contact surfaces.",
       "related_figures": [
@@ -3447,7 +3450,7 @@
         "b",
         "c"
       ],
-      "title": "Component and fixed-point fatigue damage over two finite bending cycles.",
+      "title": "Damage over two repeated DN63 bending cycles.",
       "scientific_purpose": "Nearly unchanged cycle envelopes can coexist with widespread two-way point changes.",
       "direct_evidence": "For main EC3, the second cycle changes the group maximum by -0.0070437 percent, while 19.6354 percent of fixed points decrease and 25.0434 percent increase. IIW-sector maximum increases by 0.0011569 percent.",
       "related_figures": [
@@ -3515,7 +3518,7 @@
         "c",
         "d"
       ],
-      "title": "Local refinement comparison for load cell [51,2].",
+      "title": "Local increment refinement for load cell [51,2].",
       "scientific_purpose": "A particular local refinement comparison passes its stated response budgets.",
       "direct_evidence": "For [51,2], 167 versus 325 accepted states yield 2778 numerical entries and 94 undefined entries. Maximum range and damage budget ratios are 3.5290e-5 and 3.2821e-4.",
       "related_figures": [
@@ -3585,7 +3588,7 @@
         "c",
         "d"
       ],
-      "title": "Spatial distributions of normal and tangential contact forces.",
+      "title": "Distribution of nodal contact forces after installation at step 4, increment 11.",
       "scientific_purpose": "The saved installation state contains spatially heterogeneous contact transfer.",
       "direct_evidence": "5358 nodal observations on each surface support global-normal force magnitude and in-plane tangential-force maps at step 4, increment 11.",
       "related_figures": [
@@ -3644,7 +3647,7 @@
         "b",
         "c"
       ],
-      "title": "Mechanical coupling and the distinct role of fatigue-assessment choices.",
+      "title": "From load transfer to fatigue assessment.",
       "scientific_purpose": "Mechanical redistribution and assessment selection act at different stages.",
       "direct_evidence": "The joint geometry links signed transfer and same-fibre axial-plus-bending stress to subsequent population and criterion selection.",
       "related_figures": [
@@ -3708,7 +3711,7 @@
         "b",
         "c"
       ],
-      "title": "Spatial preload redistribution and conditional fatigue competition.",
+      "title": "Moving the weak sector at fixed mean preload.",
       "scientific_purpose": "A spatial permutation can change main-bolt fatigue demand while preserving nominal preload summaries.",
       "direct_evidence": "The 225-degree pattern increases main-bolt damage by 22.17 times relative to uniform preload and 15.11 times relative to the 45-degree pattern. Side-bolt changes remain small and negative.",
       "related_figures": [
@@ -3783,7 +3786,7 @@
         "b",
         "c"
       ],
-      "title": "Weld assessment changes the classification without changing structural response. The competition index is C=ln(Db/Dw), with Db=max(Dₘ,Dₛ). Positive and negative values indicate bolt and weld control of the adopted damage criterion.",
+      "title": "Effect of weld assessment at fixed structural response.",
       "scientific_purpose": "Weld assessment direction can reverse the classified controller without a new mechanical solution.",
       "direct_evidence": "Among 63 sector-to-normal comparisons, 43 remain weld controlled, 18 change from weld to bolt and 2 remain bolt controlled, with no bolt-to-weld change.",
       "related_figures": [
@@ -3892,7 +3895,7 @@
         "c",
         "d"
       ],
-      "title": "Weight concentration and the distance to material-point migration. Normalized source-count and equal-bin vectors are wsrc and weq. Their convex mixture is w(λ)=λwsrc+(1-λ)weq.",
+      "title": "Exposure concentration and migration of the controlling point.",
       "scientific_purpose": "Small moves along a specified weight path can select a different material point.",
       "direct_evidence": "The endpoint source-weight distance is 0.7940060717740633 in total variation. Internal-switch distances range from 2.919886e-6 to 0.02423460.",
       "related_figures": [
@@ -4000,7 +4003,7 @@
         "d",
         "e"
       ],
-      "title": "Saved response components and section forces over four service steps. ON and NO denote updated and fixed geometry, respectively.",
+      "title": "Response components and section forces with updated (ON) and fixed (NO) geometry.",
       "scientific_purpose": "An independently paired geometric branch changes saved responses despite matched applied-load evidence.",
       "direct_evidence": "Each branch has 264 accepted keys. Saved ODB component differences are nonzero, and the FIL-based global section-force difference reaches +109.5462 N in Y at 6/86.",
       "related_figures": [

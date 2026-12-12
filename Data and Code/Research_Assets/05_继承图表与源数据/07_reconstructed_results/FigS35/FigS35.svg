@@ -74,7 +74,7 @@
 <polyline points="428.0000,111.0000 434.0000,111.0000 434.0000,117.0000 428.0000,117.0000 428.0000,111.0000" fill="#76558A" stroke="#202428" stroke-width="0.8360652125075895"/>
 <text x="438" y="117" font-family="Times New Roman" font-size="7.86884905889496" text-anchor="start" fill="#202428" transform="rotate(0,438,117)" font-weight="normal" style="">Multiple</text>
 <text x="361" y="186" font-family="Times New Roman" font-size="7.86884905889496" font-style="italic" text-anchor="start" fill="#202428" transform="rotate(0,361,186)" font-weight="normal" style="">η</text>
-<text x="367" y="186" font-family="Times New Roman" font-size="7.86884905889496" text-anchor="start" fill="#202428" transform="rotate(0,367,186)" font-weight="normal" style="">= 0.70; <tspan font-style="italic">C</tspan><tspan font-style="normal" font-size="75%" baseline-shift="sub">V</tspan><tspan font-style="normal"> = 0.30</tspan></text>
+<text x="367" y="186" font-family="Times New Roman" font-size="7.86884905889496" text-anchor="start" fill="#202428" transform="rotate(0,367,186)" font-weight="normal" style="">= 0.70, <tspan font-style="italic">C</tspan><tspan font-style="normal" font-size="75%" baseline-shift="sub">V</tspan><tspan font-style="normal"> = 0.30</tspan></text>
 <text x="20" y="231" font-family="Times New Roman" font-size="8.85245519125683" font-weight="bold" text-anchor="start" fill="#202428" transform="rotate(0,20,231)" style="">(c)</text>
 <polyline points="49.0000,241.0000 49.0000,371.0000 235.0000,371.0000" fill="none" stroke="#202428" stroke-width="0.8360652125075895"/>
 <polyline points="46.0000,371.0000 49.0000,371.0000" fill="none" stroke="#202428" stroke-width="0.8360652125075895"/>
@@ -108,7 +108,7 @@
 <text x="79" y="266" font-family="Times New Roman" font-size="7.86884905889496" text-anchor="start" fill="#202428" transform="rotate(0,79,266)" font-weight="normal" style="">Log correlation 0.5</text>
 <polyline points="58.0000,276.0000 74.0000,276.0000" fill="none" stroke="#9A9FA2" stroke-width="1.2295076654523376" stroke-dasharray="1,2"/>
 <text x="79" y="278" font-family="Times New Roman" font-size="7.86884905889496" text-anchor="start" fill="#202428" transform="rotate(0,79,278)" font-weight="normal" style="">Common capacity</text>
-<text x="58" y="294" font-family="Times New Roman" font-size="7.86884905889496" text-anchor="start" fill="#202428" transform="rotate(0,58,294)" font-weight="normal" style="">Shading: dependence bounds</text>
+<text x="58" y="294" font-family="Times New Roman" font-size="7.86884905889496" text-anchor="start" fill="#202428" transform="rotate(0,58,294)" font-weight="normal" style="">Shaded dependence bounds</text>
 <text x="276" y="231" font-family="Times New Roman" font-size="8.85245519125683" font-weight="bold" text-anchor="start" fill="#202428" transform="rotate(0,276,231)" style="">(d)</text>
 <polyline points="305.0000,241.0000 305.0000,371.0000 491.0000,371.0000" fill="none" stroke="#202428" stroke-width="0.8360652125075895"/>
 <polyline points="302.0000,371.0000 305.0000,371.0000" fill="none" stroke="#202428" stroke-width="0.8360652125075895"/>

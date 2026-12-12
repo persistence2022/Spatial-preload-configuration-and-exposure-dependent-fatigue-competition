@@ -184,7 +184,7 @@
     </g>
    </g>
    <g id="text_11">
-    <text style="fill: #68737b; " transform="translate(60.870966 279.445694)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">EC3 bolts; D-curve welds</text>
+    <text style="fill: #68737b; " transform="translate(60.870966 279.445694)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">EC3 bolts and D-curve welds</text>
     <text style="fill: #68737b; " transform="translate(60.870966 287.822944)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Relative to full-frame group maxima</text>
    </g>
    <g id="text_12">
@@ -422,8 +422,8 @@
     <text style=" text-anchor: end" x="492.914024" y="66.881271" transform="rotate(-0 492.914024 66.881271)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">5% target</text>
    </g>
    <g id="text_27">
-    <text style="fill: #68737b; " transform="translate(312.275331 279.445694)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Thick: median–95th; thin: to 99th; ×: maximum</text>
-    <text style="fill: #68737b; " transform="translate(312.275331 287.822944)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Significant points only; linear scale below 0.1%</text>
+    <text style="fill: #68737b; " transform="translate(312.275331 279.445694)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Median to 95th (thick), to 99th (thin), max (×)</text>
+    <text style="fill: #68737b; " transform="translate(312.275331 287.822944)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Significant points, linear scale below 0.1%</text>
    </g>
    <g id="text_28">
     
@@ -712,7 +712,7 @@
     <text style="fill: #255f8b;  text-anchor: middle" x="73.952169" y="469.795524" transform="rotate(-0 73.952169 469.795524)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">330</text>
    </g>
    <g id="text_42">
-    <text style="fill: #255f8b;  text-anchor: middle" x="119.373012" y="498.348455" transform="rotate(-0 119.373012 498.348455)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">0</text>
+    <text style="fill: #255f8b;  text-anchor: middle" x="119.373012" y="491.988121" transform="rotate(-0 119.373012 491.988121)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">0</text>
    </g>
    <g id="text_43">
     <text style="fill: #255f8b;  text-anchor: middle" x="164.793854" y="472.803955" transform="rotate(-0 164.793854 472.803955)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">21</text>
@@ -739,14 +739,14 @@
     <text style="fill: #be6b19;  text-anchor: middle" x="135.724515" y="491.988121" transform="rotate(-0 135.724515 491.988121)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">0</text>
    </g>
    <g id="text_47">
-    <text style="fill: #be6b19;  text-anchor: middle" x="181.145358" y="495.843743" transform="rotate(-0 181.145358 495.843743)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">0</text>
+    <text style="fill: #be6b19;  text-anchor: middle" x="181.145358" y="491.988121" transform="rotate(-0 181.145358 491.988121)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">0</text>
    </g>
    <g id="text_48">
-    <text style="fill: #be6b19;  text-anchor: middle" x="226.566201" y="498.677537" transform="rotate(-0 226.566201 498.677537)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">0</text>
+    <text style="fill: #be6b19;  text-anchor: middle" x="226.566201" y="491.988121" transform="rotate(-0 226.566201 491.988121)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">0</text>
    </g>
    <g id="text_49">
-    <text style="fill: #68737b; " transform="translate(60.870966 343.907404)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Numbers: points exceeding target</text>
-    <text style="fill: #68737b; " transform="translate(60.870966 352.299654)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Denominators: 34,560 / 103,680 / 68,404 / 1,396</text>
+    <text style="fill: #68737b; " transform="translate(60.870966 343.907404)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Points exceeding the target</text>
+    <text style="fill: #68737b; " transform="translate(60.870966 352.299654)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Totals 34,560 / 103,680 / 68,404 / 1,396</text>
    </g>
    <g id="text_50">
     
@@ -757,7 +757,7 @@
       <tspan style="" x="9.18975 14.856937 25.316609 38.065734 39.667297 41.889953 48.112609 51.663391 55.663391 58.327453 62.327453 64.327453 70.253215 77.366496 81.815715 85.366496 88.521965 92.521965 94.521965 98.521965 109.603903" y="-0.4375" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">=|−|/max(0.1MPa,0.01)</tspan>
      </text>
     </g>
-    <text style="fill: #68737b; " transform="translate(60.870966 563.505619)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Dashed line: numerical target</text>
+    <text style="fill: #68737b; " transform="translate(60.870966 563.505619)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Dashed numerical target</text>
    </g>
    <g id="text_51">
     
@@ -967,11 +967,11 @@
     <text style="fill: #39836a;  text-anchor: start" x="337.94954" y="439.352913" transform="rotate(-0 337.94954 439.352913)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">−0.0229</text>
    </g>
    <g id="text_62">
-    <text style="fill: #68737b;  text-anchor: start" x="314.999681" y="342.165196" transform="rotate(-0 314.999681 342.165196)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Absolute value</text>
+    <text style="fill: #68737b;  text-anchor: start" x="314.999681" y="342.165196" transform="rotate(-0 314.999681 342.165196)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal"></text>
    </g>
    <g id="text_63">
     <text style="fill: #68737b; " transform="translate(312.275331 554.714619)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Direction / normal weld definitions</text>
-    <text style="fill: #68737b; " transform="translate(312.275331 563.091869)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Intervals: numerical sensitivity, not confidence</text>
+    <text style="fill: #68737b; " transform="translate(312.275331 563.091869)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Numerical sensitivity intervals</text>
    </g>
    <g id="text_64">
     
@@ -1104,7 +1104,7 @@
     <path d="M 427.527696 487.929832  L 480.975464 487.929832  " clip-path="url(#p4ae1ced2ae)" style="fill: none; stroke: #39836a; stroke-width: 2.2; stroke-linecap: square" />
    </g>
    <g id="text_69">
-    <text style="fill: #68737b;  text-anchor: start" x="423.08094" y="342.165196" transform="rotate(-0 423.08094 342.165196)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">Envelope offset</text>
+    <text style="fill: #68737b;  text-anchor: start" x="423.08094" y="342.165196" transform="rotate(-0 423.08094 342.165196)" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal"></text>
    </g>
    <g id="line2d_129">
     <defs>
@@ -1196,7 +1196,7 @@
    <g transform="translate(57.146457 18.897165)">
     <text font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal" style="">
      <tspan style="" x="0" y="-0.75" font-style="italic" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">r</tspan>
-     <tspan style="" x="4.802344 11.17793 15.67793 17.92793 22.42793 24.67793 26.92793 28.729688 30.979688 33.229687 38.305371 46.271756 60.038043 66.413629 74.380013 88.1463 94.521886 99.021886 101.271886 103.521886 105.323644 107.573644 109.823644 115.826573 120.326573 127.327062 134.32755 138.82755 143.32755 145.57755 149.572179 154.072179 158.572179 163.072179 165.572667 169.567296 172.564366 174.814366 179.314366 182.311437 184.811925 189.311925 191.812413 194.062413 198.562413 200.812413 205.312413" y="-0.75" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">=0.3  |  +5→−5→+5  |  Common angular grid: 2.5°</tspan>
+     <tspan style="" x="4.802344 11.17793 15.67793 17.92793 22.42793 24.67793 26.92793 28.729688 30.979688 33.229687 38.305371 46.271756 60.038043 66.413629 74.380013 88.1463 94.521886 99.021886 101.271886 103.521886 105.323644 107.573644 109.823644 115.826573 120.326573 127.327062 134.32755 138.82755 143.32755 145.57755 149.572179 154.072179 158.572179 163.072179 165.572667 169.567296 172.564366 174.814366 179.314366 182.311437 184.811925 189.311925 191.812413 194.062413 198.562413 200.812413 205.312413" y="-0.75" font-family="Times New Roman" font-size="7.868852451730419" font-weight="normal">=0.3  |  +5→−5→+5  |  Common angular grid  2.5°</tspan>
     </text>
    </g>
   </g>

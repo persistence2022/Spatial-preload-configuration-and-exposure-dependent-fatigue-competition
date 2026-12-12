@@ -939,8 +939,8 @@
     },
     {
       "path": "11_空间预紧实测分析/draw_spatial_retained_publication.m",
-      "sha256": "494af6efa4a46e7b093551c743aa0fcc84dd8c171676a330ceaa2191356150e3",
-      "bytes": 3614
+      "sha256": "c26a360eddd69336b62e4489591f1b8ea1b6b687d27711930a0efc9f70ba8ef4",
+      "bytes": 3991
     },
     {
       "path": "11_空间预紧实测分析/independent_retained_check.json",
@@ -979,23 +979,23 @@
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.emf",
-      "sha256": "04a3e06ebd5c376243ce6621b0c4064e22812b4bc241f7734df04b5b7da250d4",
-      "bytes": 164240
+      "sha256": "553550d9b80ff5816aa7764498e86b67a96b8eb57163df3a37edeb40ae5a89f7",
+      "bytes": 164196
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.fig",
-      "sha256": "c55f5ae6e56c85e9a69a57030e5cf3e948958630b6f4321ad3c07c85da5ec436",
-      "bytes": 34204
+      "sha256": "d53df6dff1ad580a2d9ab8e8e034307cd528fc7f3d574ff4ec5553d982217644",
+      "bytes": 36633
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.pdf",
-      "sha256": "f8d91dffdd504e5260e870e921916f808b6e3fa774234782bc6561fab9c81eb4",
-      "bytes": 54285
+      "sha256": "edaba67e6a7cd9cd7010a0b26edfafe1d17082643a8f5fcd0b5c51ff70c9bfd8",
+      "bytes": 54788
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.svg",
-      "sha256": "238b8a0bad2367c91e3638254981251377375b0aa82dc35793bf347ef34cd486",
-      "bytes": 131331
+      "sha256": "d3fba426243e30f7fc90ef60fd6a19b65fb0dfe22dc00adf82efcfff91f63337",
+      "bytes": 131789
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_side_rank_discrete_distribution.csv",
@@ -1319,7 +1319,7 @@
     }
   ],
   "files_count": 263,
-  "total_bytes": 203613825,
+  "total_bytes": 203617548,
   "expected_csvs": [
     {
       "path": "02_分析代码与数据/results/formal/branches.csv",
