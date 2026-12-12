@@ -14,14 +14,8 @@ The analysis files, data and illustrated methods are organised by scientific tas
 | `Figure_Register.json` | Correspondence between paper figures, scientific inputs and supported reconstruction programs |
 | `Figure_Captions.json` | Captions for the 15 main and 38 supplementary figures |
 
-Native FIG, SVG and PowerPoint files retain plotted arrays, vector geometry and editable compositions. Reference exports within `Research_Assets` are retained where the documented source checks or drawing workflows use them. 
+Native FIG, SVG and PowerPoint files retain plotted arrays, vector geometry and editable compositions. Reference exports within `Research_Assets` are retained where the documented source checks or drawing workflows use them.
 
-## Analysis
-
-See [Data and Code](Data%20and%20Code/README.md) for all software requirements and instructions. The paired comparisons and finite loading histories are in the Spatial_Comparisons and Finite_load_paths directories.
-## Analysis
-
-See [Data and Code](Data%20and%20Code/README.md) for all software requirements and instructions. The paired comparisons and finite loading histories are in the Spatial_Comparisons and Finite_load_paths directories.
 ## Analysis
 
 See [Data and Code](Data%20and%20Code/README.md) for all software requirements and instructions. The paired comparisons and finite loading histories are in the Spatial_Comparisons and Finite_load_paths directories.
