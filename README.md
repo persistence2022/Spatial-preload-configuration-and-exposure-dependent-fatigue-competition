@@ -1,4 +1,4 @@
-# How preload patterns shift fatigue competition between bolts and welds in a lattice wind turbine tower joint
+# Moving a low-preload sector can shift fatigue control from welds to bolts in a lattice wind turbine tower joint
 
 The analysis files, data and illustrated methods are organised by scientific task.
 
@@ -13,6 +13,8 @@ The analysis files, data and illustrated methods are organised by scientific tas
 | `Data and Code/Validation_Domains` | Reproduction of the decision-specific comparisons in Supplementary Tables S6–S8 |
 | `Figure_Register.json` | Correspondence between paper figures, scientific inputs and supported reconstruction programs |
 | `Figure_Captions.json` | Captions for the 15 main and 38 supplementary figures |
+
+The four-ramp uniform reference for Figure 9 can be reconstructed from either spatial deck using the [matched comparison procedure](Data%20and%20Code/Spatial_Comparisons/README.md).
 
 Native FIG, SVG and PowerPoint files retain plotted arrays, vector geometry and editable compositions. Reference exports within `Research_Assets` are retained where the documented source checks or drawing workflows use them.
 

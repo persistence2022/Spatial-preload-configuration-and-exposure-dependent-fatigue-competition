@@ -113,13 +113,18 @@ The MATLAB and figure-export Python executables are supplied to the numerical la
 
 The supported numerical source contract contains 263 files. Full-precision data and the expected numerical result tables are included in that contract. Independent output checks are generated in the selected reproduction directory.
 
-## Methodology and graphical-abstract source compositions
+## Publication artwork
 
-The complete methodology figure uses the actual PowerPoint scripts and source geometry in `Research_Assets/04_方法与机制图/Methodology_Source`. Follow its README to reconstruct the native editable slide and export PDF and EMF. Its numerical labels and conceptual relations use the supplied scientific records.
+Use the native sources under `Research_Assets` and the paths in `../Figure_Register.json`. Numerical runs generate scientific data and module plots. Use the supplied publication sources to preserve panel geometry, labels and legends when exporting.
 
-The graphical abstract uses `Graphical_Abstract/Artwork_Source`. Its README describes the source CSV files, native chart workbooks and actual PowerPoint reconstruction sequence. Use these source packages for the delivered Figure 1 and graphical abstract. Other numerical and figure-generation entries retain their documented roles.
+For Figures 1, 3 and S34 and the graphical abstract, follow `Artwork_Layout/README.md`. Figure S23 combines an editable MATLAB figure with a native upper free body in PowerPoint. The quantitative vector layer resides beside the native slide in `Research_Assets/05_继承图表与源数据/07_reconstructed_results/FigS33`. Use PowerPoint to export the assembled slide.
 
-For Figure 3, follow `Research_Assets/04_方法与机制图/Fatigue_Framework_Source/README.md`. The provided exact contribution and population examples retain the scientific input precision.
+For the 12 supplementary figures whose native source is SVG, run the following command from `Data and Code`. It copies each registered vector source into a presentation-sized canvas and exports PDF and EMF to a separate directory. The other MATLAB figures retain editable paths, axes, text and legends in the registered FIG files.
+
+```powershell
+python -B Artwork_Layout/export_svg.py --output-dir "$HOME/JointVectorPlots"
+```
+
 
 ## Paired spatial comparisons
 
@@ -130,3 +135,43 @@ python -B Spatial_Comparisons/compare_layouts.py --output ../../Reproduction/Spa
 ```
 
 The output directory must be new. Compare all four CSV files with [the numerical results](Spatial_Comparisons/Results). [The analysis description](Spatial_Comparisons/README.md) defines each field and the dependence assumptions. The paired bounds are deterministic. The capacity probabilities use a separate model.
+
+
+## Uniform reference for the cycle comparison
+
+The three uniform decks in Numerical_Tables/Finite_element_inputs.zip use 30 service steps. Figure 9 compares the spatial layouts with a separate uniform layout at a nominal preload ratio of 0.60 on exactly the same four service ramps. From the Data and Code directory, run
+
+    python -B Spatial_Comparisons/uniform_reference.py --output kk_r060_monotone0125_full.inp
+
+This command requires Python 3.11 or later and an unused output path. It replaces only the 24 main-bolt preload commands in each spatial input by 558600 N. Both reconstructions must agree byte for byte and match the original four-ramp input digest. The cycle comparison uses paired half cycles in Baseline_Data/Data022. Rebuilding the input requires no finite-element solve.
+
+## Joint hotspot intervals
+
+From Data and Code, run
+
+    python -B Spatial_Comparisons/joint_hotspots.py --output ../../Reproduction/joint_hotspots.csv
+
+The routine reads the 67 active segments in Numerical_Tables/Exact_active_segments.csv. It compares the upper envelope of the competing groups against all 76 intervals in Population_control_intervals.csv. Adjacent intervals that differ only in the identity of a noncontrolling point are combined. The 40 rows in Spatial_Comparisons/Results/joint_hotspots.csv describe 36 joint families. The exact fractions and tie flags delimit the positions at which both sites attain the maximum. Station numbers follow the source identifiers.
+
+For the paired gain bounds run
+
+    python -B Spatial_Comparisons/compare_layouts.py --output ../../Reproduction/Paired_layouts
+
+Choose a new directory for each set of paired results. The two minimum percentage gains across all rows of layout_gain_bounds.csv correspond to arbitrary positive factors shared across layouts and independent factors within 10% of unity.
+
+## Conditional probabilities
+
+In MATLAB R2024b set the current directory to Data and Code. Run the following to integrate each diagonal entry of the joint controller matrix for Figure S24(b) with two different grid spacings.
+
+    addpath('Artwork_Layout')
+    [joint,fine,coarse] = DN63_joint_tail();
+
+The row and column order is main bolts, side bolts and welds. The matrix uses probabilities, whereas the panel displays percentages.
+
+## Controller transitions
+
+The [paired probability calculation](Conditional_Capacity/README.md) gives the joint and marginal probabilities for 252 bending and 336 torsion cases in Figures S24 and S25. These two CSV tables use decimal notation for the full probability range. Use them for rare-event values, including entries below binary64 resolution. The MATLAB figure sources provide the displayed curves and matrix. From Data and Code, run
+
+    python -B Conditional_Capacity/paired_capacity.py
+
+The program writes the two output tables beside the inputs. Use a separate working copy if retaining an earlier output.

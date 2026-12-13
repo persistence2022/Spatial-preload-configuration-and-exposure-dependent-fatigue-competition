@@ -54,17 +54,15 @@
         /><glyph unicode="D" horiz-adv-x="72.2168" d="M1.7031 0 L1.7031 1.8125 L4.2031 1.8125 Q8.4062 1.8125 10.1562 4.5 Q11.2344 6.1094 11.2344 11.7188 L11.2344 54.5 Q11.2344 60.6875 9.8594 62.25 Q7.9531 64.4062 4.2031 64.4062 L1.7031 64.4062 L1.7031 66.2188 L28.6562 66.2188 Q43.5 66.2188 51.2422 62.8438 Q58.9844 59.4688 63.6953 51.6094 Q68.4062 43.75 68.4062 33.4531 Q68.4062 19.625 60.0156 10.3594 Q50.5938 0 31.2969 0 L1.7031 0 ZM20.6094 4.7812 Q26.8125 3.4219 31 3.4219 Q42.3281 3.4219 49.8047 11.3828 Q57.2812 19.3438 57.2812 32.9531 Q57.2812 46.6875 49.8047 54.5938 Q42.3281 62.5 30.6094 62.5 Q26.2188 62.5 20.6094 61.0781 L20.6094 4.7812 Z"
         /><glyph unicode="y" horiz-adv-x="50.0" d="M0.5938 44.7344 L21.4375 44.7344 L21.4375 42.9219 L20.4062 42.9219 Q18.2188 42.9219 17.1172 41.9688 Q16.0156 41.0156 16.0156 39.5938 Q16.0156 37.7031 17.625 34.3281 L28.5156 11.7656 L38.5312 36.4688 Q39.3594 38.4844 39.3594 40.4375 Q39.3594 41.3125 39.0156 41.75 Q38.625 42.2812 37.7969 42.6016 Q36.9688 42.9219 34.8594 42.9219 L34.8594 44.7344 L49.4219 44.7344 L49.4219 42.9219 Q47.6094 42.7188 46.6328 42.1328 Q45.6562 41.5469 44.4844 39.9375 Q44.0469 39.2656 42.8281 36.1875 L24.6094 -8.4531 Q21.9688 -14.9375 17.6953 -18.2578 Q13.4219 -21.5781 9.4688 -21.5781 Q6.5938 -21.5781 4.7344 -19.9219 Q2.875 -18.2656 2.875 -16.1094 Q2.875 -14.0625 4.2188 -12.8203 Q5.5625 -11.5781 7.9062 -11.5781 Q9.5156 -11.5781 12.3125 -12.6406 Q14.2656 -13.375 14.75 -13.375 Q16.2188 -13.375 17.9453 -11.8672 Q19.6719 -10.3594 21.4375 -6 L24.6094 1.7656 L8.5469 35.5 Q7.8125 37.0156 6.2031 39.2656 Q4.9844 40.9688 4.2031 41.5469 Q3.0781 42.3281 0.5938 42.9219 L0.5938 44.7344 Z"
         /><glyph unicode="x" horiz-adv-x="50.0" d="M1.3125 44.7344 L22.3594 44.7344 L22.3594 42.9219 Q20.3594 42.9219 19.5547 42.2344 Q18.75 41.5469 18.75 40.4375 Q18.75 39.2656 20.4531 36.8125 Q21 36.0312 22.0781 34.375 L25.25 29.2969 L28.9062 34.375 Q32.4219 39.2031 32.4219 40.4844 Q32.4219 41.5 31.5938 42.2109 Q30.7656 42.9219 28.9062 42.9219 L28.9062 44.7344 L44.0469 44.7344 L44.0469 42.9219 Q41.6562 42.7812 39.8906 41.6094 Q37.5 39.9375 33.3438 34.375 L27.25 26.2188 L38.375 10.2031 Q42.4844 4.2969 44.2422 3.1016 Q46 1.9062 48.7812 1.7656 L48.7812 0 L27.6875 0 L27.6875 1.7656 Q29.8906 1.7656 31.1094 2.7344 Q32.0312 3.4219 32.0312 4.5469 Q32.0312 5.6719 28.9062 10.2031 L22.3594 19.7812 L15.1875 10.2031 Q11.8594 5.7656 11.8594 4.9375 Q11.8594 3.7656 12.9609 2.8125 Q14.0625 1.8594 16.2656 1.7656 L16.2656 0 L1.6562 0 L1.6562 1.7656 Q3.4219 2 4.7344 2.9844 Q6.5938 4.3906 10.9844 10.2031 L20.3594 22.6562 L11.8594 34.9688 Q8.25 40.2344 6.2734 41.5781 Q4.2969 42.9219 1.3125 42.9219 L1.3125 44.7344 Z"
-        /><glyph unicode="b" horiz-adv-x="50.0" d="M15.375 37.0156 Q21.875 46.0469 29.3906 46.0469 Q36.2812 46.0469 41.4062 40.1641 Q46.5312 34.2812 46.5312 24.0781 Q46.5312 12.1562 38.625 4.8906 Q31.8438 -1.375 23.4844 -1.375 Q19.5781 -1.375 15.5547 0.0469 Q11.5312 1.4688 7.3281 4.2969 L7.3281 50.6406 Q7.3281 58.25 6.9609 60.0078 Q6.5938 61.7656 5.8125 62.3984 Q5.0312 63.0312 3.8594 63.0312 Q2.4844 63.0312 0.4375 62.25 L-0.25 63.9688 L13.1875 69.4375 L15.375 69.4375 L15.375 37.0156 ZM15.375 33.8906 L15.375 7.125 Q17.875 4.6875 20.5312 3.4453 Q23.1875 2.2031 25.9844 2.2031 Q30.4219 2.2031 34.2578 7.0859 Q38.0938 11.9688 38.0938 21.2969 Q38.0938 29.8906 34.2578 34.5 Q30.4219 39.1094 25.5312 39.1094 Q22.9531 39.1094 20.3594 37.7969 Q18.4062 36.8125 15.375 33.8906 Z"
-        /><glyph unicode="E" horiz-adv-x="61.083984" d="M20.9062 62.5938 L20.9062 36.4219 L35.4531 36.4219 Q41.1094 36.4219 43.0156 38.1406 Q45.5625 40.375 45.8438 46.0469 L47.6562 46.0469 L47.6562 23 L45.8438 23 Q45.1719 27.8281 44.4844 29.2031 Q43.6094 30.9062 41.6016 31.8828 Q39.5938 32.8594 35.4531 32.8594 L20.9062 32.8594 L20.9062 11.0312 Q20.9062 6.6406 21.2969 5.6875 Q21.6875 4.7344 22.6641 4.1719 Q23.6406 3.6094 26.375 3.6094 L37.5938 3.6094 Q43.2188 3.6094 45.7578 4.3906 Q48.2969 5.1719 50.6406 7.4688 Q53.6562 10.5 56.8438 16.6094 L58.7969 16.6094 L53.0781 0 L2.0469 0 L2.0469 1.8125 L4.3906 1.8125 Q6.7344 1.8125 8.8438 2.9375 Q10.4062 3.7188 10.9688 5.2812 Q11.5312 6.8438 11.5312 11.6719 L11.5312 54.6875 Q11.5312 60.9844 10.25 62.4531 Q8.5 64.4062 4.3906 64.4062 L2.0469 64.4062 L2.0469 66.2188 L53.0781 66.2188 L53.8125 51.7031 L51.9062 51.7031 Q50.875 56.9375 49.6328 58.8906 Q48.3906 60.8438 45.9531 61.8594 Q44 62.5938 39.0625 62.5938 L20.9062 62.5938 Z"
       /></font
       ><font horiz-adv-x="77.7832" id="font2"
       ><font-face ascent="91.23535" descent="19.506836" units-per-em="100" style="font-style:italic; font-family:Times New Roman; font-weight:normal;"
         /><missing-glyph horiz-adv-x="77.7832" d="M13.875 0 L13.875 62.5 L63.875 62.5 L63.875 0 L13.875 0 ZM15.4375 1.5625 L62.3125 1.5625 L62.3125 60.9375 L15.4375 60.9375 L15.4375 1.5625 Z"
-        /><glyph unicode="F" horiz-adv-x="61.083984" d="M32.5156 62.7031 L24.7031 36.4688 L33.4062 36.4688 Q39.2656 36.4688 42.1641 38.2812 Q45.0625 40.0938 48.1406 46 L50 46 L43.1094 21.875 L41.1562 21.875 Q41.8906 24.8125 41.8906 26.7031 Q41.8906 29.6875 39.9141 31.3203 Q37.9375 32.9531 32.5156 32.9531 L23.7344 32.9531 L17.9688 12.9844 Q16.4062 7.6719 16.4062 5.9062 Q16.4062 4.1094 17.75 3.1328 Q19.0938 2.1562 24.3125 1.8125 L23.7344 0 L-2.4375 0 L-1.8125 1.8125 Q2 1.9062 3.2656 2.4844 Q5.2188 3.3281 6.1562 4.7344 Q7.4688 6.7344 9.2812 12.9844 L20.9531 52.875 Q22.3594 57.7188 22.3594 60.4531 Q22.3594 61.7188 21.7266 62.625 Q21.0938 63.5312 19.8516 63.9688 Q18.6094 64.4062 14.8906 64.4062 L15.4844 66.2188 L66.8438 66.2188 L61.9688 49.4688 L60.1094 49.4688 Q60.6406 52.4844 60.6406 54.4375 Q60.6406 57.6719 58.8594 59.5469 Q57.0781 61.4219 54.2969 62.2031 Q52.3438 62.7031 45.5625 62.7031 L32.5156 62.7031 Z"
-        /><glyph unicode=" " horiz-adv-x="25.0" d=""
         /><glyph unicode="x" horiz-adv-x="44.384766" d="M17.3281 44.1875 Q19.7344 41.6562 20.9531 39.1094 Q21.8281 37.3594 23.8281 29.8906 L28.125 36.3281 Q29.8281 38.6719 32.2734 40.7969 Q34.7188 42.9219 36.5781 43.7031 Q37.75 44.1875 39.1562 44.1875 Q41.2656 44.1875 42.5078 43.0625 Q43.75 41.9375 43.75 40.3281 Q43.75 38.4844 43.0156 37.7969 Q41.6562 36.5781 39.8906 36.5781 Q38.875 36.5781 37.7031 37.0156 Q35.4062 37.7969 34.625 37.7969 Q33.4531 37.7969 31.8438 36.4219 Q28.8125 33.8906 24.6094 26.6094 L28.6094 9.8125 Q29.5469 5.9531 30.1797 5.1953 Q30.8125 4.4375 31.4531 4.4375 Q32.4688 4.4375 33.8438 5.5625 Q36.5312 7.8125 38.4219 11.4219 L40.1406 10.5469 Q37.0625 4.7812 32.3281 0.9844 Q29.6406 -1.1719 27.7812 -1.1719 Q25.0469 -1.1719 23.4375 1.9062 Q22.4062 3.8125 19.1875 18.3125 Q11.5781 5.0781 6.9844 1.2656 Q4 -1.1719 1.2188 -1.1719 Q-0.7344 -1.1719 -2.3438 0.25 Q-3.5156 1.3125 -3.5156 3.125 Q-3.5156 4.7344 -2.4453 5.8125 Q-1.375 6.8906 0.2031 6.8906 Q1.7656 6.8906 3.5156 5.3281 Q4.7812 4.2031 5.4688 4.2031 Q6.0625 4.2031 6.9844 4.9844 Q9.2812 6.8438 13.2344 12.9922 Q17.1875 19.1406 18.4062 21.875 Q15.375 33.7344 15.1406 34.4219 Q14.0156 37.5938 12.2109 38.9141 Q10.4062 40.2344 6.8906 40.2344 Q5.7656 40.2344 4.2969 40.1406 L4.2969 41.8906 L17.3281 44.1875 Z"
+        /><glyph unicode=" " horiz-adv-x="25.0" d=""
         /><glyph unicode="y" horiz-adv-x="44.384766" d="M15.9688 44.1875 Q17.625 41.3594 18.2578 38.8906 Q18.8906 36.4219 19.5312 29.2031 L21.6875 5.1719 Q24.6094 8.6875 30.1719 16.3125 Q32.8594 20.0156 36.8125 26.4219 Q39.2031 30.3281 39.75 31.8906 Q40.0469 32.6719 40.0469 33.5 Q40.0469 34.0312 39.7031 34.375 Q39.3594 34.7188 37.9141 35.1797 Q36.4688 35.6406 35.5234 36.8906 Q34.5781 38.1406 34.5781 39.75 Q34.5781 41.75 35.75 42.9688 Q36.9219 44.1875 38.6719 44.1875 Q40.8281 44.1875 42.3359 42.4062 Q43.8438 40.625 43.8438 37.5 Q43.8438 33.6406 41.2109 28.6875 Q38.5781 23.7344 31.0547 13.4766 Q23.5312 3.2188 12.8438 -8.8906 Q5.4688 -17.2344 1.9062 -19.4062 Q-1.6562 -21.5781 -4.2031 -21.5781 Q-5.7188 -21.5781 -6.8672 -20.4297 Q-8.0156 -19.2812 -8.0156 -17.7812 Q-8.0156 -15.875 -6.4219 -14.3125 Q-4.8281 -12.75 -2.9844 -12.75 Q-2 -12.75 -1.375 -13.1875 Q-0.9844 -13.4219 -0.5156 -14.5703 Q-0.0469 -15.7188 0.3438 -16.1094 Q0.5938 -16.3594 0.9219 -16.3594 Q1.2188 -16.3594 1.9531 -15.875 Q4.6406 -14.2031 8.2031 -10.5938 Q12.8906 -5.8125 15.1406 -2.7812 L12.4062 28.1719 Q11.7188 35.8438 10.3516 37.5 Q8.9844 39.1562 5.7656 39.1562 Q4.7344 39.1562 2.0938 38.875 L1.6562 40.6719 L15.9688 44.1875 Z"
         /><glyph unicode="z" horiz-adv-x="38.916016" d="M8.4062 43.0156 L39.4062 43.0156 L39.4062 41.7969 L5.6094 6.6406 L19.9219 6.6406 Q25 6.6406 26.3672 7.0312 Q27.7344 7.4219 28.8828 8.6953 Q30.0312 9.9688 31.4531 13.2812 L33.25 13.2812 L29 0 L-2.7812 0 L-2.7812 1.4219 L31 36.5781 L16.9375 36.5781 Q12.5 36.5781 11.5781 36.3281 Q10.2031 36.0312 8.8594 34.7891 Q7.5156 33.5469 6.1094 30.6719 L4.25 30.6719 L8.4062 43.0156 Z"
+        /><glyph unicode="F" horiz-adv-x="61.083984" d="M32.5156 62.7031 L24.7031 36.4688 L33.4062 36.4688 Q39.2656 36.4688 42.1641 38.2812 Q45.0625 40.0938 48.1406 46 L50 46 L43.1094 21.875 L41.1562 21.875 Q41.8906 24.8125 41.8906 26.7031 Q41.8906 29.6875 39.9141 31.3203 Q37.9375 32.9531 32.5156 32.9531 L23.7344 32.9531 L17.9688 12.9844 Q16.4062 7.6719 16.4062 5.9062 Q16.4062 4.1094 17.75 3.1328 Q19.0938 2.1562 24.3125 1.8125 L23.7344 0 L-2.4375 0 L-1.8125 1.8125 Q2 1.9062 3.2656 2.4844 Q5.2188 3.3281 6.1562 4.7344 Q7.4688 6.7344 9.2812 12.9844 L20.9531 52.875 Q22.3594 57.7188 22.3594 60.4531 Q22.3594 61.7188 21.7266 62.625 Q21.0938 63.5312 19.8516 63.9688 Q18.6094 64.4062 14.8906 64.4062 L15.4844 66.2188 L66.8438 66.2188 L61.9688 49.4688 L60.1094 49.4688 Q60.6406 52.4844 60.6406 54.4375 Q60.6406 57.6719 58.8594 59.5469 Q57.0781 61.4219 54.2969 62.2031 Q52.3438 62.7031 45.5625 62.7031 L32.5156 62.7031 Z"
       /></font
       ><font horiz-adv-x="77.7832" id="font3"
       ><font-face ascent="91.23535" descent="19.506836" units-per-em="100" style="font-style:normal; font-family:Times New Roman; font-weight:bold;"
@@ -83,563 +81,619 @@
     /></g
     ><g style="fill:white; text-rendering:optimizeSpeed; color-rendering:optimizeSpeed; image-rendering:optimizeSpeed; shape-rendering:crispEdges; stroke:white; color-interpolation:sRGB;"
     ><rect x="0" width="1038" height="748" y="0" style="stroke:none;"
-      /><path style="stroke:none;" d="M104 224 L332 224 L332 75 L104 75 Z"
+      /><path style="stroke:none;" d="M94 228 L342 228 L342 44 L94 44 Z"
     /></g
-    ><g style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="90.1159" style="fill:none;" x1="130.752" x2="130.752" y1="152.7391"
-      /><line y2="90.1159" style="fill:none;" x1="206.752" x2="206.752" y1="152.7391"
-      /><line y2="152.588" style="fill:none;" x1="282.752" x2="282.752" y1="152.7391"
+    ><g style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><line y2="62.6667" style="fill:none;" x1="123.0987" x2="123.0987" y1="140"
+      /><line y2="62.6667" style="fill:none;" x1="205.7653" x2="205.7653" y1="140"
+      /><line y2="139.8133" style="fill:none;" x1="288.432" x2="288.432" y1="140"
     /></g
-    ><g transform="translate(130.752,90.1159)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(123.0987,62.6667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(130.752,90.1159)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(123.0987,62.6667)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
     /></g
-    ><g transform="translate(206.752,90.1159)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(205.7653,62.6667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(206.752,90.1159)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(205.7653,62.6667)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
     /></g
-    ><g transform="translate(282.752,152.588)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(288.432,139.8133)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(282.752,152.588)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(288.432,139.8133)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
-      /><line transform="translate(-282.752,-152.588)" x1="142" x2="142" y1="152.7391" style="fill:none; stroke:rgb(97,110,117);" y2="90.1159"
-      /><line transform="translate(-282.752,-152.588)" x1="218" x2="218" y1="152.7391" style="fill:none; stroke:rgb(97,110,117);" y2="90.1159"
-      /><line transform="translate(-282.752,-152.588)" x1="294" x2="294" y1="152.7391" style="fill:none; stroke:rgb(97,110,117);" y2="152.8039"
+      /><line transform="translate(-288.432,-139.8133)" x1="135.3333" x2="135.3333" y1="140" style="fill:none; stroke:rgb(95,112,121);" y2="62.6667"
+      /><line transform="translate(-288.432,-139.8133)" x1="218" x2="218" y1="140" style="fill:none; stroke:rgb(95,112,121);" y2="62.6667"
+      /><line transform="translate(-288.432,-139.8133)" x1="300.6667" x2="300.6667" y1="140" style="fill:none; stroke:rgb(95,112,121);" y2="140.08"
     /></g
-    ><g transform="translate(142,90.1159)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(135.3333,62.6667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(142,90.1159)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(135.3333,62.6667)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(218,90.1159)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(218,62.6667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(218,90.1159)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(218,62.6667)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(294,152.8039)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(300.6667,140.08)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(294,152.8039)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(300.6667,140.08)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g style="stroke-linecap:butt; fill:rgb(5,117,92); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(5,117,92); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="152.7391" style="fill:none;" x1="153.248" x2="153.248" y1="152.7391"
-      /><line y2="152.7391" style="fill:none;" x1="229.248" x2="229.248" y1="152.7391"
-      /><line y2="215.3623" style="fill:none;" x1="305.248" x2="305.248" y1="152.7391"
+    ><g style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><line y2="140" style="fill:none;" x1="147.568" x2="147.568" y1="140"
+      /><line y2="140" style="fill:none;" x1="230.2347" x2="230.2347" y1="140"
+      /><line y2="217.3333" style="fill:none;" x1="312.9013" x2="312.9013" y1="140"
     /></g
-    ><g transform="translate(153.248,152.7391)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(147.568,140)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
     /></g
-    ><g transform="translate(153.248,152.7391)" style="stroke-linecap:butt; fill:rgb(5,117,92); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(5,117,92); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(147.568,140)" style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
     /></g
-    ><g transform="translate(229.248,152.7391)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(230.2347,140)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
     /></g
-    ><g transform="translate(229.248,152.7391)" style="stroke-linecap:butt; fill:rgb(5,117,92); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(5,117,92); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(230.2347,140)" style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
     /></g
-    ><g transform="translate(305.248,215.3623)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(312.9013,217.3333)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
     /></g
-    ><g transform="translate(305.248,215.3623)" style="stroke-linecap:butt; fill:rgb(5,117,92); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(5,117,92); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(312.9013,217.3333)" style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
     /></g
     ><g style="stroke-linecap:butt; fill-opacity:0.4; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:1.3; stroke-opacity:0.4;"
-    ><line y2="217.5217" style="fill:none;" x1="332" x2="104" y1="217.5217"
-      /><line y2="185.1304" style="fill:none;" x1="332" x2="104" y1="185.1304"
-      /><line y2="152.7391" style="fill:none;" x1="332" x2="104" y1="152.7391"
-      /><line y2="120.3478" style="fill:none;" x1="332" x2="104" y1="120.3478"
-      /><line y2="87.9565" style="fill:none;" x1="332" x2="104" y1="87.9565"
+    ><line y2="220" style="fill:none;" x1="342" x2="94" y1="220"
+      /><line y2="180" style="fill:none;" x1="342" x2="94" y1="180"
+      /><line y2="140" style="fill:none;" x1="342" x2="94" y1="140"
+      /><line y2="100" style="fill:none;" x1="342" x2="94" y1="100"
+      /><line y2="60" style="fill:none;" x1="342" x2="94" y1="60"
     /></g
     ><g style="fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,43,51); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="224" style="fill:none;" x1="104" x2="332" y1="224"
-      /><line y2="226.736" style="fill:none;" x1="142" x2="142" y1="224"
-      /><line y2="226.736" style="fill:none;" x1="218" x2="218" y1="224"
-      /><line y2="226.736" style="fill:none;" x1="294" x2="294" y1="224"
+    ><line y2="228" style="fill:none;" x1="94" x2="342" y1="228"
+      /><line y2="230.976" style="fill:none;" x1="135.3333" x2="135.3333" y1="228"
+      /><line y2="230.976" style="fill:none;" x1="218" x2="218" y1="228"
+      /><line y2="230.976" style="fill:none;" x1="300.6667" x2="300.6667" y1="228"
     /></g
-    ><g transform="translate(142,229.936) rotate(-30)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(135.3333,234.176) rotate(-30)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-133" xml:space="preserve" y="15" style="stroke:none;"
       >Pure in-plane couple</text
     ></g
-    ><g transform="translate(218,229.936) rotate(-30)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(218,234.176) rotate(-30)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-120" xml:space="preserve" y="15" style="stroke:none;"
       >Couple + net force</text
     ></g
-    ><g transform="translate(294,229.936) rotate(-30)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(300.6667,234.176) rotate(-30)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-150" xml:space="preserve" y="15" style="stroke:none;"
       >Parallel-couple holdout</text
     ></g
     ><g style="fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,43,51); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="75" style="fill:none;" x1="104" x2="104" y1="224"
-      /><line y2="217.5217" style="fill:none;" x1="104" x2="101.264" y1="217.5217"
-      /><line y2="185.1304" style="fill:none;" x1="104" x2="101.264" y1="185.1304"
-      /><line y2="152.7391" style="fill:none;" x1="104" x2="101.264" y1="152.7391"
-      /><line y2="120.3478" style="fill:none;" x1="104" x2="101.264" y1="120.3478"
-      /><line y2="87.9565" style="fill:none;" x1="104" x2="101.264" y1="87.9565"
+    ><line y2="44" style="fill:none;" x1="94" x2="94" y1="228"
+      /><line y2="220" style="fill:none;" x1="94" x2="91.024" y1="220"
+      /><line y2="180" style="fill:none;" x1="94" x2="91.024" y1="180"
+      /><line y2="140" style="fill:none;" x1="94" x2="91.024" y1="140"
+      /><line y2="100" style="fill:none;" x1="94" x2="91.024" y1="100"
+      /><line y2="60" style="fill:none;" x1="94" x2="91.024" y1="60"
     /></g
-    ><g transform="translate(98.064,217.5217)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(87.824,220)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-30" xml:space="preserve" y="5.5" style="stroke:none;"
       >-150</text
     ></g
-    ><g transform="translate(98.064,185.1304)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(87.824,180)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-22" xml:space="preserve" y="5.5" style="stroke:none;"
       >-75</text
     ></g
-    ><g transform="translate(98.064,152.7391)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(87.824,140)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-8" xml:space="preserve" y="5.5" style="stroke:none;"
       >0</text
     ></g
-    ><g transform="translate(98.064,120.3478)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(87.824,100)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-16" xml:space="preserve" y="5.5" style="stroke:none;"
       >75</text
     ></g
-    ><g transform="translate(98.064,87.9565)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(87.824,60)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-24" xml:space="preserve" y="5.5" style="stroke:none;"
       >150</text
     ></g
-    ><g transform="translate(66.064,149.4999) rotate(-90)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(55.824,135.9999) rotate(-90)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-82" xml:space="preserve" y="-4" style="stroke:none;"
       >Support moment (N·mm)</text
     ></g
-    ><g style="stroke-linecap:butt; fill-opacity:0.702; fill:rgb(158,171,181); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(158,171,181); color-interpolation:linearRGB; stroke-width:1.3; stroke-opacity:0.702;"
-    ><line y2="152.7391" style="fill:none;" x1="104" x2="332" y1="152.7391"
+    ><g style="stroke-linecap:butt; fill-opacity:0.702; fill:rgb(158,171,181); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(158,171,181); color-interpolation:linearRGB; stroke-width:1.4; stroke-opacity:0.702;"
+    ><line y2="140" style="fill:none;" x1="94" x2="342" y1="140"
     /></g
-    ><g style="fill:white; text-rendering:optimizeSpeed; color-rendering:optimizeSpeed; image-rendering:optimizeSpeed; shape-rendering:crispEdges; stroke:white; color-interpolation:sRGB;"
-    ><path style="stroke:none;" d="M446 224 L675 224 L675 75 L446 75 Z"
-    /></g
-    ><g style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="91.2967" style="fill:none;" x1="484.1667" x2="484.1667" y1="137.8594"
-    /></g
-    ><g transform="translate(484.1667,91.2967)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
-    ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
-    /></g
-    ><g transform="translate(484.1667,91.2967)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
-      /><line transform="translate(-484.1667,-91.2967)" x1="560.5" x2="560.5" y1="137.8594" style="fill:none; stroke:rgb(97,110,117);" y2="207.7029"
-    /></g
-    ><g transform="translate(560.5,207.7029)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
-    ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
-    /></g
-    ><g transform="translate(560.5,207.7029)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:1.7;"
-    ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
-    /></g
-    ><g style="stroke-linecap:butt; fill:rgb(5,117,92); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(5,117,92); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="137.8594" style="fill:none;" x1="636.8333" x2="636.8333" y1="137.8594"
-    /></g
-    ><g transform="translate(636.8333,137.8594)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
-    ><path style="stroke:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
-    /></g
-    ><g transform="translate(636.8333,137.8594)" style="stroke-linecap:butt; fill:rgb(5,117,92); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(5,117,92); color-interpolation:linearRGB; stroke-width:1.7;"
-    ><path style="fill:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
-    /></g
-    ><g style="stroke-linecap:butt; fill-opacity:0.4; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:1.3; stroke-opacity:0.4;"
-    ><line y2="207.7031" style="fill:none;" x1="675" x2="446" y1="207.7031"
-      /><line y2="184.4219" style="fill:none;" x1="675" x2="446" y1="184.4219"
-      /><line y2="161.1406" style="fill:none;" x1="675" x2="446" y1="161.1406"
-      /><line y2="137.8594" style="fill:none;" x1="675" x2="446" y1="137.8594"
-      /><line y2="114.5781" style="fill:none;" x1="675" x2="446" y1="114.5781"
-      /><line y2="91.2969" style="fill:none;" x1="675" x2="446" y1="91.2969"
-    /></g
-    ><g style="fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,43,51); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="224" style="fill:none;" x1="446" x2="675" y1="224"
-      /><line y2="226.748" style="fill:none;" x1="484.1667" x2="484.1667" y1="224"
-      /><line y2="226.748" style="fill:none;" x1="560.5" x2="560.5" y1="224"
-      /><line y2="226.748" style="fill:none;" x1="636.8333" x2="636.8333" y1="224"
-    /></g
-    ><g transform="translate(472,245)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
-    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
-      > F</text
-    ></g
-    ><g transform="translate(486,253)" style="font-size:12.8px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(192,31)" style="font-size:16px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; color-interpolation:linearRGB;"
     ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
       > x</text
     ></g
-    ><g transform="translate(549,245)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
-    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
-      > F</text
-    ></g
-    ><g transform="translate(563,253)" style="font-size:12.8px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(171.9391,24.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
+    /></g
+    ><g transform="translate(171.9391,24.5)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:1.4;"
+    ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
+    /></g
+    ><g transform="translate(253,31)" style="font-size:16px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; color-interpolation:linearRGB;"
     ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
       > y</text
     ></g
-    ><g transform="translate(625,245)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(232.2715,24.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
+    /></g
+    ><g transform="translate(232.2715,24.5)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
+    /></g
+    ><g transform="translate(313,31)" style="font-size:16px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > z</text
+    ></g
+    ><g transform="translate(292.6039,24.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><path style="stroke:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
+    /></g
+    ><g transform="translate(292.6039,24.5)" style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><path style="fill:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
+    /></g
+    ><g style="fill:white; text-rendering:optimizeSpeed; color-rendering:optimizeSpeed; image-rendering:optimizeSpeed; shape-rendering:crispEdges; stroke:white; color-interpolation:sRGB;"
+    ><path style="stroke:none;" d="M434 228 L683 228 L683 44 L434 44 Z"
+    /></g
+    ><g style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><line y2="64.1248" style="fill:none;" x1="475.5" x2="475.5" y1="121.625"
+    /></g
+    ><g transform="translate(475.5,64.1248)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
+    /></g
+    ><g transform="translate(475.5,64.1248)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
+      /><line transform="translate(-475.5,-64.1248)" x1="558.5" x2="558.5" y1="121.625" style="fill:none; stroke:rgb(95,112,121);" y2="207.8748"
+    /></g
+    ><g transform="translate(558.5,207.8748)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
+    /></g
+    ><g transform="translate(558.5,207.8748)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
+    /></g
+    ><g style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><line y2="121.625" style="fill:none;" x1="641.5" x2="641.5" y1="121.625"
+    /></g
+    ><g transform="translate(641.5,121.625)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><path style="stroke:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
+    /></g
+    ><g transform="translate(641.5,121.625)" style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><path style="fill:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
+    /></g
+    ><g style="stroke-linecap:butt; fill-opacity:0.4; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:1.3; stroke-opacity:0.4;"
+    ><line y2="207.875" style="fill:none;" x1="683" x2="434" y1="207.875"
+      /><line y2="179.125" style="fill:none;" x1="683" x2="434" y1="179.125"
+      /><line y2="150.375" style="fill:none;" x1="683" x2="434" y1="150.375"
+      /><line y2="121.625" style="fill:none;" x1="683" x2="434" y1="121.625"
+      /><line y2="92.875" style="fill:none;" x1="683" x2="434" y1="92.875"
+      /><line y2="64.125" style="fill:none;" x1="683" x2="434" y1="64.125"
+    /></g
+    ><g style="fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,43,51); color-interpolation:linearRGB; stroke-width:1.3;"
+    ><line y2="228" style="fill:none;" x1="434" x2="683" y1="228"
+      /><line y2="230.988" style="fill:none;" x1="475.5" x2="475.5" y1="228"
+      /><line y2="230.988" style="fill:none;" x1="558.5" x2="558.5" y1="228"
+      /><line y2="230.988" style="fill:none;" x1="641.5" x2="641.5" y1="228"
+    /></g
+    ><g transform="translate(464,249)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
       > F</text
     ></g
-    ><g transform="translate(639,253)" style="font-size:12.8px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(478,257)" style="font-size:12.8px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > x</text
+    ></g
+    ><g transform="translate(547,249)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > F</text
+    ></g
+    ><g transform="translate(561,257)" style="font-size:12.8px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > y</text
+    ></g
+    ><g transform="translate(630,249)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > F</text
+    ></g
+    ><g transform="translate(644,257)" style="font-size:12.8px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
       > z</text
     ></g
     ><g style="fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,43,51); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="75" style="fill:none;" x1="446" x2="446" y1="224"
-      /><line y2="207.7031" style="fill:none;" x1="446" x2="443.252" y1="207.7031"
-      /><line y2="184.4219" style="fill:none;" x1="446" x2="443.252" y1="184.4219"
-      /><line y2="161.1406" style="fill:none;" x1="446" x2="443.252" y1="161.1406"
-      /><line y2="137.8594" style="fill:none;" x1="446" x2="443.252" y1="137.8594"
-      /><line y2="114.5781" style="fill:none;" x1="446" x2="443.252" y1="114.5781"
-      /><line y2="91.2969" style="fill:none;" x1="446" x2="443.252" y1="91.2969"
+    ><line y2="44" style="fill:none;" x1="434" x2="434" y1="228"
+      /><line y2="207.875" style="fill:none;" x1="434" x2="431.012" y1="207.875"
+      /><line y2="179.125" style="fill:none;" x1="434" x2="431.012" y1="179.125"
+      /><line y2="150.375" style="fill:none;" x1="434" x2="431.012" y1="150.375"
+      /><line y2="121.625" style="fill:none;" x1="434" x2="431.012" y1="121.625"
+      /><line y2="92.875" style="fill:none;" x1="434" x2="431.012" y1="92.875"
+      /><line y2="64.125" style="fill:none;" x1="434" x2="431.012" y1="64.125"
     /></g
-    ><g transform="translate(440.052,207.7031)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(427.812,207.875)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-26" xml:space="preserve" y="5.5" style="stroke:none;"
       >-0.3</text
     ></g
-    ><g transform="translate(440.052,184.4219)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(427.812,179.125)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-26" xml:space="preserve" y="5.5" style="stroke:none;"
       >-0.2</text
     ></g
-    ><g transform="translate(440.052,161.1406)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(427.812,150.375)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-26" xml:space="preserve" y="5.5" style="stroke:none;"
       >-0.1</text
     ></g
-    ><g transform="translate(440.052,137.8594)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(427.812,121.625)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-8" xml:space="preserve" y="5.5" style="stroke:none;"
       >0</text
     ></g
-    ><g transform="translate(440.052,114.5781)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(427.812,92.875)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-20" xml:space="preserve" y="5.5" style="stroke:none;"
       >0.1</text
     ></g
-    ><g transform="translate(440.052,91.2969)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(427.812,64.125)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-20" xml:space="preserve" y="5.5" style="stroke:none;"
       >0.2</text
     ></g
-    ><g transform="translate(412.052,149.4999) rotate(-90)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(399.812,135.9999) rotate(-90)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-69.5" xml:space="preserve" y="-4" style="stroke:none;"
       >Net support force (N)</text
     ></g
-    ><g style="stroke-linecap:butt; fill-opacity:0.702; fill:rgb(158,171,181); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(158,171,181); color-interpolation:linearRGB; stroke-width:1.3; stroke-opacity:0.702;"
-    ><line y2="137.8594" style="fill:none;" x1="446" x2="675" y1="137.8594"
+    ><g style="stroke-linecap:butt; fill-opacity:0.702; fill:rgb(158,171,181); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(158,171,181); color-interpolation:linearRGB; stroke-width:1.4; stroke-opacity:0.702;"
+    ><line y2="121.625" style="fill:none;" x1="434" x2="683" y1="121.625"
     /></g
-    ><g style="fill:white; text-rendering:optimizeSpeed; color-rendering:optimizeSpeed; image-rendering:optimizeSpeed; shape-rendering:crispEdges; stroke:white; color-interpolation:sRGB;"
-    ><path style="stroke:none;" d="M789 224 L1017 224 L1017 75 L789 75 Z"
-    /></g
-    ><g style="stroke-linecap:butt; fill:rgb(209,87,20); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(209,87,20); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="202.8549" style="fill:none;" x1="846" x2="846" y1="99.1622"
-    /></g
-    ><g transform="translate(846,202.8549)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(533,31)" style="font-size:16px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > x</text
+    ></g
+    ><g transform="translate(512.0609,24.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(846,202.8549)" style="stroke-linecap:butt; fill:rgb(209,87,20); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(209,87,20); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(512.0609,24.5)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:1.4;"
     ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
-      /><line transform="translate(-846,-202.8549)" x1="960" x2="960" y1="99.1622" style="fill:none;" y2="98.7796"
     /></g
-    ><g transform="translate(960,98.7796)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(593,31)" style="font-size:16px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > y</text
+    ></g
+    ><g transform="translate(572.7285,24.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(960,98.7796)" style="stroke-linecap:butt; fill:rgb(209,87,20); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(209,87,20); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(572.7285,24.5)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
+    /></g
+    ><g transform="translate(654,31)" style="font-size:16px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; font-style:italic; color-interpolation:linearRGB;"
+    ><text x="0" xml:space="preserve" y="0" style="stroke:none;"
+      > z</text
+    ></g
+    ><g transform="translate(633.3961,24.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><path style="stroke:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
+    /></g
+    ><g transform="translate(633.3961,24.5)" style="stroke-linecap:butt; fill:rgb(0,125,105); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(0,125,105); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><path style="fill:none;" d="M0 -4.6655 L-4.0403 2.3328 L4.0403 2.3328 Z"
+    /></g
+    ><g style="fill:white; text-rendering:optimizeSpeed; color-rendering:optimizeSpeed; image-rendering:optimizeSpeed; shape-rendering:crispEdges; stroke:white; color-interpolation:sRGB;"
+    ><path style="stroke:none;" d="M771 228 L1019 228 L1019 44 L771 44 Z"
+    /></g
+    ><g style="stroke-linecap:butt; fill:rgb(206,80,4); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(206,80,4); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><line y2="201.8879" style="fill:none;" x1="833" x2="833" y1="73.8378"
+    /></g
+    ><g transform="translate(833,201.8879)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
+    /></g
+    ><g transform="translate(833,201.8879)" style="stroke-linecap:butt; fill:rgb(206,80,4); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(206,80,4); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.65 C1.4636 -2.65 2.65 -1.4636 2.65 0 L2.65 0 C2.65 1.4636 1.4636 2.65 -0 2.65 C-1.4636 2.65 -2.65 1.4636 -2.65 -0 C-2.65 -1.4636 -1.4636 -2.65 0 -2.65 ZM0 -4.35 C-2.4024 -4.35 -4.35 -2.4024 -4.35 -0 C-4.35 2.4024 -2.4024 4.35 -0 4.35 C2.4024 4.35 4.35 2.4024 4.35 0 L4.35 0 C4.35 -2.4024 2.4024 -4.35 0 -4.35 Z"
+      /><line transform="translate(-833,-201.8879)" x1="957" x2="957" y1="73.8378" style="fill:none;" y2="73.3654"
+    /></g
+    ><g transform="translate(957,73.3654)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
+    /></g
+    ><g transform="translate(957,73.3654)" style="stroke-linecap:butt; fill:rgb(206,80,4); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(206,80,4); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
     ><g style="stroke-linecap:butt; fill-opacity:0.4; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:1.3; stroke-opacity:0.4;"
-    ><line y2="219.973" style="fill:none;" x1="1017" x2="789" y1="219.973"
-      /><line y2="179.7027" style="fill:none;" x1="1017" x2="789" y1="179.7027"
-      /><line y2="139.4324" style="fill:none;" x1="1017" x2="789" y1="139.4324"
-      /><line y2="99.1622" style="fill:none;" x1="1017" x2="789" y1="99.1622"
+    ><line y2="223.027" style="fill:none;" x1="1019" x2="771" y1="223.027"
+      /><line y2="173.2973" style="fill:none;" x1="1019" x2="771" y1="173.2973"
+      /><line y2="123.5676" style="fill:none;" x1="1019" x2="771" y1="123.5676"
+      /><line y2="73.8378" style="fill:none;" x1="1019" x2="771" y1="73.8378"
     /></g
     ><g style="fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,43,51); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="224" style="fill:none;" x1="789" x2="1017" y1="224"
-      /><line y2="226.736" style="fill:none;" x1="846" x2="846" y1="224"
-      /><line y2="226.736" style="fill:none;" x1="960" x2="960" y1="224"
+    ><line y2="228" style="fill:none;" x1="771" x2="1019" y1="228"
+      /><line y2="230.976" style="fill:none;" x1="833" x2="833" y1="228"
+      /><line y2="230.976" style="fill:none;" x1="957" x2="957" y1="228"
     /></g
-    ><g transform="translate(846,229.936)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(833,234.176)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-47.5" xml:space="preserve" y="15" style="stroke:none;"
       >Nodal position</text
     ></g
-    ><g transform="translate(960,229.936)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(957,234.176)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-58" xml:space="preserve" y="15" style="stroke:none;"
       >Connector motion</text
     ></g
     ><g style="fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,43,51); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="75" style="fill:none;" x1="789" x2="789" y1="224"
-      /><line y2="219.973" style="fill:none;" x1="789" x2="786.264" y1="219.973"
-      /><line y2="179.7027" style="fill:none;" x1="789" x2="786.264" y1="179.7027"
-      /><line y2="139.4324" style="fill:none;" x1="789" x2="786.264" y1="139.4324"
-      /><line y2="99.1622" style="fill:none;" x1="789" x2="786.264" y1="99.1622"
+    ><line y2="44" style="fill:none;" x1="771" x2="771" y1="228"
+      /><line y2="223.027" style="fill:none;" x1="771" x2="768.024" y1="223.027"
+      /><line y2="173.2973" style="fill:none;" x1="771" x2="768.024" y1="173.2973"
+      /><line y2="123.5676" style="fill:none;" x1="771" x2="768.024" y1="123.5676"
+      /><line y2="73.8378" style="fill:none;" x1="771" x2="768.024" y1="73.8378"
     /></g
-    ><g transform="translate(783.064,219.973)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(764.824,223.027)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-22" xml:space="preserve" y="5.5" style="stroke:none;"
       >-30</text
     ></g
-    ><g transform="translate(783.064,179.7027)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(764.824,173.2973)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-22" xml:space="preserve" y="5.5" style="stroke:none;"
       >-20</text
     ></g
-    ><g transform="translate(783.064,139.4324)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(764.824,123.5676)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-22" xml:space="preserve" y="5.5" style="stroke:none;"
       >-10</text
     ></g
-    ><g transform="translate(783.064,99.1622)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(764.824,73.8378)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-8" xml:space="preserve" y="5.5" style="stroke:none;"
       >0</text
     ></g
-    ><g transform="translate(759.064,149.4999) rotate(-90)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
+    ><g transform="translate(740.824,135.9999) rotate(-90)" style="font-size:16px; fill:rgb(38,43,51); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,43,51); color-interpolation:linearRGB;"
     ><text x="-63" xml:space="preserve" y="-4" style="stroke:none;"
       >Gap deviation (pm)</text
     ></g
-    ><g style="stroke-linecap:butt; fill-opacity:0.702; fill:rgb(158,171,181); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(158,171,181); color-interpolation:linearRGB; stroke-width:1.3; stroke-opacity:0.702;"
-    ><line y2="99.1622" style="fill:none;" x1="789" x2="1017" y1="99.1622"
+    ><g style="stroke-linecap:butt; fill-opacity:0.702; fill:rgb(158,171,181); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(158,171,181); color-interpolation:linearRGB; stroke-width:1.4; stroke-opacity:0.702;"
+    ><line y2="73.8378" style="fill:none;" x1="771" x2="1019" y1="73.8378"
     /></g
     ><g style="fill:white; text-rendering:optimizeSpeed; color-rendering:optimizeSpeed; image-rendering:optimizeSpeed; shape-rendering:crispEdges; stroke:white; color-interpolation:sRGB;"
-    ><path style="stroke:none;" d="M197 613 L498 613 L498 389 L197 389 Z"
+    ><path style="stroke:none;" d="M132 679 L502 679 L502 415 L132 415 Z"
     /></g
     ><g style="fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,38,38); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="613" style="fill:none;" x1="197" x2="498" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="215.8125" x2="215.8125" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="291.0625" x2="291.0625" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="366.3125" x2="366.3125" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="441.5625" x2="441.5625" y1="613"
+    ><line y2="679" style="fill:none;" x1="132" x2="502" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="155.125" x2="155.125" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="247.625" x2="247.625" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="340.125" x2="340.125" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="432.625" x2="432.625" y1="679"
     /></g
-    ><g transform="translate(215.8125,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(155.125,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-17" xml:space="preserve" y="15" style="stroke:none;"
       >-0.04</text
     ></g
-    ><g transform="translate(291.0625,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(247.625,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-17" xml:space="preserve" y="15" style="stroke:none;"
       >-0.02</text
     ></g
-    ><g transform="translate(366.3125,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(340.125,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-4" xml:space="preserve" y="15" style="stroke:none;"
       >0</text
     ></g
-    ><g transform="translate(441.5625,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(432.625,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-14" xml:space="preserve" y="15" style="stroke:none;"
       >0.02</text
     ></g
-    ><g transform="translate(347.5002,635.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(317.0002,701.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-74" xml:space="preserve" y="15" style="stroke:none;"
       >Stiffness deviation (%)</text
     ></g
     ><g style="fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,38,38); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="613" style="fill:none;" x1="197" x2="197" y1="389"
-      /><line y2="426.3333" style="fill:none;" x1="197" x2="200.01" y1="426.3333"
-      /><line y2="501" style="fill:none;" x1="197" x2="200.01" y1="501"
-      /><line y2="575.6667" style="fill:none;" x1="197" x2="200.01" y1="575.6667"
+    ><line y2="679" style="fill:none;" x1="132" x2="132" y1="415"
+      /><line y2="459" style="fill:none;" x1="132" x2="135.7" y1="459"
+      /><line y2="547" style="fill:none;" x1="132" x2="135.7" y1="547"
+      /><line y2="635" style="fill:none;" x1="132" x2="135.7" y1="635"
     /></g
-    ><g transform="translate(193.8,426.3333)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(128.8,459)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-65" xml:space="preserve" y="5.5" style="stroke:none;"
       >Ground A</text
     ></g
-    ><g transform="translate(193.8,501)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(128.8,547)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-64" xml:space="preserve" y="5.5" style="stroke:none;"
       >Ground B</text
     ></g
-    ><g transform="translate(193.8,575.6667)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(128.8,635)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-81" xml:space="preserve" y="5.5" style="stroke:none;"
       >Cross spring</text
     ></g
-    ><g style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="418.8667" style="fill:none;" x1="328.68" x2="441.5625" y1="418.8667"
+    ><g style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><line y2="450.2" style="fill:none;" x1="293.8658" x2="432.625" y1="450.2"
     /></g
-    ><g transform="translate(328.68,418.8667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(293.8658,450.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(328.68,418.8667)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.25 C1.2426 -2.25 2.25 -1.2426 2.25 0 L2.25 0 C2.25 1.2426 1.2426 2.25 -0 2.25 C-1.2426 2.25 -2.25 1.2426 -2.25 -0 C-2.25 -1.2426 -1.2426 -2.25 0 -2.25 ZM0 -4.75 C-2.6234 -4.75 -4.75 -2.6234 -4.75 -0 C-4.75 2.6234 -2.6234 4.75 -0 4.75 C2.6234 4.75 4.75 2.6234 4.75 0 L4.75 0 C4.75 -2.6234 2.6234 -4.75 0 -4.75 Z"
+    ><g transform="translate(293.8658,450.2)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.35 C1.2979 -2.35 2.35 -1.2979 2.35 0 L2.35 0 C2.35 1.2979 1.2979 2.35 -0 2.35 C-1.2979 2.35 -2.35 1.2979 -2.35 -0 C-2.35 -1.2979 -1.2979 -2.35 0 -2.35 ZM0 -4.65 C-2.5681 -4.65 -4.65 -2.5681 -4.65 -0 C-4.65 2.5681 -2.5681 4.65 -0 4.65 C2.5681 4.65 4.65 2.5681 4.65 0 L4.65 0 C4.65 -2.5681 2.5681 -4.65 0 -4.65 Z"
     /></g
-    ><g transform="translate(441.5625,418.8667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(432.625,450.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(441.5625,418.8667)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.25 C1.2426 -2.25 2.25 -1.2426 2.25 0 L2.25 0 C2.25 1.2426 1.2426 2.25 -0 2.25 C-1.2426 2.25 -2.25 1.2426 -2.25 -0 C-2.25 -1.2426 -1.2426 -2.25 0 -2.25 ZM0 -4.75 C-2.6234 -4.75 -4.75 -2.6234 -4.75 -0 C-4.75 2.6234 -2.6234 4.75 -0 4.75 C2.6234 4.75 4.75 2.6234 4.75 0 L4.75 0 C4.75 -2.6234 2.6234 -4.75 0 -4.75 Z"
+    ><g transform="translate(432.625,450.2)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.35 C1.2979 -2.35 2.35 -1.2979 2.35 0 L2.35 0 C2.35 1.2979 1.2979 2.35 -0 2.35 C-1.2979 2.35 -2.35 1.2979 -2.35 -0 C-2.35 -1.2979 -1.2979 -2.35 0 -2.35 ZM0 -4.65 C-2.5681 -4.65 -4.65 -2.5681 -4.65 -0 C-4.65 2.5681 -2.5681 4.65 -0 4.65 C2.5681 4.65 4.65 2.5681 4.65 0 L4.65 0 C4.65 -2.5681 2.5681 -4.65 0 -4.65 Z"
     /></g
-    ><g style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5; stroke-miterlimit:1;"
-    ><line y2="433.8" style="fill:none;" x1="328.68" x2="441.5625" y1="433.8"
+    ><g style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3; stroke-miterlimit:1;"
+    ><line y2="467.8" style="fill:none;" x1="293.8658" x2="432.625" y1="467.8"
     /></g
-    ><g transform="translate(328.68,433.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(293.8658,467.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(328.68,433.8)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(293.8658,467.8)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(441.5625,433.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(432.625,467.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(441.5625,433.8)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(432.625,467.8)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
-      /><line transform="translate(-441.5625,-433.8)" x1="318.1453" x2="390.3949" y1="493.5333" style="fill:none; stroke-linejoin:round; stroke:rgb(0,89,163);" y2="493.5333"
+      /><line transform="translate(-432.625,-467.8)" x1="280.9161" x2="369.728" y1="538.2" style="fill:none; stroke-linejoin:round; stroke:rgb(0,92,168);" y2="538.2"
     /></g
-    ><g transform="translate(318.1453,493.5333)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(280.9161,538.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(318.1453,493.5333)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.25 C1.2426 -2.25 2.25 -1.2426 2.25 0 L2.25 0 C2.25 1.2426 1.2426 2.25 -0 2.25 C-1.2426 2.25 -2.25 1.2426 -2.25 -0 C-2.25 -1.2426 -1.2426 -2.25 0 -2.25 ZM0 -4.75 C-2.6234 -4.75 -4.75 -2.6234 -4.75 -0 C-4.75 2.6234 -2.6234 4.75 -0 4.75 C2.6234 4.75 4.75 2.6234 4.75 0 L4.75 0 C4.75 -2.6234 2.6234 -4.75 0 -4.75 Z"
+    ><g transform="translate(280.9161,538.2)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.35 C1.2979 -2.35 2.35 -1.2979 2.35 0 L2.35 0 C2.35 1.2979 1.2979 2.35 -0 2.35 C-1.2979 2.35 -2.35 1.2979 -2.35 -0 C-2.35 -1.2979 -1.2979 -2.35 0 -2.35 ZM0 -4.65 C-2.5681 -4.65 -4.65 -2.5681 -4.65 -0 C-4.65 2.5681 -2.5681 4.65 -0 4.65 C2.5681 4.65 4.65 2.5681 4.65 0 L4.65 0 C4.65 -2.5681 2.5681 -4.65 0 -4.65 Z"
     /></g
-    ><g transform="translate(390.3949,493.5333)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(369.728,538.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(390.3949,493.5333)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.25 C1.2426 -2.25 2.25 -1.2426 2.25 0 L2.25 0 C2.25 1.2426 1.2426 2.25 -0 2.25 C-1.2426 2.25 -2.25 1.2426 -2.25 -0 C-2.25 -1.2426 -1.2426 -2.25 0 -2.25 ZM0 -4.75 C-2.6234 -4.75 -4.75 -2.6234 -4.75 -0 C-4.75 2.6234 -2.6234 4.75 -0 4.75 C2.6234 4.75 4.75 2.6234 4.75 0 L4.75 0 C4.75 -2.6234 2.6234 -4.75 0 -4.75 Z"
+    ><g transform="translate(369.728,538.2)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.35 C1.2979 -2.35 2.35 -1.2979 2.35 0 L2.35 0 C2.35 1.2979 1.2979 2.35 -0 2.35 C-1.2979 2.35 -2.35 1.2979 -2.35 -0 C-2.35 -1.2979 -1.2979 -2.35 0 -2.35 ZM0 -4.65 C-2.5681 -4.65 -4.65 -2.5681 -4.65 -0 C-4.65 2.5681 -2.5681 4.65 -0 4.65 C2.5681 4.65 4.65 2.5681 4.65 0 L4.65 0 C4.65 -2.5681 2.5681 -4.65 0 -4.65 Z"
     /></g
-    ><g style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5; stroke-miterlimit:1;"
-    ><line y2="508.4667" style="fill:none;" x1="318.1453" x2="390.3949" y1="508.4667"
+    ><g style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3; stroke-miterlimit:1;"
+    ><line y2="555.8" style="fill:none;" x1="280.9161" x2="369.728" y1="555.8"
     /></g
-    ><g transform="translate(318.1453,508.4667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(280.9161,555.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(318.1453,508.4667)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(280.9161,555.8)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(390.3949,508.4667)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(369.728,555.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(390.3949,508.4667)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(369.728,555.8)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
-      /><line transform="translate(-390.3949,-508.4667)" x1="232.5173" x2="433.2054" y1="568.2" style="fill:none; stroke-linejoin:round; stroke:rgb(0,89,163);" y2="568.2"
+      /><line transform="translate(-369.728,-555.8)" x1="175.6592" x2="422.3522" y1="626.2" style="fill:none; stroke-linejoin:round; stroke:rgb(0,92,168);" y2="626.2"
     /></g
-    ><g transform="translate(232.5173,568.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(175.6592,626.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(232.5173,568.2)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.25 C1.2426 -2.25 2.25 -1.2426 2.25 0 L2.25 0 C2.25 1.2426 1.2426 2.25 -0 2.25 C-1.2426 2.25 -2.25 1.2426 -2.25 -0 C-2.25 -1.2426 -1.2426 -2.25 0 -2.25 ZM0 -4.75 C-2.6234 -4.75 -4.75 -2.6234 -4.75 -0 C-4.75 2.6234 -2.6234 4.75 -0 4.75 C2.6234 4.75 4.75 2.6234 4.75 0 L4.75 0 C4.75 -2.6234 2.6234 -4.75 0 -4.75 Z"
+    ><g transform="translate(175.6592,626.2)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.35 C1.2979 -2.35 2.35 -1.2979 2.35 0 L2.35 0 C2.35 1.2979 1.2979 2.35 -0 2.35 C-1.2979 2.35 -2.35 1.2979 -2.35 -0 C-2.35 -1.2979 -1.2979 -2.35 0 -2.35 ZM0 -4.65 C-2.5681 -4.65 -4.65 -2.5681 -4.65 -0 C-4.65 2.5681 -2.5681 4.65 -0 4.65 C2.5681 4.65 4.65 2.5681 4.65 0 L4.65 0 C4.65 -2.5681 2.5681 -4.65 0 -4.65 Z"
     /></g
-    ><g transform="translate(433.2054,568.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(422.3522,626.2)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(433.2054,568.2)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.25 C1.2426 -2.25 2.25 -1.2426 2.25 0 L2.25 0 C2.25 1.2426 1.2426 2.25 -0 2.25 C-1.2426 2.25 -2.25 1.2426 -2.25 -0 C-2.25 -1.2426 -1.2426 -2.25 0 -2.25 ZM0 -4.75 C-2.6234 -4.75 -4.75 -2.6234 -4.75 -0 C-4.75 2.6234 -2.6234 4.75 -0 4.75 C2.6234 4.75 4.75 2.6234 4.75 0 L4.75 0 C4.75 -2.6234 2.6234 -4.75 0 -4.75 Z"
+    ><g transform="translate(422.3522,626.2)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.35 C1.2979 -2.35 2.35 -1.2979 2.35 0 L2.35 0 C2.35 1.2979 1.2979 2.35 -0 2.35 C-1.2979 2.35 -2.35 1.2979 -2.35 -0 C-2.35 -1.2979 -1.2979 -2.35 0 -2.35 ZM0 -4.65 C-2.5681 -4.65 -4.65 -2.5681 -4.65 -0 C-4.65 2.5681 -2.5681 4.65 -0 4.65 C2.5681 4.65 4.65 2.5681 4.65 0 L4.65 0 C4.65 -2.5681 2.5681 -4.65 0 -4.65 Z"
     /></g
-    ><g style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5; stroke-miterlimit:1;"
-    ><line y2="583.1333" style="fill:none;" x1="232.5173" x2="433.2054" y1="583.1333"
+    ><g style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3; stroke-miterlimit:1;"
+    ><line y2="643.8" style="fill:none;" x1="175.6592" x2="422.3522" y1="643.8"
     /></g
-    ><g transform="translate(232.5173,583.1333)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(175.6592,643.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(232.5173,583.1333)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(175.6592,643.8)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(433.2054,583.1333)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(422.3522,643.8)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(433.2054,583.1333)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(422.3522,643.8)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g style="fill-opacity:0.702; color-rendering:optimizeQuality; color-interpolation:linearRGB; text-rendering:geometricPrecision; stroke:rgb(97,110,117); stroke-linecap:butt; stroke-miterlimit:1; stroke-opacity:0.702; fill:rgb(97,110,117); stroke-dasharray:1,3; stroke-width:1.3; stroke-linejoin:bevel; image-rendering:optimizeQuality;"
-    ><line y2="613" style="fill:none;" x1="366.3125" x2="366.3125" y1="389"
+    ><g style="fill-opacity:0.702; color-rendering:optimizeQuality; color-interpolation:linearRGB; text-rendering:geometricPrecision; stroke:rgb(95,112,121); stroke-linecap:butt; stroke-miterlimit:1; stroke-opacity:0.702; fill:rgb(95,112,121); stroke-dasharray:1,3; stroke-width:1.4; stroke-linejoin:bevel; image-rendering:optimizeQuality;"
+    ><line y2="679" style="fill:none;" x1="340.125" x2="340.125" y1="415"
     /></g
-    ><g transform="translate(318.0584,344)" style="font-size:16px; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB;"
+    ><g transform="translate(296.5438,390.5)" style="font-size:16px; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB;"
     ><text x="0" xml:space="preserve" y="5.5" style="stroke:none;"
       >Direct</text
     ></g
-    ><g style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="344" style="fill:none;" x1="253.6413" x2="313.5642" y1="344"
+    ><g style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><line y2="390.5" style="fill:none;" x1="260.079" x2="292.0482" y1="390.5"
     /></g
-    ><g transform="translate(283.6028,344)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(276.0636,390.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><circle r="3.5" style="stroke:none;" cx="0" cy="0"
     /></g
-    ><g transform="translate(283.6028,344)" style="stroke-linecap:butt; fill:rgb(0,89,163); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,89,163); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><path style="stroke:none;" d="M0 -2.25 C1.2426 -2.25 2.25 -1.2426 2.25 0 L2.25 0 C2.25 1.2426 1.2426 2.25 -0 2.25 C-1.2426 2.25 -2.25 1.2426 -2.25 -0 C-2.25 -1.2426 -1.2426 -2.25 0 -2.25 ZM0 -4.75 C-2.6234 -4.75 -4.75 -2.6234 -4.75 -0 C-4.75 2.6234 -2.6234 4.75 -0 4.75 C2.6234 4.75 4.75 2.6234 4.75 0 L4.75 0 C4.75 -2.6234 2.6234 -4.75 0 -4.75 Z"
+    ><g transform="translate(276.0636,390.5)" style="stroke-linecap:butt; fill:rgb(0,92,168); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(0,92,168); color-interpolation:linearRGB; stroke-width:2.3;"
+    ><path style="stroke:none;" d="M0 -2.35 C1.2979 -2.35 2.35 -1.2979 2.35 0 L2.35 0 C2.35 1.2979 1.2979 2.35 -0 2.35 C-1.2979 2.35 -2.35 1.2979 -2.35 -0 C-2.35 -1.2979 -1.2979 -2.35 0 -2.35 ZM0 -4.65 C-2.5681 -4.65 -4.65 -2.5681 -4.65 -0 C-4.65 2.5681 -2.5681 4.65 -0 4.65 C2.5681 4.65 4.65 2.5681 4.65 0 L4.65 0 C4.65 -2.5681 2.5681 -4.65 0 -4.65 Z"
     /></g
-    ><g transform="translate(434.4088,344)" style="font-size:16px; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB;"
+    ><g transform="translate(384.9586,390.5)" style="font-size:16px; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB;"
     ><text x="0" xml:space="preserve" y="5.5" style="stroke:none;"
       >Proxy</text
     ></g
-    ><g style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5; stroke-miterlimit:1;"
-    ><line y2="344" style="fill:none;" x1="369.9916" x2="429.9146" y1="344"
+    ><g style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:bevel; stroke-dasharray:8,8; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3; stroke-miterlimit:1;"
+    ><line y2="390.5" style="fill:none;" x1="348.4937" x2="380.4629" y1="390.5"
     /></g
-    ><g transform="translate(399.9531,344)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
+    ><g transform="translate(364.4783,390.5)" style="fill:white; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; color-interpolation:linearRGB; stroke:white;"
     ><path style="stroke:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
-    ><g transform="translate(399.9531,344)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:2.5;"
+    ><g transform="translate(364.4783,390.5)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:2.3;"
     ><path style="fill:none;" d="M-3 -3 L-3 3 L3 3 L3 -3 Z"
     /></g
     ><g style="fill:white; text-rendering:optimizeSpeed; color-rendering:optimizeSpeed; image-rendering:optimizeSpeed; shape-rendering:crispEdges; stroke:white; color-interpolation:sRGB;"
-    ><path style="stroke:none;" d="M716 613 L1017 613 L1017 389 L716 389 Z"
+    ><path style="stroke:none;" d="M641 679 L1011 679 L1011 415 L641 415 Z"
     /></g
     ><g style="fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,38,38); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="613" style="fill:none;" x1="716" x2="1017" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="739.1539" x2="739.1539" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="831.7692" x2="831.7692" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="924.3846" x2="924.3846" y1="613"
-      /><line y2="609.99" style="fill:none;" x1="1017" x2="1017" y1="613"
+    ><line y2="679" style="fill:none;" x1="641" x2="1011" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="669.4615" x2="669.4615" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="783.3077" x2="783.3077" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="897.1539" x2="897.1539" y1="679"
+      /><line y2="675.3" style="fill:none;" x1="1011" x2="1011" y1="679"
     /></g
-    ><g transform="translate(739.1539,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(669.4615,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-11" xml:space="preserve" y="15" style="stroke:none;"
       >-20</text
     ></g
-    ><g transform="translate(831.7692,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(783.3077,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-4" xml:space="preserve" y="15" style="stroke:none;"
       >0</text
     ></g
-    ><g transform="translate(924.3846,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(897.1539,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-8" xml:space="preserve" y="15" style="stroke:none;"
       >20</text
     ></g
-    ><g transform="translate(1017,616.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(1011,682.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-8" xml:space="preserve" y="15" style="stroke:none;"
       >40</text
     ></g
-    ><g transform="translate(866.5001,635.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(826.0002,701.2)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-74" xml:space="preserve" y="15" style="stroke:none;"
       >Stiffness deviation (%)</text
     ></g
     ><g style="fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(38,38,38); color-interpolation:linearRGB; stroke-width:1.3;"
-    ><line y2="613" style="fill:none;" x1="716" x2="716" y1="389"
-      /><line y2="426.3333" style="fill:none;" x1="716" x2="719.01" y1="426.3333"
-      /><line y2="501" style="fill:none;" x1="716" x2="719.01" y1="501"
-      /><line y2="575.6667" style="fill:none;" x1="716" x2="719.01" y1="575.6667"
+    ><line y2="679" style="fill:none;" x1="641" x2="641" y1="415"
+      /><line y2="459" style="fill:none;" x1="641" x2="644.7" y1="459"
+      /><line y2="547" style="fill:none;" x1="641" x2="644.7" y1="547"
+      /><line y2="635" style="fill:none;" x1="641" x2="644.7" y1="635"
     /></g
-    ><g transform="translate(712.8,426.3333)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(637.8,459)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-65" xml:space="preserve" y="5.5" style="stroke:none;"
       >Ground A</text
     ></g
-    ><g transform="translate(712.8,501)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(637.8,547)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-64" xml:space="preserve" y="5.5" style="stroke:none;"
       >Ground B</text
     ></g
-    ><g transform="translate(712.8,575.6667)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
+    ><g transform="translate(637.8,635)" style="font-size:16px; fill:rgb(38,38,38); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; stroke:rgb(38,38,38); color-interpolation:linearRGB;"
     ><text x="-81" xml:space="preserve" y="5.5" style="stroke:none;"
       >Cross spring</text
     ></g
-    ><g style="stroke-linecap:butt; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="426.3333" style="fill:none;" x1="831.7692" x2="744.9423" y1="426.3333"
+    ><g style="stroke-linecap:butt; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:1.4;"
+    ><line y2="459" style="fill:none;" x1="783.3077" x2="676.5769" y1="459"
     /></g
-    ><g transform="translate(744.9423,426.3333)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(676.5769,459)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M-2.4749 -2.4749 L2.4749 2.4749 M-2.4749 2.4749 L2.4749 -2.4749"
     /></g
-    ><g style="stroke-linecap:butt; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="501" style="fill:none;" x1="831.7692" x2="887.3384" y1="501"
+    ><g style="stroke-linecap:butt; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:1.4;"
+    ><line y2="547" style="fill:none;" x1="783.3077" x2="851.6154" y1="547"
     /></g
-    ><g transform="translate(887.3384,501)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(851.6154,547)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M-2.4749 -2.4749 L2.4749 2.4749 M-2.4749 2.4749 L2.4749 -2.4749"
     /></g
-    ><g style="stroke-linecap:butt; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:2.5;"
-    ><line y2="575.6667" style="fill:none;" x1="831.7692" x2="986.1282" y1="575.6667"
+    ><g style="stroke-linecap:butt; fill:rgb(199,207,212); text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; stroke-linejoin:round; stroke:rgb(199,207,212); color-interpolation:linearRGB; stroke-width:1.4;"
+    ><line y2="635" style="fill:none;" x1="783.3077" x2="973.0513" y1="635"
     /></g
-    ><g transform="translate(986.1282,575.6667)" style="stroke-linecap:butt; fill:rgb(97,110,117); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(97,110,117); color-interpolation:linearRGB; stroke-width:1.7;"
+    ><g transform="translate(973.0513,635)" style="stroke-linecap:butt; fill:rgb(95,112,121); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; stroke:rgb(95,112,121); color-interpolation:linearRGB; stroke-width:1.7;"
     ><path style="fill:none;" d="M-2.4749 -2.4749 L2.4749 2.4749 M-2.4749 2.4749 L2.4749 -2.4749"
     /></g
-    ><g style="fill-opacity:0.702; color-rendering:optimizeQuality; color-interpolation:linearRGB; text-rendering:geometricPrecision; stroke:rgb(97,110,117); stroke-linecap:butt; stroke-miterlimit:1; stroke-opacity:0.702; fill:rgb(97,110,117); stroke-dasharray:1,3; stroke-width:1.3; stroke-linejoin:bevel; image-rendering:optimizeQuality;"
-    ><line y2="613" style="fill:none;" x1="831.7692" x2="831.7692" y1="389"
+    ><g style="fill-opacity:0.702; color-rendering:optimizeQuality; color-interpolation:linearRGB; text-rendering:geometricPrecision; stroke:rgb(95,112,121); stroke-linecap:butt; stroke-miterlimit:1; stroke-opacity:0.702; fill:rgb(95,112,121); stroke-dasharray:1,3; stroke-width:1.4; stroke-linejoin:bevel; image-rendering:optimizeQuality;"
+    ><line y2="679" style="fill:none;" x1="783.3077" x2="783.3077" y1="415"
     /></g
-    ><g transform="translate(866.5,366.6)" style="font-size:16px; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB;"
-    ><text x="-79.5" xml:space="preserve" y="5.5" style="stroke:none;"
-      >Excluded by local forces</text
-    ></g
-    ><g transform="translate(10.38,29.66)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
-    ><text x="0" xml:space="preserve" y="17" style="stroke:none;"
+    ><g transform="translate(94.0471,23.3686)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
+    ><text x="0" xml:space="preserve" y="6.5" style="stroke:none;"
       >(a)</text
     ></g
-    ><g transform="translate(352.92,29.66)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
-    ><text x="0" xml:space="preserve" y="17" style="stroke:none;"
+    ><g transform="translate(434.2174,23.3686)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
+    ><text x="0" xml:space="preserve" y="6.5" style="stroke:none;"
       >(b)</text
     ></g
-    ><g transform="translate(695.46,29.66)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
-    ><text x="0" xml:space="preserve" y="17" style="stroke:none;"
+    ><g transform="translate(770.3857,23.3686)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
+    ><text x="0" xml:space="preserve" y="6.5" style="stroke:none;"
       >(c)</text
     ></g
-    ><g transform="translate(103.8,343.82)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
-    ><text x="0" xml:space="preserve" y="17" style="stroke:none;"
+    ><g transform="translate(132.0661,393.6917)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
+    ><text x="0" xml:space="preserve" y="6.5" style="stroke:none;"
       >(d)</text
     ></g
-    ><g transform="translate(622.8,343.82)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
-    ><text x="0" xml:space="preserve" y="17" style="stroke:none;"
+    ><g transform="translate(640.3206,393.6917)" style="font-size:18px; text-rendering:geometricPrecision; image-rendering:optimizeQuality; color-rendering:optimizeQuality; font-family:'Times New Roman'; color-interpolation:linearRGB; font-weight:bold;"
+    ><text x="0" xml:space="preserve" y="6.5" style="stroke:none;"
       >(e)</text
     ></g
   ></g

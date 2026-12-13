@@ -139,23 +139,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F20_envelope_decomposition.emf",
-      "sha256": "7c5c53f83bd81d1e6995b1b5fdf17522182cb3e02823e0907811f8423edcabc5",
-      "bytes": 212924
+      "sha256": "996678e773005515c36bda905b568b1f47b2e75f95cccedded0e4b5865fc420c",
+      "bytes": 221580
     },
     {
       "path": "02_分析代码与数据/figures/F20_envelope_decomposition.fig",
-      "sha256": "a7324697509e7333e38463086ae5888d16f9519c32b393a96a6694acac55b991",
-      "bytes": 133549
+      "sha256": "a763677d63e42e8e198046ea695424574ecfe70e03a240b67b982b69b35f2f30",
+      "bytes": 135375
     },
     {
       "path": "02_分析代码与数据/figures/F20_envelope_decomposition.pdf",
-      "sha256": "910118df83ca70bee87d1aeb8a8f84d4871ef3d4606a5ab31186eff316a2d2e3",
-      "bytes": 57130
+      "sha256": "85746eb3f8196caa955e99a29c91095836c4558f49dfabdf41e552fe34974b9f",
+      "bytes": 57487
     },
     {
       "path": "02_分析代码与数据/figures/F20_envelope_decomposition.svg",
-      "sha256": "e8ec76fac71a1194ba98fa905a5a0ab05bd09bbfa4d7c6e2c879b95faf608d5a",
-      "bytes": 181938
+      "sha256": "36c7402b82b4ee9613a54add8b171b72ac53b48b32308aa5b5fef0216d179b9e",
+      "bytes": 184490
     },
     {
       "path": "02_分析代码与数据/figures/F20_envelope_decomposition_data.csv",
@@ -199,23 +199,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F22_resistance_exposure_interaction.emf",
-      "sha256": "91b580c5f46658cbcae2c9d1abdf9e952a998aa8a8a9f1b5ec8834b68e7c8e96",
-      "bytes": 163508
+      "sha256": "0cd2f7ea354c2475ffb8de40be8d8d9c426cce6507d1fc6f85a8d8bf885654ee",
+      "bytes": 167800
     },
     {
       "path": "02_分析代码与数据/figures/F22_resistance_exposure_interaction.fig",
-      "sha256": "3cca032f5a24ccfb4443614ab9afeb6c653135e07a4a00f4dba0d547212404f0",
-      "bytes": 199095
+      "sha256": "4d00e36265125d96d3b0d263e406f421a66e9be6103b8e421f9029322431926e",
+      "bytes": 201542
     },
     {
       "path": "02_分析代码与数据/figures/F22_resistance_exposure_interaction.pdf",
-      "sha256": "0abf66b7bcceede47a5574d43b410203aa18639342b381f974d03a48f33737c4",
-      "bytes": 60587
+      "sha256": "11c6e086e9bd5e3daec95e1e71d47563cda6a5fb64c34653221cba2ddfeb6a2a",
+      "bytes": 63421
     },
     {
       "path": "02_分析代码与数据/figures/F22_resistance_exposure_interaction.svg",
-      "sha256": "6abc1551b8674946bd1f67ad3edb64c8c08b793c011d782d14604aba8774a9d7",
-      "bytes": 190575
+      "sha256": "880b70e0d47848e727b273c662729d2d8f21b76c2bedb1173ab28b018a357564",
+      "bytes": 196860
     },
     {
       "path": "02_分析代码与数据/figures/F22_resistance_exposure_interaction_data.csv",
@@ -229,23 +229,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F23_weld_definition_sensitivity.emf",
-      "sha256": "c4dc5b14fa73d3de1155e80614ba74509f8351b9003f127260d006a1f2564156",
-      "bytes": 148724
+      "sha256": "4327eaf4d07333454fe1a418e5c024bdacb3fcee6aa66b9c83d9b0bba772be7b",
+      "bytes": 149924
     },
     {
       "path": "02_分析代码与数据/figures/F23_weld_definition_sensitivity.fig",
-      "sha256": "f44364b467e3f4667c10f10b050aebc3aa94a40215b2e58e5d631507b94eda98",
-      "bytes": 124998
+      "sha256": "7b290a97bc18512eea63f507944c077d3b28d2b730695a0aa3c15b4751a6896a",
+      "bytes": 129587
     },
     {
       "path": "02_分析代码与数据/figures/F23_weld_definition_sensitivity.pdf",
-      "sha256": "81ad45cbb3bd9952ec3ffd07e311fb0b6e51eea61fb86aa9e2048884949325d8",
-      "bytes": 65980
+      "sha256": "6e0ce8dc3cba21e3721820a0478725dd23f37b2bbab0548fa3f42323f8aadc19",
+      "bytes": 66242
     },
     {
       "path": "02_分析代码与数据/figures/F23_weld_definition_sensitivity.svg",
-      "sha256": "e9a16fcc2433c0fc19722ebc30d4bd454164e2ec1fcf3a32c8fae25ae94041c4",
-      "bytes": 636553
+      "sha256": "0dcdbe3c04e59c92fb57973e648d9dec95a62455e17780664cc8c7fb169a3f7f",
+      "bytes": 655619
     },
     {
       "path": "02_分析代码与数据/figures/F23_weld_definition_sensitivity_data.csv",
@@ -314,23 +314,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F26_discrete_preload_states.emf",
-      "sha256": "2ac77463ea9656fdde7a4b0ab3ee7af9d21f0a4f748058c91eba536114df0392",
-      "bytes": 108184
+      "sha256": "974b4a1b8fc68fa58853559d913163e966729c56b38232a8665c27cc636c95ab",
+      "bytes": 100068
     },
     {
       "path": "02_分析代码与数据/figures/F26_discrete_preload_states.fig",
-      "sha256": "646373ac0f130b86feaf79156b06e83ddedd7a37d30b339d879d7fa9dba92bd7",
-      "bytes": 161474
+      "sha256": "8867b449f1b13abe830b70a5491f4c8f449050cb391cef9a178dad89b2b83f20",
+      "bytes": 163739
     },
     {
       "path": "02_分析代码与数据/figures/F26_discrete_preload_states.pdf",
-      "sha256": "c821f5882df1ee568de63fd278574cee9c1d7f539e93f04bbdd39819f798e124",
-      "bytes": 58052
+      "sha256": "4d2ab3df00de1853e034803aa423865bfad2c0a3aca654930765315524778709",
+      "bytes": 58107
     },
     {
       "path": "02_分析代码与数据/figures/F26_discrete_preload_states.svg",
-      "sha256": "e2d928c82d17e9bb57e06dacd35daf6c97ec96fcde746efbbaa7b23bfbf48009",
-      "bytes": 144846
+      "sha256": "1758e558d7aecf5dfcd635a4900635ff500024b49e66a8739d956ac0a572bff8",
+      "bytes": 141522
     },
     {
       "path": "02_分析代码与数据/figures/F26_discrete_preload_states_data.csv",
@@ -339,23 +339,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F27_branch_mapping_scope.emf",
-      "sha256": "6d4fc4a407c085355dbddb4d10e2d22e6f0ed8090a53ecb781a95327bdd24812",
-      "bytes": 275896
+      "sha256": "dd084fe709e13be26498765ca184c21388f768723a2c6316cf9ff7ef4c5de975",
+      "bytes": 272184
     },
     {
       "path": "02_分析代码与数据/figures/F27_branch_mapping_scope.fig",
-      "sha256": "cb7945eab2eec3bce177f9c25e90ed054e785b5e0e67d3a471112930b89e6ae7",
-      "bytes": 258020
+      "sha256": "0398b731fc0e99dd884c08302ee041e68723381f5d755c0723fac030dc810204",
+      "bytes": 260926
     },
     {
       "path": "02_分析代码与数据/figures/F27_branch_mapping_scope.pdf",
-      "sha256": "fb7b5b40895a812c0ba27587e6acaf5a64019c8088bd9549766e998a7e70d010",
-      "bytes": 63186
+      "sha256": "d8ed24d912c8428df5ab4834809a33fabe049ecaff1301e6773ffeb5c2f7a734",
+      "bytes": 63187
     },
     {
       "path": "02_分析代码与数据/figures/F27_branch_mapping_scope.svg",
-      "sha256": "1149f8bd755064afeace0533ad3c93593173a0c162c43116c698090fedd2dac5",
-      "bytes": 1465963
+      "sha256": "889d0eedbd2cf206f53a484af0655470b28556df940329786853c738368fa28f",
+      "bytes": 1464802
     },
     {
       "path": "02_分析代码与数据/figures/F27_branch_mapping_scope_data.csv",
@@ -364,23 +364,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.emf",
-      "sha256": "4e8cf5ed16f1b1e1bacf4a917bf3fff873fbcc18ff0ae3cd5c2d42acf185654b",
-      "bytes": 152164
+      "sha256": "423a3d2796376db34cab9f6d887298d0d0976ab13f3c3d073dea7db824722c14",
+      "bytes": 152224
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.fig",
-      "sha256": "4e175976154015661c8a10fb0d41438383683a473333881f04970e134e190bc8",
-      "bytes": 67111
+      "sha256": "23fcb677b063709f7c70cd472d69d564958fd95cfbd081913f29a24764304647",
+      "bytes": 66944
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.pdf",
-      "sha256": "22a69024424d0b1976691054b96b1fd570c9189f1e0550e0fb7a61f697496229",
-      "bytes": 72182
+      "sha256": "cd628b01785d908937c88d43cd670f9488a523a4d915ed270aefb2a10c288ae2",
+      "bytes": 72811
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture.svg",
-      "sha256": "552f631b29aa92f1c285c2c1d90ef70097c639a0f3752e4c8579bdcd2eaf6e3c",
-      "bytes": 332635
+      "sha256": "faa6b41a4c7ba19b00d127effee9ff3d9f9b6799d88bb388310dbf80e32c7b24",
+      "bytes": 338572
     },
     {
       "path": "02_分析代码与数据/figures/F28_pointwise_spectrum_mixture_data.csv",
@@ -389,23 +389,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.emf",
-      "sha256": "6e23548ab6a28c614470da32d60ab4444f216e67e69a92e8aa929a3155cebe2c",
-      "bytes": 215484
+      "sha256": "6e6025093fe6cb2019c9352d90eb7c4c4be515c670d091001dbd52a3d180c19e",
+      "bytes": 293144
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.fig",
-      "sha256": "ae4541da896569c949c4bb2cf52d823f854a5edc685ddc45e7fa0832d923cfc5",
-      "bytes": 70427
+      "sha256": "dfa1683ad236a4adec1457f8f8269f85f24bd73c10f340212d39211b86324d55",
+      "bytes": 77835
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.pdf",
-      "sha256": "8c2d95b124659c5c3138c77dec7bbb9cfcfad05acafcf8329502be42a89f034c",
-      "bytes": 72103
+      "sha256": "cc8ac7587d7f603ff22fb7e52aa2358454799e2703e2884c7a1c0ad49eb39965",
+      "bytes": 77527
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition.svg",
-      "sha256": "5f406e0c347827768c4f39055d1be523131df59a22157c89aa8b40f58ed7afcc",
-      "bytes": 338916
+      "sha256": "929ae08b16ba2434371449e522c46b10d11f48c3522cc22e40212258d6db3c93",
+      "bytes": 412393
     },
     {
       "path": "02_分析代码与数据/figures/F29_point_and_group_competition_data.csv",
@@ -449,23 +449,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/F31_weight_distance_and_migration.emf",
-      "sha256": "7726109d8fa66691880aaa22c55ee935575ec186f8f15393fe7d4ba06108bd60",
-      "bytes": 207432
+      "sha256": "a8212e21632454b47e5ae5ba8858c7ec8f09ec86b0ac1c11779b42e6943db775",
+      "bytes": 234568
     },
     {
       "path": "02_分析代码与数据/figures/F31_weight_distance_and_migration.fig",
-      "sha256": "9b18476764e7de156e6ea98407cd2cae3ea1e5760b6b58112f8550f81fa97bd9",
-      "bytes": 69273
+      "sha256": "6dd385915c10236bd596ffaa8d74ca6c93bc4f2128443c39c2d4993a51a4a345",
+      "bytes": 71484
     },
     {
       "path": "02_分析代码与数据/figures/F31_weight_distance_and_migration.pdf",
-      "sha256": "bb22f2ebb26da8ce8cd0b4628a2f16a2b5c138fcd8cbcab60d76f85fbbd78210",
-      "bytes": 90565
+      "sha256": "ca305f99b0e6d13e3673148a10eb8870d0203ad1602321bfe44d2b6eb41001bf",
+      "bytes": 91380
     },
     {
       "path": "02_分析代码与数据/figures/F31_weight_distance_and_migration.svg",
-      "sha256": "e87e967b94d19e7863cb24b37517a9308a614aa5a6969bedf822e9c3d8f70b20",
-      "bytes": 174258
+      "sha256": "4912342dfa489f77ba7499ced8ce39f48b0534889fa1486e5e0f0ff6e8dba6bc",
+      "bytes": 183296
     },
     {
       "path": "02_分析代码与数据/figures/F31_weight_distance_and_migration_data.csv",
@@ -479,23 +479,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.emf",
-      "sha256": "4cc45590acb8ca1a321c1a4026ad74bd3965c776c2abd248e009fceb08fb84b5",
-      "bytes": 140448
+      "sha256": "2441b7a2c913d92e4afc2411c0e5706d25f4661eddcad86794ddf583a693f230",
+      "bytes": 142456
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.fig",
-      "sha256": "cb50bd67c3b33b3cb4c45f3c2d5b1c37292f0c454c1dda75753ea09fa7be41cf",
-      "bytes": 116000
+      "sha256": "ad4a3db9b2377c30bc4ec8f9437d430b798c379d9ca2a3887e2f6da84db9fd85",
+      "bytes": 117848
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.pdf",
-      "sha256": "757272ac269241412930f953ccc68cf89aaaf461830dd7a88e9774fb0b73da79",
-      "bytes": 65703
+      "sha256": "0f936194ce1437fea9cf4a56a7e8eac9fe59ea05837885c87b7590805747b3a8",
+      "bytes": 67761
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.svg",
-      "sha256": "e196b5f7b30535286dc6b239d97d709f30c0662deae91c95d430afbc47f55723",
-      "bytes": 637337
+      "sha256": "9f0ade53a188a45032ecc3d26230c1317bff6035f34a772c8af111f46cb5e0d0",
+      "bytes": 655614
     },
     {
       "path": "02_分析代码与数据/figures/M22_condition_map.csv",
@@ -504,23 +504,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/M22_three_group_stability_and_selective_perturbations.emf",
-      "sha256": "1ab407d809f6907fa5af397a2d15d396fa26470969a0661f1b6798b3d5911b2a",
-      "bytes": 330944
+      "sha256": "d9a10a1db9f658796937f4767576a1b85cc04f7e490f5be74b22d99b2b3416e9",
+      "bytes": 267356
     },
     {
       "path": "02_分析代码与数据/figures/M22_three_group_stability_and_selective_perturbations.fig",
-      "sha256": "d19b3499b60a730d8b994df3131985d5d558bd4bda5d7ce6d75517c9869a2947",
-      "bytes": 210425
+      "sha256": "a21eb8bd07f24b663111372d857a1a334a85a229e2b0edd9afef94c9640fbe19",
+      "bytes": 213766
     },
     {
       "path": "02_分析代码与数据/figures/M22_three_group_stability_and_selective_perturbations.pdf",
-      "sha256": "cb5410e730d33e4329f39405435cbd14f3d42182dd1819ee0041d1e49e0488f7",
-      "bytes": 71890
+      "sha256": "197419f0ca1bcea3c17aace61cbfb2fd2181a944a53ec3ef90d4a5fdd8126f6f",
+      "bytes": 72259
     },
     {
       "path": "02_分析代码与数据/figures/M22_three_group_stability_and_selective_perturbations.svg",
-      "sha256": "75448e67a22e18a16d0a126af70ad4d7e332f02cc79a39fea111703425c5ca40",
-      "bytes": 327810
+      "sha256": "b87da3a66f86cdcdf545a3185100bf34526a08bdf57366d5debc75bfea794f7c",
+      "bytes": 296654
     },
     {
       "path": "02_分析代码与数据/results/formal/branches.csv",
@@ -979,23 +979,23 @@
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.emf",
-      "sha256": "553550d9b80ff5816aa7764498e86b67a96b8eb57163df3a37edeb40ae5a89f7",
-      "bytes": 164196
+      "sha256": "a9accd94b8e0a319285952b795e7eb8e6eaa14cce93da794292e96946364817d",
+      "bytes": 193492
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.fig",
-      "sha256": "d53df6dff1ad580a2d9ab8e8e034307cd528fc7f3d574ff4ec5553d982217644",
-      "bytes": 36633
+      "sha256": "146a27361a0ef7ac0ea41253886abacbf9702e406c6eb9a5962c97ff7bca39da",
+      "bytes": 36984
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.pdf",
-      "sha256": "edaba67e6a7cd9cd7010a0b26edfafe1d17082643a8f5fcd0b5c51ff70c9bfd8",
-      "bytes": 54788
+      "sha256": "9e3d5b95ebadc182772d2ba206322e0895d4eaeab3189a3d0b7c53f18569fec0",
+      "bytes": 52665
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.svg",
-      "sha256": "d3fba426243e30f7fc90ef60fd6a19b65fb0dfe22dc00adf82efcfff91f63337",
-      "bytes": 131789
+      "sha256": "67bd0120f47e5af6afa201c13937e68a696e25f4a1f83aa25caadf29a622aee1",
+      "bytes": 156325
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_side_rank_discrete_distribution.csv",
@@ -1124,53 +1124,53 @@
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F36_exposure_damage_concentration.emf",
-      "sha256": "e4684e985003effa7af854995be65810f94076051c3257e38d7fae3d4f7a3770",
-      "bytes": 1946692
+      "sha256": "fee714925b9f06e1f5be187e7ece3e6a67feb46e83a1e946f5084673664c8f26",
+      "bytes": 1975968
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F36_exposure_damage_concentration.fig",
-      "sha256": "860a3ca15b56a379864a316ba88034ffaa70f3706ab092edaafb101bb455bce0",
-      "bytes": 781687
+      "sha256": "87a732401cc1a5cd987f0374cdaaceb7548fb9d105e89dc34457975126758d8f",
+      "bytes": 813103
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F36_exposure_damage_concentration.pdf",
-      "sha256": "f8f973bd846dcb887ebadf38c7f39ae1a0124c94aea0df2a15a662eeabccef2b",
-      "bytes": 758532
+      "sha256": "698dd4bfa937f51f1aff29159d95b21122151f1be620e0cfbc8d30c449a17a29",
+      "bytes": 760384
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F36_exposure_damage_concentration.png",
-      "sha256": "57223040b530806382cf7357b72ab4630437395c5d588c74bd15eb06d8ed9c16",
-      "bytes": 166985
+      "sha256": "cbb8d25165e59b824f4c05a9fada7fc03324dafb9518854f8d715af7d025d475",
+      "bytes": 443834
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F36_exposure_damage_concentration.svg",
-      "sha256": "4556c6b27584b1ed00c4cd975c5c4d2f5ebae5638cc51311c9a6a42cfaf6c6d6",
-      "bytes": 1902211
+      "sha256": "80a29cfabdf48a746f770e8ae14933610b80ca274b5800b7d5e86ec1723df102",
+      "bytes": 1944328
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F37_population_spectrum_overlap.emf",
-      "sha256": "a7d50ea26f8f1b6bb9512de6df2a732795d11a5c2d54dcbcf30f2abbfd056e28",
-      "bytes": 1479564
+      "sha256": "391166a6c97666edbc3520f3ef254555b7cae1630d8307f457547dc126097f73",
+      "bytes": 1524048
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F37_population_spectrum_overlap.fig",
-      "sha256": "e03f11e177688680969af2da75d8c72560e5022587cf30e4e274d8470938b5b5",
-      "bytes": 167834
+      "sha256": "54fbe5d86914d9f908c77e44f10986677f42d2e6a82cefc57dca3c2f2e4c5b8e",
+      "bytes": 219680
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F37_population_spectrum_overlap.pdf",
-      "sha256": "6faa5c64489ed6627628bc0fd43c11e87e437d39bc7c190c508d256baba37eca",
-      "bytes": 98167
+      "sha256": "96ea694158d69e0b546830e89b6df7299629dc5b3de6104b05f1a0e208d3a944",
+      "bytes": 99085
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F37_population_spectrum_overlap.png",
-      "sha256": "0ff7a1c400fdfb051d205d159b1749cf64813137a2a8ac06fad4ae9ac382d266",
-      "bytes": 115724
+      "sha256": "ef3d68821eae2dadb503c61e4b1a16ad12741db3ed3818d26a568f8bec2a4f18",
+      "bytes": 322132
     },
     {
       "path": "13_谱暴露与损伤集中/figures/F37_population_spectrum_overlap.svg",
-      "sha256": "a1f7e121ec42c3240f2b24de6941ea97686b9bcf54ff9ee1917878a4ddf944e6",
-      "bytes": 1094402
+      "sha256": "6c8d841868fc45e3be1d9e7213741aa9bb6c29fe08de961d59db57ed156f5591",
+      "bytes": 1435680
     },
     {
       "path": "14_循环激活机制/activation_summary_counts.csv",
@@ -1214,28 +1214,28 @@
     },
     {
       "path": "14_循环激活机制/figures/F38_endpoint_matched_cutoff_activation.emf",
-      "sha256": "8da3ed985ffc8949fa0a9b313df1a9f14df04682013b7c9d33b38b1db125c34b",
-      "bytes": 8295224
+      "sha256": "799dbcb0ed6436f0913cb33d6f61f3fa13628873a391b370cbcd060f4ff92460",
+      "bytes": 11035412
     },
     {
       "path": "14_循环激活机制/figures/F38_endpoint_matched_cutoff_activation.fig",
-      "sha256": "8ff5bbff238cc9a375d3673a95448b8ae108c7077681d3ed9e43bf061a2d8208",
-      "bytes": 755426
+      "sha256": "0c578a75a8e1a58e99ed134abd36876cd27ca7d97dde2fe1c9f6818959954c03",
+      "bytes": 759310
     },
     {
       "path": "14_循环激活机制/figures/F38_endpoint_matched_cutoff_activation.pdf",
-      "sha256": "c91a55a525390e2c35bed61d88bfdf9c545f58a9d3101bcf59449fdc3faa9827",
-      "bytes": 430799
+      "sha256": "2b3391c60fa3bc66c4c69bc9d7dd5f260a2ccf38aa2475003e62c9979bc174d8",
+      "bytes": 430746
     },
     {
       "path": "14_循环激活机制/figures/F38_endpoint_matched_cutoff_activation.png",
-      "sha256": "c18a42756f890531081c019497c33cecee0f079d8cf92ffb52082d626b9c7f59",
-      "bytes": 273963
+      "sha256": "f5bd862b85a80bd85fcaedabf8b7a3f0cfc283b4cabf1067207ffda558d7c29d",
+      "bytes": 782578
     },
     {
       "path": "14_循环激活机制/figures/F38_endpoint_matched_cutoff_activation.svg",
-      "sha256": "130f7fb566b105e7e59f47f183ab208b641bc5c9f7853337bb2cb8dfb3965fdd",
-      "bytes": 4870056
+      "sha256": "eadd3b6d15bd728418ea3f7cb2c34befc16f46b43e83a3c3bb4cc3f0ef5eb45b",
+      "bytes": 5407787
     },
     {
       "path": "14_循环激活机制/raw_sources/bundle_manifest.json",
@@ -1319,7 +1319,7 @@
     }
   ],
   "files_count": 263,
-  "total_bytes": 203617548,
+  "total_bytes": 208672482,
   "expected_csvs": [
     {
       "path": "02_分析代码与数据/results/formal/branches.csv",

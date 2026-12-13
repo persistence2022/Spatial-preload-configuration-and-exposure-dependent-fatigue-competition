@@ -25,3 +25,12 @@ The 21-state reference block runs from +5 to −5 and back to +5. The two repeat
 The two tables in `Finite_load_paths` give the cell mean, range, signed moment per unit load coordinate and the ordered state coordinates for each separate cycle. State indices are zero based. A repeated boundary state belongs to both cycles. Use the moment per unit coordinate for the corresponding axis. The two axes represent separate histories.
 
 Use the fatigue relationships in Numerical_Tables/Fatigue_parameters.json. The weld station populations and the DNV directional search are specified in Baseline_Data/Data026 and Baseline_Data/Data032. Geometry and sampling labels in the individual configuration records describe their associated cases.
+
+
+## Uniform reference for the cycle comparison
+
+The three uniform decks in Numerical_Tables/Finite_element_inputs.zip use 30 service steps. Figure 9 compares the spatial layouts with a separate uniform layout at a nominal preload ratio of 0.60 on exactly the same four service ramps. From the Data and Code directory, run
+
+    python -B Spatial_Comparisons/uniform_reference.py --output kk_r060_monotone0125_full.inp
+
+This command requires Python 3.11 or later and an unused output path. It replaces only the 24 main-bolt preload commands in each spatial input by 558600 N. Both reconstructions must agree byte for byte and match the original four-ramp input digest. The cycle comparison uses paired half cycles in Baseline_Data/Data022. Rebuilding the input requires no finite-element solve.

@@ -15,7 +15,7 @@
         "d",
         "e"
       ],
-      "title": "Fatigue assessment of the bolted-welded KK joint.",
+      "title": "Fatigue assessment of a bolted-welded KK joint.",
       "scientific_purpose": "Connect prescribed equilibrated preload states and contact response to fixed-point fatigue accumulation, hierarchical decisions, exact exposure and targeted verification.",
       "direct_evidence": "24 main and 72 side bolts are separated from weld paths and spectrum-weighted evaluation.",
       "related_figures": [
@@ -60,6 +60,7 @@
         "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/methodology_layout.json"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/publish.py",
         "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/build_methodology.py",
         "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/draw_methodology.ps1",
         "Data and Code/Research_Assets/04_方法与机制图/Methodology_Source/finalize_methodology.py",
@@ -67,7 +68,7 @@
       ],
       "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "Native Microsoft PowerPoint editing and export use the scripts and retained editable geometry in Methodology_Source. Canvas and mathematical objects are preserved in Figure01.pptx.",
+      "reconstruction_note": "Use the registered PowerPoint source and the publication entry in Artwork_Layout. Supporting scripts reconstruct the constituent objects.",
       "caption_entry": "Figure 1"
     },
     {
@@ -99,6 +100,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure02.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure02.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure02.svg"
         }
       ],
       "source_files": [
@@ -193,6 +202,7 @@
         "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/plot_values.json"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/publish.py",
         "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/build_figure3.py",
         "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/draw_figure3.ps1",
         "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/finalize_figure3.py",
@@ -202,7 +212,7 @@
         "Data and Code/Research_Assets/04_方法与机制图/Fatigue_Framework_Source/extract_candidates.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "Native Microsoft PowerPoint editing uses retained source objects, native charts with embedded workbooks and native Office equations. The numerical examples are reproduced by extract_candidates.py.",
+      "reconstruction_note": "Use the registered PowerPoint source and the publication entry in Artwork_Layout. Supporting scripts reconstruct the constituent objects.",
       "caption_entry": "Figure 3"
     },
     {
@@ -213,7 +223,7 @@
         "a",
         "b"
       ],
-      "title": "Signed moment redistribution at the first positive and negative peaks.",
+      "title": "Signed moment redistribution.",
       "scientific_purpose": "Signed load sharing is direction dependent and can exceed the unit interval.",
       "direct_evidence": "At r=0.3 the positive-branch bolt and contact shares are 1.263545 and -0.263540, versus 0.021211 and 0.978794 on the negative branch.",
       "related_figures": [
@@ -232,6 +242,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure04.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure04.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure04.svg"
         }
       ],
       "source_files": [
@@ -302,6 +320,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure05.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure05.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure05.svg"
         }
       ],
       "source_files": [
@@ -356,7 +382,7 @@
         "b",
         "c"
       ],
-      "title": "Weld amplification.",
+      "title": "Weld damage amplification under the finite block.",
       "scientific_purpose": "Largest relative weld amplification is not the same as greatest fatigue severity.",
       "direct_evidence": "DNV has 752 increasing and 644 decreasing fixed points. IIW has 759 increasing and 653 decreasing points. The largest log10 gains, 3.7666 and 5.2197, occur at pooled normalized severities 1.4827e-11 and 5.5823e-12.",
       "related_figures": [
@@ -375,6 +401,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure06.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure06.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure06.svg"
         }
       ],
       "source_files": [
@@ -425,7 +459,7 @@
         "c",
         "d"
       ],
-      "title": "Amplification and envelope selection at nominal main-bolt preload ratio 0.30 relative to 1.00.",
+      "title": "Damage amplification at nominal main-bolt preload ratio 0.30 relative to 1.00.",
       "scientific_purpose": "Group competition changes through both response ratios and within-bolt-population selection.",
       "direct_evidence": "Across 42 paired weld definitions, the main-bolt growth is positive in every pair but the competition index change has 12 positive and 30 negative signs. Five group-sign changes occur.",
       "related_figures": [
@@ -444,6 +478,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure07.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure07.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure07.svg"
         }
       ],
       "source_files": [
@@ -533,7 +575,7 @@
         "c",
         "d"
       ],
-      "title": "Spatial information at nominally matched 45°/225° layouts.",
+      "title": "Moving the weak sector from 45° to 225° at the same nominal mean preload and histogram.",
       "scientific_purpose": "A coarse nominal summary cannot preserve all spatial-preload decision targets.",
       "direct_evidence": "The ratio of bolt to weld damage increases in all 12 comparisons. Peak damage decreases in eight. Independent ±10% damage bounds preserve all 12 relative increases and the four W3 increases in peak damage.",
       "related_figures": [
@@ -551,6 +593,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure08.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure08.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure08.svg"
         }
       ],
       "source_files": [
@@ -643,7 +693,7 @@
         "c",
         "d"
       ],
-      "title": "Matched-half-cycle activation.",
+      "title": "Activation of matched EC3 half-cycles.",
       "scientific_purpose": "Fatigue activation can change without a changed turning-point topology.",
       "direct_evidence": "For selected active-changing points, U-to-45 has 5782 changes and U-to-225 has 5853. Topology is unchanged for 5781 and 5827 respectively. There are 23270 paired half cycles and 94 unpaired inactive ones.",
       "related_figures": [
@@ -662,6 +712,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure09.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure09.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure09.svg"
         }
       ],
       "source_files": [
@@ -696,7 +754,9 @@
         "Data and Code/export_registered_figure_pdfs.m",
         "Data and Code/export_pdf_with_embedded_fonts.m"
       ],
-      "data_generation_code_paths": [],
+      "data_generation_code_paths": [
+        "Data and Code/Spatial_Comparisons/uniform_reference.py"
+      ],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
       "caption_entry": "Figure 9"
@@ -710,7 +770,7 @@
         "b",
         "c"
       ],
-      "title": "Resistance–route interaction.",
+      "title": "Resistance and exposure effects on C=ln(Db/Dw) with Db=max(Dm,Ds).",
       "scientific_purpose": "Resistance and mapping-route choices alter classified demand under comparable stated inputs.",
       "direct_evidence": "The matrix contains 126 related conditions. Eighty-four matched route/resistance contrasts have a maximum magnitude of 2.010884886 in the logged contrast.",
       "related_figures": [
@@ -729,6 +789,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure10.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure10.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure10.svg"
         }
       ],
       "source_files": [
@@ -818,7 +886,7 @@
         "c",
         "d"
       ],
-      "title": "Exposure and damage concentration over 1516 cells.",
+      "title": "Exposure and damage concentration across 1516 cells.",
       "scientific_purpose": "Frequent source bins need not dominate fatigue damage at selected controlling points.",
       "direct_evidence": "The 16 most frequent bins carry 40.8234 percent of total counts but at most 4.4712e-7 of damage share in the selected views. Effective damage-bin counts range from 2.6283 to 162.976 and the bins covering 90 percent of damage range from 4 to 263.",
       "related_figures": [
@@ -836,6 +904,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure11.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure11.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure11.svg"
         }
       ],
       "source_files": [
@@ -890,7 +966,7 @@
         "e",
         "f"
       ],
-      "title": "Population-specific source allocations.",
+      "title": "Population differences in damage allocation.",
       "scientific_purpose": "Bolt and weld populations can be driven by different portions of the same frequency table.",
       "direct_evidence": "For 36 matched conditions, main-to-weld overlap ranges from 0.002325 to 0.835706. Total-variation distance and signed allocation maps resolve how damage is assigned.",
       "related_figures": [
@@ -908,6 +984,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure12.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure12.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure12.svg"
         }
       ],
       "source_files": [
@@ -959,7 +1043,7 @@
         "b",
         "c"
       ],
-      "title": "Exposure mixing before maximisation.",
+      "title": "Mixing exposure before selecting the critical point.",
       "scientific_purpose": "Endpoint-controller shortcuts can miss interior material-point migration.",
       "direct_evidence": "Across 48 full-point families, 67 controller intervals include 16 switching families and 19 internal switches. The largest shortcut discrepancy is 49.7399926774 percent at lambda=0.9999481909037348.",
       "related_figures": [
@@ -977,6 +1061,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure13.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure13.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure13.svg"
         }
       ],
       "source_files": [
@@ -1067,7 +1159,7 @@
         "d",
         "e"
       ],
-      "title": "Population control over the complete weight family.",
+      "title": "Population control across exposure mixtures.",
       "scientific_purpose": "Within-population migration does not imply between-population reversal.",
       "direct_evidence": "Thirty-six three-group families have 76 exact intervals, with 30 weld-controlled and 6 bolt-controlled families and no group reversal along the specified mixtures.",
       "related_figures": [
@@ -1086,6 +1178,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure14.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure14.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure14.svg"
         }
       ],
       "source_files": [
@@ -1160,7 +1260,9 @@
         "Data and Code/export_registered_figure_pdfs.m",
         "Data and Code/export_pdf_with_embedded_fonts.m"
       ],
-      "data_generation_code_paths": [],
+      "data_generation_code_paths": [
+        "Data and Code/Spatial_Comparisons/joint_hotspots.py"
+      ],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
       "caption_entry": "Figure 14"
@@ -1175,7 +1277,7 @@
         "c",
         "d"
       ],
-      "title": "Structured classification margins for Dm, Ds and Dw, bounded by D~g∈[(1-ε)Dg,(1+ε)Dg] with 0≤ε<1.",
+      "title": "Classification margins for Dm, Ds and Dw under D~g∈[(1-ε)Dg,(1+ε)Dg] with 0≤ε<1.",
       "scientific_purpose": "Classification sensitivity depends on which group is uncertain and on dependence structure.",
       "direct_evidence": "At 5 percent independent multiplicative bounds, 4 conditions are stably bolt controlled, 101 stably weld controlled and 21 unresolved. At 10 percent the counts are 4,98,24. Ten-percent independent/main/side/weld/shared perturbations give 24,1,20,21,0 unresolved cases.",
       "related_figures": [
@@ -1196,6 +1298,14 @@
         {
           "format": "fig",
           "path": "Figures/Main/Figure15.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure15.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure15.svg"
         }
       ],
       "source_files": [
@@ -1301,6 +1411,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS01.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS01.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS01.svg"
         }
       ],
       "source_files": [
@@ -1372,6 +1490,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS02.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS02.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS02.svg"
         }
       ],
       "source_files": [
@@ -1444,6 +1570,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS03.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS03.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS03.svg"
         }
       ],
       "source_files": [
@@ -1495,7 +1629,7 @@
         "b",
         "c"
       ],
-      "title": "Changes in bolt–weld competition across three nominal main-bolt preload ratios.",
+      "title": "Bolt–weld competition at three nominal main-bolt preload ratios.",
       "scientific_purpose": "Discrete preload reductions need not produce a monotone competition-index change.",
       "direct_evidence": "The r=1 to 0.6 and r=0.6 to 0.3 contrasts can have opposite signs under the compared conditions.",
       "related_figures": [
@@ -1512,6 +1646,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS04.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS04.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS04.svg"
         }
       ],
       "source_files": [
@@ -1618,6 +1760,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS05.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS05.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS05.svg"
         }
       ],
       "source_files": [
@@ -1724,6 +1874,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS06.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS06.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS06.svg"
         }
       ],
       "source_files": [
@@ -1796,6 +1954,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS07.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS07.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS07.svg"
         }
       ],
       "source_files": [
@@ -1878,6 +2044,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS08.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS08.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS08.svg"
         }
       ],
       "source_files": [
@@ -1945,6 +2119,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS09.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS09.emf"
         }
       ],
       "source_files": [
@@ -1967,6 +2145,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS03/Figure_S03.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -1976,7 +2156,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS05/build_Fig18_contact_sampling.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S9"
     },
     {
@@ -1989,7 +2169,7 @@
         "c",
         "d"
       ],
-      "title": "Sensitivity of local damage and population control to temporal resolution.",
+      "title": "Resolution effects on fatigue damage.",
       "scientific_purpose": "Stable group control does not establish full-path pointwise accuracy.",
       "direct_evidence": "Full and endpoint-sampled group maxima agree, but one significant weld-point damage error is 5.1678 percent. In the coarse comparison, 2544/27798 significant main points and 21/21302 side points exceed the 5 percent damage budget.",
       "related_figures": [
@@ -2007,6 +2187,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS10.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS10.emf"
         }
       ],
       "source_files": [
@@ -2030,6 +2214,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS11/Figure_S11.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -2039,7 +2225,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS17/build_Fig19_increment_acceptance.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S10"
     },
     {
@@ -2069,6 +2255,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS11.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS11.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS11.svg"
         }
       ],
       "source_files": [
@@ -2137,6 +2331,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS12.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS12.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS12.svg"
         }
       ],
       "source_files": [
@@ -2203,6 +2405,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS13.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS13.emf"
         }
       ],
       "source_files": [
@@ -2226,6 +2432,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS06/Figure_S06.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -2233,7 +2441,7 @@
       ],
       "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S13"
     },
     {
@@ -2262,6 +2470,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS14.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS14.emf"
         }
       ],
       "source_files": [
@@ -2284,6 +2496,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS07/Figure_S07.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -2291,7 +2505,7 @@
       ],
       "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S14"
     },
     {
@@ -2326,6 +2540,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS15.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS15.emf"
         }
       ],
       "source_files": [
@@ -2352,6 +2570,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS15/Figure_S15.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/compose_linked_vector_evidence.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
@@ -2365,7 +2585,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS21/verify_figure_exports.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S15"
     },
     {
@@ -2397,6 +2617,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS16.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS16.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS16.svg"
         }
       ],
       "source_files": [
@@ -2483,6 +2711,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS17.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS17.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS17.svg"
         }
       ],
       "source_files": [
@@ -2548,8 +2784,8 @@
         "f"
       ],
       "title": "Rotation of beam axes and arc-length response.",
-      "scientific_purpose": "Finite rotations and incomplete continuations delimit what can be inferred from a saved branch.",
-      "direct_evidence": "The own beam directions are checked. A separate Riks run has 100 accepted increments and maximum load factor 0.430785, below 0.55. A continuation contributes only a separately bounded 46-increment prefix.",
+      "scientific_purpose": "Relate beam-axis rotation to axial stress consistency and the range of section forces during proportional loading.",
+      "direct_evidence": "At each of 101 states, the four-point mean axial stress is compared with the axial section force divided by the nominal stress area across 960 sections. The peak absolute differences are 0.0997 MPa for main bolts and 1.0990 MPa for side bolts.",
       "related_figures": [
         "Figure S38",
         "Figure S17",
@@ -2565,6 +2801,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS18.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS18.emf"
         }
       ],
       "source_files": [
@@ -2590,6 +2830,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS22/Figure_S22.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/compose_linked_vector_evidence.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
@@ -2606,7 +2848,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS28/verify_numerical_figure_deliverables.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S18"
     },
     {
@@ -2638,6 +2880,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS19.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS19.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS19.svg"
         }
       ],
       "source_files": [
@@ -2708,6 +2958,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS20.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS20.emf"
         }
       ],
       "source_files": [
@@ -2729,6 +2983,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS26/Figure_S26.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -2740,7 +2996,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS32/verify_numerical_figure_deliverables.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S20"
     },
     {
@@ -2774,6 +3030,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS21.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS21.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS21.svg"
         }
       ],
       "source_files": [
@@ -2855,6 +3119,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS22.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS22.emf"
         }
       ],
       "source_files": [
@@ -2877,6 +3145,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS31/Figure_S31.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -2884,7 +3154,7 @@
       ],
       "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S22"
     },
     {
@@ -2920,6 +3190,14 @@
         {
           "format": "pptx",
           "path": "Figures/Supplementary/FigureS23.pptx"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS23.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS23.svg"
         }
       ],
       "source_files": [
@@ -2969,7 +3247,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS43/PaperFigure.m"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "Use the MATLAB FIG for the quantitative panels and the native PowerPoint source for the free body. The vector layer is S33_quantitative_panels.svg.",
       "caption_entry": "Figure S23"
     },
     {
@@ -2980,7 +3258,7 @@
         "a",
         "b"
       ],
-      "title": "Changes in the controlling population over two DN63 bending cycles.",
+      "title": "Changes in fatigue control between DN63 bending cycles.",
       "scientific_purpose": "Assumed capacity scatter can change a classified controller even when damage values are fixed.",
       "direct_evidence": "For the two DN63 cycles, 21 coefficients of variation and W3 resistance produce a maximum grid switch probability of 0.3549 percent at CV=0.025 for normal-weld to side-bolt classification.",
       "related_figures": [
@@ -2998,6 +3276,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS24.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS24.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS24.svg"
         }
       ],
       "source_files": [
@@ -3022,7 +3308,9 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/02_source_data/FigS13/source_data/Fig_DN63_paired_capacity.fig",
         "Data and Code/Research_Assets/05_继承图表与源数据/02_source_data/FigS13/source_data/Fig_DN63_paired_capacity_data.mat",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/input_figures/FigS10.fig",
-        "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS10/Figure_S10.svg"
+        "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS10/Figure_S10.svg",
+        "Data and Code/Conditional_Capacity/DN63_damage.csv",
+        "Data and Code/Conditional_Capacity/DN63_joint.csv"
       ],
       "reconstruction_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
@@ -3033,7 +3321,9 @@
         "Data and Code/export_pdf_with_embedded_fonts.m"
       ],
       "data_generation_code_paths": [
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS13/draw_two_saved_figures.m"
+        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS13/draw_two_saved_figures.m",
+        "Data and Code/Artwork_Layout/DN63_joint_tail.m",
+        "Data and Code/Conditional_Capacity/paired_capacity.py"
       ],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
@@ -3066,6 +3356,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS25.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS25.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS25.svg"
         }
       ],
       "source_files": [
@@ -3089,7 +3387,9 @@
       "plot_data_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/02_source_data/FigS45/Fig_pure_Mz_inactive_main_bolt_capacity_source_data.mat",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/input_figures/FigS34.fig",
-        "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS34/Figure_S34.svg"
+        "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS34/Figure_S34.svg",
+        "Data and Code/Conditional_Capacity/CH83_damage.csv",
+        "Data and Code/Conditional_Capacity/CH83_joint.csv"
       ],
       "reconstruction_code_paths": [
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
@@ -3100,7 +3400,8 @@
         "Data and Code/export_pdf_with_embedded_fonts.m"
       ],
       "data_generation_code_paths": [
-        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS45/draw_weld_path_results_r02.m"
+        "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS45/draw_weld_path_results_r02.m",
+        "Data and Code/Conditional_Capacity/paired_capacity.py"
       ],
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
@@ -3134,6 +3435,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS26.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS26.emf"
         }
       ],
       "source_files": [
@@ -3163,6 +3468,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS35/Figure_S35.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -3174,7 +3481,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/competition_reconstruction/new_reliability/redraw_saved_reliability.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S26"
     },
     {
@@ -3202,6 +3509,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS27.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS27.emf"
         }
       ],
       "source_files": [
@@ -3223,6 +3534,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/04_supplementary_figures/FigS24/Figure_S24.svg"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -3234,7 +3547,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS30/verify_numerical_figure_deliverables.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S27"
     },
     {
@@ -3263,6 +3576,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS28.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS28.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS28.svg"
         }
       ],
       "source_files": [
@@ -3333,6 +3654,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS29.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS29.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS29.svg"
         }
       ],
       "source_files": [
@@ -3401,6 +3730,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS30.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS30.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS30.svg"
         }
       ],
       "source_files": [
@@ -3468,6 +3805,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS31.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS31.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS31.svg"
         }
       ],
       "source_files": [
@@ -3537,6 +3882,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS32.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS32.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS32.svg"
         }
       ],
       "source_files": [
@@ -3607,6 +3960,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS33.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS33.emf"
         }
       ],
       "source_files": [
@@ -3628,6 +3985,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/02_source_data/FigS44/nodal_force_exact_source_and_display.csv"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -3635,7 +3994,7 @@
       ],
       "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S33"
     },
     {
@@ -3667,6 +4026,10 @@
         {
           "format": "pptx",
           "path": "Figures/Supplementary/FigureS34.pptx"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS34.emf"
         }
       ],
       "source_files": [
@@ -3690,6 +4053,7 @@
         "Data and Code/Research_Assets/04_方法与机制图/publication_layouts.json"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/publish.py",
         "Data and Code/Research_Assets/04_方法与机制图/build_publication_mechanisms.py",
         "Data and Code/Research_Assets/04_方法与机制图/build_publication_method.py",
         "Data and Code/Research_Assets/04_方法与机制图/create_publication_method.ps1",
@@ -3699,7 +4063,7 @@
       ],
       "data_generation_code_paths": [],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "Use the registered PowerPoint source and the publication entry in Artwork_Layout. Supporting scripts reconstruct the constituent objects.",
       "caption_entry": "Figure S34"
     },
     {
@@ -3730,6 +4094,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS35.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS35.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS35.svg"
         }
       ],
       "source_files": [
@@ -3806,6 +4178,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS36.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS36.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS36.svg"
         }
       ],
       "source_files": [
@@ -3913,6 +4293,14 @@
         {
           "format": "fig",
           "path": "Figures/Supplementary/FigureS37.fig"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS37.emf"
+        },
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS37.svg"
         }
       ],
       "source_files": [
@@ -4024,6 +4412,10 @@
         {
           "format": "svg",
           "path": "Figures/Supplementary/FigureS38.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS38.emf"
         }
       ],
       "source_files": [
@@ -4049,6 +4441,8 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/02_source_data/FigS16/quantitative_sources/My1516_ON_NO_own_FIL_section_vectors_in_global_axes_verified.json"
       ],
       "reconstruction_code_paths": [
+        "Data and Code/Artwork_Layout/export_svg.py",
+        "Data and Code/Artwork_Layout/Publish_Supplementary.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/export_svg_powerpoint.ps1",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py",
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/visual_reconstruction/finalize_vector_canvas.py",
@@ -4058,7 +4452,7 @@
         "Data and Code/Research_Assets/05_继承图表与源数据/03_code/FigS16/compose_native_clock_vector.py"
       ],
       "caption_path": "Figure_Captions.json",
-      "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
+      "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S38"
     }
   ],

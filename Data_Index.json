@@ -350,11 +350,10 @@
     }
   ],
   "graphical_abstract": {
-    "native_source": "Graphical_Abstract.pptx",
+    "native_source": "Data and Code/Graphical_Abstract/Artwork_Source/Graphical_Abstract.pptx",
     "vector_export": "Graphical_Abstract.pdf",
-    "data": "Data and Code/Graphical_Abstract/spatial_comparison.csv",
+    "data": "Data and Code/Graphical_Abstract/Artwork_Source/spatial_comparison.csv",
     "data_sha256": "bbf3fe7937f9db397dfdb53cd4a287f3a3e374de87f473681ecc4543241211f9",
-    "equation": "Data and Code/Graphical_Abstract/exposure_equation.xml",
     "reproduction_entry": "Data and Code/Graphical_Abstract/rebuild_graphical_abstract.py",
     "related_data_keys": [
       "Data005",
@@ -366,11 +365,12 @@
     ],
     "chart_coordinate_fields": [
       "delta_C",
-      "Gnode"
+      "100 * (Gnode - 1)"
     ],
     "records": 12,
     "comparison": "225-degree arrangement against the 45-degree arrangement under matched finite-block assessment definitions",
-    "exposure_family": "Normalized mixture from source-count to equal-bin weights"
+    "exposure_family": "Normalized mixture from source-count to equal-bin weights",
+    "equation_source": "Slide 1, editable Office equations"
   },
   "numerical_comparisons": {
     "purpose": "Decision-specific validation tables S6-S8",
@@ -500,6 +500,36 @@
         "path": "Data and Code/Spatial_Comparisons/Results/layout_thresholds.csv",
         "bytes": 3637,
         "sha256": "eae4b7abdb6f68173a4bb194dcaef086184f512324817b6168fe72eaa7f95180"
+      },
+      {
+        "path": "Data and Code/Spatial_Comparisons/Results/layout_gain_bounds.csv",
+        "bytes": 1044,
+        "sha256": "9177f535a70d8da586160a2b4a3d6ab727739f0b37a08ad6df60394e744d9d43"
+      },
+      {
+        "path": "Data and Code/Spatial_Comparisons/Results/joint_hotspots.csv",
+        "bytes": 6529,
+        "sha256": "b6046bbefba3f2331804409b5986302048cfefd078a8e4b29a07f1fa61455b69"
+      },
+      {
+        "path": "Data and Code/Conditional_Capacity/CH83_damage.csv",
+        "bytes": 2203,
+        "sha256": "2e13d63040de939f730f25f27d3aae42942e7a16ed69a2345e9737b7b8f0c3d5"
+      },
+      {
+        "path": "Data and Code/Conditional_Capacity/CH83_joint.csv",
+        "bytes": 66972,
+        "sha256": "046dbd58d1de119f50e6496077c0ee213eabbf12a3d1aebf9ba8ee3b863430da"
+      },
+      {
+        "path": "Data and Code/Conditional_Capacity/DN63_damage.csv",
+        "bytes": 1882,
+        "sha256": "dba7298509c506d9e4aa9809db1ff00026b1eccf3248ff818eb53a16df381c97"
+      },
+      {
+        "path": "Data and Code/Conditional_Capacity/DN63_joint.csv",
+        "bytes": 68980,
+        "sha256": "b5e121520275da72cb786043513cda5de4991a885df9f0e70843cb3df7867090"
       }
     ],
     "analysis": "Data and Code/Spatial_Comparisons/compare_layouts.py",
@@ -507,11 +537,17 @@
     "supplementary_table": "Table S5",
     "figures": [
       "Figure 8",
+      "Figure 9",
+      "Figure 14",
       "Figure S1",
       "Figure S24",
       "Figure S25",
       "Figure S26",
-      "Figure S31"
-    ]
+      "Figure S31",
+      "Figure S37"
+    ],
+    "paired_probabilities": "Data and Code/Conditional_Capacity/paired_capacity.py",
+    "joint_hotspots": "Data and Code/Spatial_Comparisons/joint_hotspots.py",
+    "uniform_reference": "Data and Code/Spatial_Comparisons/uniform_reference.py"
   }
 }

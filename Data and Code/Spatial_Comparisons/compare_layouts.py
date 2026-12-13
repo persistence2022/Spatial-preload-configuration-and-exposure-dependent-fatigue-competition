@@ -78,6 +78,7 @@ def compare(root, destination):
                        product(SCENARIOS, WELDS, LAYOUTS))
     ref = read_index(root / REFERENCE, ["resistance", "weld_definition"], product(SCENARIOS, WELDS))
     thresholds, intervals, counts, grouped = [], [], [], []
+    margins = []
     for r, w in product(SCENARIOS, WELDS):
         x, y = (populations(index[r, w, name]) for name in LAYOUTS[1:])
         key = dict(resistance=r, weld_definition=w)
@@ -89,6 +90,10 @@ def compare(root, destination):
         if any(abs(v - Decimal(ref[r, w][k])) > Decimal("1e-13") for k, v in check.items()):
             raise ValueError(f"Inconsistent pair {key}")
         linked_min, linked_max = min(gm, gs) / gw, max(gm, gs) / gw
+        worst = ratio * Fraction(9, 11)**2
+        margins.append(dict(**key, nominal_ratio_gain=ratio,
+                            arbitrary_positive_shared_minimum_percent=100*(linked_min-1),
+                            independent_ten_percent_minimum_percent=100*(worst-1)))
         c0, c1 = (max(z[:2]) / z[2] for z in (x, y))
         first = min(independent_tie(c0, 1), independent_tie(c1, 1))
         d = decimal(ratio).sqrt()
@@ -141,6 +146,7 @@ def compare(root, destination):
             row[field + "_max"] = max(vals) if vals else "none"
         grouped.append(row)
     destination.mkdir(parents=True, exist_ok=False)
+    write(destination / "layout_gain_bounds.csv", margins)
     for name, rows in (("layout_thresholds", thresholds), ("layout_intervals", intervals),
                        ("layout_counts", counts), ("layout_threshold_ranges", grouped)):
         write(destination / (name + ".csv"), rows)

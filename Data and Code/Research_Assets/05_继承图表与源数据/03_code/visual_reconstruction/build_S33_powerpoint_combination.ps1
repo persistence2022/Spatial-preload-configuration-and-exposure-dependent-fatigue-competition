@@ -1,4 +1,4 @@
-param([string]$Root=(Split-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) -Parent))
+﻿param([string]$Root=(Split-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) -Parent))
 $ErrorActionPreference='Stop'
 Add-Type -TypeDefinition 'using System;using System.Runtime.InteropServices;public static class S33PowerPoint {[DllImport("oleaut32.dll", PreserveSig=false)] public static extern void GetActiveObject(ref Guid cls,IntPtr reserved,[MarshalAs(UnmanagedType.IUnknown)] out object app);public static object Get(){var cls=new Guid("91493441-5A91-11CF-8700-00AA0060263B");object app;GetActiveObject(ref cls,IntPtr.Zero,out app);return app;}}'
 try{$app=[S33PowerPoint]::Get()}catch{Start-Process -FilePath (Join-Path ${env:ProgramFiles} 'Microsoft Office\root\Office16\POWERPNT.EXE') -ArgumentList '/automation' -WindowStyle Hidden;for($n=0;$n -lt 30;$n++){Start-Sleep -Milliseconds 500;try{$app=[S33PowerPoint]::Get();break}catch{}}}
@@ -9,7 +9,7 @@ function PX([double]$v){return [single](($apos[0]+($v-$xlim[0])/($xlim[1]-$xlim[
 function PY([double]$v){return [single]((1-($apos[1]+($v-$ylim[0])/($ylim[1]-$ylim[0])*$apos[3]))*$h)}
 function RGB($v){return [int]([Math]::Round($v[0]*255)+256*[Math]::Round($v[1]*255)+65536*[Math]::Round($v[2]*255))}
 function SetLine($shape,$color,$weight,$style){$shape.Line.ForeColor.RGB=(RGB $color);$shape.Line.Weight=[single]$weight;if($style -eq '--'){$shape.Line.DashStyle=4}else{$shape.Line.DashStyle=1}}
-$app.DisplayAlerts=1;for($ii=$app.Presentations.Count;$ii -ge 1;$ii--){$prior=$app.Presentations.Item($ii);if($prior.Path -eq '' -and $prior.Slides.Count -eq 1 -and $prior.Slides.Item(1).Shapes.Count -gt 0 -and $prior.Slides.Item(1).Shapes.Item(1).Name -eq 'Quantitative_panels_a_c_d_and_shared_legend'){$prior.Close()}};$p=$app.Presentations.Add(0);$p.PageSetup.SlideWidth=$w;$p.PageSetup.SlideHeight=$h;$slide=$p.Slides.Add(1,12)
+$p=$app.Presentations.Add(0);$p.PageSetup.SlideWidth=$w;$p.PageSetup.SlideHeight=$h;$slide=$p.Slides.Add(1,12)
 $vector=$slide.Shapes.AddPicture($svg,0,-1,0,0,$w,$h);$vector.Name='Quantitative_panels_a_c_d_and_shared_legend'
 $records=@()
 foreach($item in $layout.items){
@@ -36,6 +36,11 @@ foreach($item in $layout.items){
   $t=$shape.TextFrame.TextRange;$t.Text=$item.text;$t.Font.Name='Times New Roman';$t.Font.Size=[single]$item.fontsize;$t.Font.Color.RGB=(RGB $item.color);$t.ParagraphFormat.Alignment=$align;$t.ParagraphFormat.SpaceBefore=0;$t.ParagraphFormat.SpaceAfter=0;$shape.Line.Visible=0;$shape.Fill.Visible=0;$shape.TextFrame2.AutoSize=0;$shape.Width=$tw;$shape.Height=$th;$shape.Left=[single]$left;$shape.Top=[single]$top
   $records+=@{source_order=$item.order;native='text';name=$shape.Name;text=$item.text;left=$left;top=$top;width=$tw;height=$th;font_pt=$item.fontsize}
  }else{throw ('Unimplemented native type '+$item.type)}
+}
+foreach($s in $slide.Shapes){
+ if($s.Name -notlike 'Native_free_body*'){continue}
+ $s.Top=$s.Top-6.5
+ if($s.HasTextFrame -eq -1 -and $s.TextFrame.HasText -eq -1 -and $s.TextFrame.TextRange.Text -eq 'Main-bolt cuts and upper contact face'){$s.Top=$s.Top+3}
 }
 $p.SaveAs($base+'.pptx',24);$p.SaveAs($base+'.pdf',32);$fresh=$base+'.'+[Guid]::NewGuid().ToString('N')+'.emf';$slide.Export($fresh,'EMF');Move-Item -LiteralPath $fresh -Destination ($base+'.emf') -Force
 $slide.Export($base+'_PowerPoint.png','PNG',1830,1250)
