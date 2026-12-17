@@ -34,8 +34,8 @@
     },
     {
       "path": "02_分析代码与数据/render_reconstructed.m",
-      "sha256": "800439735591395b4c35f0168ade47d97c2d73be4c6c5ad8009e81525096548b",
-      "bytes": 34944
+      "sha256": "ca6ed4233623193e3c98390f4ae088467646be61938ff2f2f2c300347eaced1e",
+      "bytes": 34750
     },
     {
       "path": "02_分析代码与数据/run_stage2.m",
@@ -59,8 +59,8 @@
     },
     {
       "path": "02_分析代码与数据/code/resource_gate.ps1",
-      "sha256": "e93d72511968611b86ad348ec6b4ddeb9ef698d25d43e925066bb57d779db5e1",
-      "bytes": 891
+      "sha256": "b99e8e5422a546cc7a620971bab35d0e32a7d09bf188f1ad9962bdbbfb1c883f",
+      "bytes": 1303
     },
     {
       "path": "02_分析代码与数据/config/analysis.json",
@@ -479,23 +479,23 @@
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.emf",
-      "sha256": "2441b7a2c913d92e4afc2411c0e5706d25f4661eddcad86794ddf583a693f230",
-      "bytes": 142456
+      "sha256": "0c4bcb24f3e821683baf1c5f463244facdc08daecf7ebd06abc4813f69b2ef6f",
+      "bytes": 137256
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.fig",
-      "sha256": "ad4a3db9b2377c30bc4ec8f9437d430b798c379d9ca2a3887e2f6da84db9fd85",
-      "bytes": 117848
+      "sha256": "1b33c0e68b27f0983f46e2a27058121b106efbbbc26623e50cccb7bddb51fab4",
+      "bytes": 117889
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.pdf",
-      "sha256": "0f936194ce1437fea9cf4a56a7e8eac9fe59ea05837885c87b7590805747b3a8",
-      "bytes": 67761
+      "sha256": "8e57bd8fcfaa12ac97cbf24ddb3cc08d5d65153f4503612236cd45ec7d65c88b",
+      "bytes": 68860
     },
     {
       "path": "02_分析代码与数据/figures/M14_spatial_information_and_design_objectives.svg",
-      "sha256": "9f0ade53a188a45032ecc3d26230c1317bff6035f34a772c8af111f46cb5e0d0",
-      "bytes": 655614
+      "sha256": "869d5eedb5c1b9d569784c409b59546b7fc7a99f420ea65ce7da3415601381d1",
+      "bytes": 655361
     },
     {
       "path": "02_分析代码与数据/figures/M22_condition_map.csv",
@@ -939,8 +939,8 @@
     },
     {
       "path": "11_空间预紧实测分析/draw_spatial_retained_publication.m",
-      "sha256": "c26a360eddd69336b62e4489591f1b8ea1b6b687d27711930a0efc9f70ba8ef4",
-      "bytes": 3991
+      "sha256": "3fd7eeeda873f66c099f8d26ae918bfd1fbc4f1f0199c7e10e78df31e8a9116c",
+      "bytes": 4787
     },
     {
       "path": "11_空间预紧实测分析/independent_retained_check.json",
@@ -979,23 +979,23 @@
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.emf",
-      "sha256": "a9accd94b8e0a319285952b795e7eb8e6eaa14cce93da794292e96946364817d",
-      "bytes": 193492
+      "sha256": "a251a041e373ebac2427704631b0ef52950c7e9cd4574f6220e21f5a1edfc6fc",
+      "bytes": 206160
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.fig",
-      "sha256": "146a27361a0ef7ac0ea41253886abacbf9702e406c6eb9a5962c97ff7bca39da",
-      "bytes": 36984
+      "sha256": "ef2e549dd5d8042ef0c83ed4b7584d9db3aed70a73ba3924f44f434eb99863b3",
+      "bytes": 42735
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.pdf",
-      "sha256": "9e3d5b95ebadc182772d2ba206322e0895d4eaeab3189a3d0b7c53f18569fec0",
-      "bytes": 52665
+      "sha256": "85c75fa5ec8795454ae1ce0ae70fa48f719e97a8a713fc6d93a4b23491943e19",
+      "bytes": 56382
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_nominal_and_retained_preload.svg",
-      "sha256": "67bd0120f47e5af6afa201c13937e68a696e25f4a1f83aa25caadf29a622aee1",
-      "bytes": 156325
+      "sha256": "b74b17072469e1290327b9c339825918f6230a3a1af95575139d54db52f52491",
+      "bytes": 168020
     },
     {
       "path": "11_空间预紧实测分析/figures/F35_side_rank_discrete_distribution.csv",

@@ -689,5 +689,111 @@
         "sha256": "32faa0c3fbfb8c78e5df7a515cd76010037a8613a6339f902a570534c6107a50"
       }
     ]
+  },
+  "spatial_load_domain": {
+    "purpose": "Load domain, high-amplitude block, local stress recovery and population control",
+    "entry": "Data and Code/run_spatial_assessment.py",
+    "records": [
+      {
+        "path": "Data and Code/Load_domain/Results/cell_damage.csv",
+        "bytes": 3114831,
+        "sha256": "501f3127a8b6e9a1da6ee6f57b24ebc8875645d1a0dd1ac685222975872a1905"
+      },
+      {
+        "path": "Data and Code/Load_domain/Results/main_fibres.csv",
+        "bytes": 5191,
+        "sha256": "880254eb559d2e0c30f5f60cb407775247136cc691662fa6d17581c8d146e865"
+      },
+      {
+        "path": "Data and Code/Load_domain/Results/paired_controllers.csv",
+        "bytes": 1740385,
+        "sha256": "255c92313311830ed2a288a96eabbaeb4cd9f46482ffc8c2532296dac27761fd"
+      },
+      {
+        "path": "Data and Code/Load_domain/Results/population_peaks.csv",
+        "bytes": 1106468,
+        "sha256": "067fd20f8b7704245eda3f126341512b87421521ca335a1419c356b7c5e34c8e"
+      },
+      {
+        "path": "Data and Code/Load_domain/Results/scan_brackets.csv",
+        "bytes": 1662,
+        "sha256": "eb0762c771ae1b1f520686e43e86acc35e0d41ac1813aa1ab03fdca57918d485"
+      },
+      {
+        "path": "Data and Code/Load_domain/Results/upper_cells.csv",
+        "bytes": 48234,
+        "sha256": "801102fd2d64374e980023eddda1e361de82fb6e9b1da46e99f4ba0ee8da5975"
+      },
+      {
+        "path": "Data and Code/Local_checks/Inputs/db3_locations.csv",
+        "bytes": 4429,
+        "sha256": "bfe318fe8c7e3a56c33e12a3778df6a3c547f0b4819fe7036f59499200a1455f"
+      },
+      {
+        "path": "Data and Code/Local_checks/Inputs/db3_surface.csv",
+        "bytes": 672682,
+        "sha256": "2654b843438681bc789345e410a3b18b9d80eda44d187aac6725581b8cd0a47b"
+      },
+      {
+        "path": "Data and Code/Local_checks/Mesh/bolt_ends.csv",
+        "bytes": 42816,
+        "sha256": "d7c5f5547edca0e136c64a58e4ea3116958448b699318a5fd34f1ad314a6fc5d"
+      },
+      {
+        "path": "Data and Code/Local_checks/Mesh/db3_faces.csv",
+        "bytes": 4979,
+        "sha256": "9fd89a282513cf19a0bba6e63558b8c2729e1a2b66677bef566d9a8cf863305f"
+      },
+      {
+        "path": "Data and Code/Local_checks/Mesh/db3_offset_test.csv",
+        "bytes": 131233,
+        "sha256": "2767fd9b533be5938f67c52eb84f259054c7b3b5284596021c26c8448cfa4eb1"
+      },
+      {
+        "path": "Data and Code/Local_checks/Mesh/db3_recovery.csv",
+        "bytes": 10071,
+        "sha256": "075d7c843b034a0a54bcfb1a7f1778c0b9c4fc5ddc924bd85d08cb980762aaae"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/bolt_peaks.csv",
+        "bytes": 11164,
+        "sha256": "51467d730eccb8b5be6be5326ebf26c18d3e933d05839464ff1208e4c2b2c985"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/bolt_profiles.csv",
+        "bytes": 10258,
+        "sha256": "8bd7bc85ceb347091ed85d61e5e9d23d5c948a06e61da42450c3289e00c90d9a"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/db3_profile.csv",
+        "bytes": 150234,
+        "sha256": "c1b9ed472d8bb8cdcab5e33d7fbd6d3c5cc3ff0d9f2df108396e6a5e0c9120fa"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/db3_scaling.csv",
+        "bytes": 8467,
+        "sha256": "d679ee85337d393de79999d89ede63a7a8e82d105413ade1c8994276123e581f"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/end_prediction.csv",
+        "bytes": 873,
+        "sha256": "aeeefc2714268f370e51e928e402636bb060aee82c0f6442edc5e9bafdb8565a"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/iiw_only.csv",
+        "bytes": 3200,
+        "sha256": "2ddb954a7798ad67f8c39ddc55467c041cbe90632be455e1b8de3229bcf3f78c"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/paired_control.csv",
+        "bytes": 142138,
+        "sha256": "d46e8fc2af87e91c5f58519d45394f80d210d2bb8943393297334ce086cf85d2"
+      },
+      {
+        "path": "Data and Code/Local_checks/Results/weld_peaks.csv",
+        "bytes": 4741,
+        "sha256": "404be80ae3757709af05b0a347b6bc6ec9554a836597953220367172402cafa2"
+      }
+    ]
   }
 }

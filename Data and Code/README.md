@@ -2,7 +2,7 @@
 
 Spatial preload patterns can shift fatigue control from welds to bolts
 
-Start with [the run guide](Run_Guide.md) and [the analysis workflow](Analysis_Workflow.md). The [paired spatial analysis](Spatial_Comparisons/README.md) defines the layout contrasts, the sensitivity intervals and the thresholds. The [figure register](../Figure_Register.json) and [captions](../Figure_Captions.json) identify the sources and interpretation of all 53 article figures.
+Start with [the run guide](Run_Guide.md) and [the analysis workflow](Analysis_Workflow.md). The [paired spatial analysis](Spatial_Comparisons/README.md) defines the layout contrasts, the sensitivity intervals and the thresholds. The [figure register](../Figure_Register.json) and [captions](../Figure_Captions.json) identify the sources and interpretation of all 56 article figures.
 
 ## Controller transitions
 
@@ -27,3 +27,16 @@ In a working copy, run the following commands from this directory with Python 3.
     python -B Spatial_Mechanisms/spatial_mechanisms.py --output ../../Reproduction/Spatial_Mechanisms
 
 Keep the supplied input files and directory structure together. The section and station histories are responses from the contact model. The recalculation changes the stress recovery, sampling or fatigue assessment while retaining those responses.
+
+
+## Spatial preload and the bending spectrum
+
+The [load-domain analysis](Load_domain/README.md) follows both saved branches of each preload layout. The [local checks](Local_checks/README.md) separate mean and varying bending moments and recover the sampling geometry at the weld that governs the IIW sector comparison. The [block calculation](Block/README.md) follows the two saved branches in chronological order. All three use the same prescribed forces and fixed material points.
+
+Run the comparison from this directory with 64-bit Python 3.12 and NumPy. Choose a new output directory outside the package.
+
+    python -B run_spatial_assessment.py ../../Reproduction/Spatial
+
+The entry point checks the original high-amplitude block against both populations of bolts and all four weld definitions and recomputes the local and load-domain tables. It checks every output row in the numerical tables for the same labels and order. Floating point comparisons use a relative tolerance of 2 parts per billion with no absolute tolerance. The individual scientific tests use their own criteria.
+
+Add `--figures` to produce SVG, PDF and EMF from the recomputed tables. The vector exports require Windows, Times New Roman and ReportLab.

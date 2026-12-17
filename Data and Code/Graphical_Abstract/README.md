@@ -13,3 +13,5 @@ python -B rebuild_graphical_abstract.py --output-dir "$HOME/GraphicalAbstractOut
 ```
 
 The script opens a copy of the editable source in Microsoft PowerPoint and saves PPTX, PDF and EMF. See `Artwork_Source/README.md` for the data and composition procedures. The reconstruction entry for the four native PowerPoint figures is in `../Artwork_Layout`.
+
+The comparison of the two spatial layouts uses the high-amplitude block. The spectrum result covers 48 nominal pairs across both response branches and both weighting rules. The uniform-preload envelope is a separate population comparison. See Load_domain/Results/paired_controllers.csv for the paired assessments.

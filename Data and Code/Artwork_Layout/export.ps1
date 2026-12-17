@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$OutputDirectory,[string]$PowerPointPath='')
+﻿param([Parameter(Mandatory=$true)][string]$OutputDirectory,[string]$PowerPointPath='')
 $ErrorActionPreference='Stop'
 $out=[System.IO.Path]::GetFullPath($OutputDirectory)
 if(-not (Test-Path -LiteralPath $out)){New-Item -ItemType Directory -Path $out|Out-Null}
@@ -41,12 +41,50 @@ Cycles are counted at each location. Summing the cycle fractions gives the local
 '@
 Graphical_Abstract=@'
 The tower and KK joint geometry and the competition equation are native objects from source_native.pptx. The bolt positions and nominal forces are listed in preload_positions.csv. Both equilibrated layouts have a nominal mean of 558.6 kN.
-The central plot uses spatial_comparison.csv. The horizontal axis gives the competition index at 225° minus that at 45°. The vertical axis gives the percentage change in joint damage relative to 45°. The 12 matched comparisons combine three bolt resistance choices with four weld stress definitions. The bolt-to-weld damage ratio increases in all 12 pairs. Control shifts from welds to main bolts in the four W3 assessments. Peak joint damage falls in the other eight assessments.
+The load block traverses the two extrema at +5 and −5. The central plot uses spatial_comparison.csv. The horizontal axis gives the competition index at 225° minus that at 45°. The vertical axis gives the percentage change in joint damage relative to 45°. The 12 matched comparisons combine three bolt resistance choices with four weld stress definitions. The bolt-to-weld damage ratio increases in all 12 pairs. Control shifts from welds to main bolts in the four W3 assessments. Peak joint damage falls in the other eight assessments.
 The competition index is the natural logarithm of the maximum bolt damage divided by weld damage. The subscripts m, s and w denote main bolts, side bolts and welds.
+Mapped exposures use Load_domain/Results/paired_controllers.csv. Both maps, two weightings, three bolt resistance curves and four weld definitions give 48 paired comparisons.
 The right plot uses exposure_segments.csv, exposure_plot.csv and exposure_summary.csv. The main-bolt case uses W3 resistance, the descending branch and a nominal preload ratio of 0.30. Equal-bin and source-count weights are mixed over 1516 occupied cells.
 The blue line selects the largest accumulated point damage. The dotted line mixes the two endpoint maxima independently. The peak relative overestimate is 49.7400% at a source-count mixture fraction of approximately 0.99994819.
 '@
 }
+function Set-ScientificLabels($items,$stem) {
+ foreach($itemShape in $items) {
+    if($itemShape.Type -eq 6){Set-ScientificLabels $itemShape.GroupItems $stem;continue}
+    if($stem -eq 'Figure01'){
+       switch($itemShape.Name) {
+         'finite_name' {$itemShape.TextFrame.TextRange.Text='High-amplitude block'}
+         'path_order' {$itemShape.TextFrame.TextRange.Text='Two ordered ramps'}
+         'mapped_name' {$itemShape.TextFrame.TextRange.Text='Spectrum excursions'}
+         'branches' {$itemShape.TextFrame.TextRange.Text='Retrace either branch'}
+       }
+    }
+    if($stem -eq 'Graphical_Abstract'){
+       switch($itemShape.Name) {
+         'Subject' {$itemShape.TextFrame.TextRange.Text='Bolted and welded KK joint in a lattice wind turbine tower'}
+         'spatial_panel' {$itemShape.TextFrame.TextRange.Text='High-amplitude block'}
+         'spatial_result' {$itemShape.TextFrame.TextRange.Text="Welds to main bolts in 4 of 12"+[char]13+"All four used cut-thread resistance";$itemShape.TextFrame.TextRange.Font.Size=25}
+         'spatial_basis' {$itemShape.TextFrame.TextRange.Text='Peak joint damage fell in the other eight'}
+         'exposure_condition' {$itemShape.TextFrame.TextRange.Text='Uniform 30% main-bolt preload'+[char]13+'Descending branch, W3 resistance'}
+       }
+    }
+ }
+}
+function Set-StudySlide($slide,$stem) {
+ Set-ScientificLabels $slide.Shapes $stem
+ if($stem -eq 'Graphical_Abstract'){
+    $lbl=$null
+    foreach($it in $slide.Shapes){if($it.Name -eq 'Mapped comparison'){$lbl=$it}}
+    if(!$lbl){$lbl=$slide.Shapes.AddTextbox(1,18,830,451,66);$lbl.Name='Mapped comparison'}
+    $tf=$lbl.TextFrame;$tf.AutoSize=0;$tf.MarginTop=0;$tf.MarginBottom=0;$tf.MarginLeft=0;$tf.MarginRight=0
+    $tf.TextRange.Text="Mapped spectrum, 1516 cells"+[char]13+"No group change in 48 comparisons"
+    $tf.TextRange.ParagraphFormat.Alignment=2
+    $tf.TextRange.Font.Name="Times New Roman";$tf.TextRange.Font.Size=24;$tf.TextRange.Font.Color.RGB=0x4c3617
+    $tf.TextRange.Paragraphs(1,1).Font.Bold=-1
+ }
+}
+
+
 $created=[Collections.Generic.List[object]]::new()
 try{
 foreach($item in Get-ChildItem -LiteralPath $out -File -Filter '*.pptx' | Where-Object { $_.BaseName -in 'Graphical_Abstract','Figure03','Figure01','FigureS34' } | Sort-Object Name -Descending){
@@ -62,6 +100,7 @@ foreach($item in Get-ChildItem -LiteralPath $out -File -Filter '*.pptx' | Where-
    if($sh.Name -in 'Title','Subject','structural_context','spatial_panel','method_panel'){$sh.TextFrame.TextRange.Font.Name='Times New Roman'}
    if($sh.Name.StartsWith('panel_')){$sh.TextFrame.TextRange.Font.Name='Times New Roman';$sh.TextFrame.TextRange.Font.Bold=-1}
   }
+  Set-StudySlide $s $item.BaseName
   $s.NotesPage.Shapes.Placeholders.Item(2).TextFrame.TextRange.Text = $notes[$item.BaseName].Replace([string][char]13,'').Replace([char]10,[char]13)
   $p.Save()
   $p.SaveAs(($stem+'.pdf'),32)

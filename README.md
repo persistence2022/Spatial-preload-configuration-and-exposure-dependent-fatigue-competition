@@ -12,7 +12,7 @@ The analysis files, data and illustrated methods are organised by scientific tas
 | `Data and Code/Baseline_Data` | Scientific records linked by `Data_Index.json` |
 | `Data and Code/Validation_Domains` | Reproduction of the decision-specific comparisons in Supplementary Tables S6–S8 |
 | `Figure_Register.json` | Correspondence between paper figures, scientific inputs and supported reconstruction programs |
-| `Figure_Captions.json` | Captions for the 15 main and 38 supplementary figures |
+| `Figure_Captions.json` | Captions for the 16 main and 40 supplementary figures |
 
 The four-ramp uniform reference for Figure 9 can be reconstructed from either spatial deck using the [matched comparison procedure](Data%20and%20Code/Spatial_Comparisons/README.md).
 
@@ -25,3 +25,7 @@ See [Data and Code](Data%20and%20Code/README.md) for all software requirements a
 ## Local response
 
 [Section forces, contact opening, weld histories and independent thread assignments](Data%20and%20Code/Run_Guide.md#spatial-response-and-fatigue-competition) reproduce the spatial comparisons in Tables S9 to S11.
+
+## Spatial preload and loading frequency
+
+Run the paired numerical assessment and generate the scientific figures with the [run guide](Data%20and%20Code/Run_Guide.md). The two layouts use identical sets of prescribed bolt forces. The [high-amplitude block](Data%20and%20Code/Block/README.md) follows the recorded loading sequence. The [spectrum analysis](Data%20and%20Code/Load_domain/README.md) retraces each stored branch separately.

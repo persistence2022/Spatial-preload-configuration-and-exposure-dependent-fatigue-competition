@@ -1,8 +1,8 @@
 {
-  "figure_count": 53,
-  "main_count": 15,
-  "supplementary_count": 38,
-  "panel_count": 210,
+  "figure_count": 56,
+  "main_count": 16,
+  "supplementary_count": 40,
+  "panel_count": 222,
   "figures": [
     {
       "formal_label": "Figure 1",
@@ -1384,6 +1384,72 @@
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The unified numerical workflow and native figure exporters have separate entry points documented in Data and Code/Run_Guide.md.",
       "caption_entry": "Figure 15"
+    },
+    {
+      "formal_label": "Figure 16",
+      "stable_id": "fig_load_domain",
+      "placement": "Main",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "title": "Load range and frequency under W3 resistance.",
+      "scientific_purpose": "Distinguish a change of group at high bending from the ranking of the two main-bolt peaks over a spectrum.",
+      "direct_evidence": "The peak ratio reverses with counts. All 48 nominal spectrum pairs retain their governing group.",
+      "related_figures": [
+        "Figure 8",
+        "Figure 11",
+        "Figure 15"
+      ],
+      "distinct_information": "Distinguish a change of group at high bending from the ranking of the two main-bolt peaks over a spectrum.",
+      "native_source_type": "Python and SVG",
+      "artwork_files": [
+        {
+          "format": "svg",
+          "path": "Figures/Main/Figure16.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Main/Figure16.emf"
+        },
+        {
+          "format": "pdf",
+          "path": "Figures/Main/Figure16.pdf"
+        }
+      ],
+      "source_files": [
+        {
+          "format": "svg",
+          "path": "Data and Code/Evidence_charts/Artwork/Figure16.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Data and Code/Evidence_charts/Artwork/Figure16.emf"
+        },
+        {
+          "format": "pdf",
+          "path": "Data and Code/Evidence_charts/Artwork/Figure16.pdf"
+        }
+      ],
+      "plot_data_paths": [
+        "Data and Code/Load_domain/Results/paired_controllers.csv",
+        "Data and Code/Load_domain/Results/cell_damage.csv"
+      ],
+      "reconstruction_code_paths": [
+        "Data and Code/Evidence_charts/evidence_charts.py",
+        "Data and Code/Evidence_charts/render.py"
+      ],
+      "data_generation_code_paths": [
+        "Data and Code/Load_domain/fatigue.py",
+        "Data and Code/Load_domain/histories.py",
+        "Data and Code/Load_domain/load_domain.py",
+        "Data and Code/Load_domain/tables.py"
+      ],
+      "caption_path": "Figure_Captions.json",
+      "reconstruction_note": "Run the spatial assessment with the figures option in the run guide.",
+      "caption_entry": "Figure 16"
     },
     {
       "formal_label": "Figure S1",
@@ -4454,6 +4520,134 @@
       "caption_path": "Figure_Captions.json",
       "reconstruction_note": "The editable SVG contains the plotted data, keys and labels. Publish_Supplementary.ps1 exports it with Microsoft PowerPoint.",
       "caption_entry": "Figure S38"
+    },
+    {
+      "formal_label": "Figure S39",
+      "stable_id": "fig_shank_moments",
+      "placement": "Supplementary",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "title": "Bending along bolts under the high-amplitude block.",
+      "scientific_purpose": "Test whether bending is localised at the bolt ends.",
+      "direct_evidence": "All four W3 shifts persist with only the instantaneous mean moment along each bolt.",
+      "related_figures": [
+        "Figure 8",
+        "Figure S28"
+      ],
+      "distinct_information": "Test whether bending is localised at the bolt ends.",
+      "native_source_type": "Python and SVG",
+      "artwork_files": [
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS39.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS39.emf"
+        },
+        {
+          "format": "pdf",
+          "path": "Figures/Supplementary/FigureS39.pdf"
+        }
+      ],
+      "source_files": [
+        {
+          "format": "svg",
+          "path": "Data and Code/Evidence_charts/Artwork/FigureS39.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Data and Code/Evidence_charts/Artwork/FigureS39.emf"
+        },
+        {
+          "format": "pdf",
+          "path": "Data and Code/Evidence_charts/Artwork/FigureS39.pdf"
+        }
+      ],
+      "plot_data_paths": [
+        "Data and Code/Local_checks/Results/bolt_profiles.csv",
+        "Data and Code/Local_checks/Results/bolt_peaks.csv",
+        "Data and Code/Local_checks/Results/weld_peaks.csv"
+      ],
+      "reconstruction_code_paths": [
+        "Data and Code/Evidence_charts/evidence_charts.py",
+        "Data and Code/Evidence_charts/render.py"
+      ],
+      "data_generation_code_paths": [
+        "Data and Code/Local_checks/local_checks.py",
+        "Data and Code/Local_checks/mesh_check.py"
+      ],
+      "caption_path": "Figure_Captions.json",
+      "reconstruction_note": "Run the spatial assessment with the figures option in the run guide.",
+      "caption_entry": "Figure S39"
+    },
+    {
+      "formal_label": "Figure S40",
+      "stable_id": "fig_station_extrapolation",
+      "placement": "Supplementary",
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "title": "Weld coverage and stress extrapolation under the high-amplitude block.",
+      "scientific_purpose": "Separate eligible station coverage from stress extrapolation.",
+      "direct_evidence": "The 225° IIW peak changes to DB3 B+ station 1. Opposite perturbations at its two samples can change the leading group.",
+      "related_figures": [
+        "Figure S29",
+        "Figure S39"
+      ],
+      "distinct_information": "Separate eligible station coverage from stress extrapolation.",
+      "native_source_type": "Python and SVG",
+      "artwork_files": [
+        {
+          "format": "svg",
+          "path": "Figures/Supplementary/FigureS40.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Figures/Supplementary/FigureS40.emf"
+        },
+        {
+          "format": "pdf",
+          "path": "Figures/Supplementary/FigureS40.pdf"
+        }
+      ],
+      "source_files": [
+        {
+          "format": "svg",
+          "path": "Data and Code/Evidence_charts/Artwork/FigureS40.svg"
+        },
+        {
+          "format": "emf",
+          "path": "Data and Code/Evidence_charts/Artwork/FigureS40.emf"
+        },
+        {
+          "format": "pdf",
+          "path": "Data and Code/Evidence_charts/Artwork/FigureS40.pdf"
+        }
+      ],
+      "plot_data_paths": [
+        "Data and Code/Local_checks/Results/weld_peaks.csv",
+        "Data and Code/Local_checks/Results/db3_profile.csv",
+        "Data and Code/Local_checks/Mesh/db3_offset_test.csv"
+      ],
+      "reconstruction_code_paths": [
+        "Data and Code/Evidence_charts/evidence_charts.py",
+        "Data and Code/Evidence_charts/render.py"
+      ],
+      "data_generation_code_paths": [
+        "Data and Code/Local_checks/local_checks.py",
+        "Data and Code/Local_checks/mesh_check.py"
+      ],
+      "caption_path": "Figure_Captions.json",
+      "reconstruction_note": "Run the spatial assessment with the figures option in the run guide.",
+      "caption_entry": "Figure S40"
     }
   ],
   "caption_authority": "Figure_Captions.json",

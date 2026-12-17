@@ -1,6 +1,6 @@
 # Data and code
 
-The package contains the numerical analyses, full-precision scientific records and editable sources for 15 main figures and 38 supplementary figures. `../Figure_Register.json` maps each publication number to its panels, numerical data, native source and programs. `../Figure_Captions.json` is the single caption collection.
+The package contains the numerical analyses, full-precision scientific records and editable sources for 16 main figures and 40 supplementary figures. `../Figure_Register.json` maps each publication number to its panels, numerical data, native source and programs. `../Figure_Captions.json` is the single caption collection.
 
 ## Layout
 
@@ -10,8 +10,8 @@ The package contains the numerical analyses, full-precision scientific records a
 | `baseline_tools` | Numerical source manifest, isolated execution launcher and result comparison program |
 | `Numerical_Tables` | Complete companion tables, fatigue parameters and five finite-element input decks |
 | `Baseline_Data` | Scientific source records associated with the data identifiers in `../Data_Index.json` |
-| `../Figures/Main` | Generated publication exports for the 15 main figures |
-| `../Figures/Supplementary` | Generated publication exports for the 38 supplementary figures |
+| `../Figures/Main` | Generated publication exports for the 16 main figures |
+| `../Figures/Supplementary` | Generated publication exports for the 40 supplementary figures |
 
 Keep the directory names and their relative arrangement intact when extracting or moving the package. Native source filenames identify the computational assets. Publication numbers are provided by the register. The repository supplies the reconstruction sources within `Data and Code`. The root `Figures` directories and graphical-abstract exports are generated outputs. The `artwork_files` paths in `Figure_Register.json` specify these export destinations, while `source_files` identifies the supplied reconstruction assets.
 
@@ -31,7 +31,7 @@ Run the numerical workflow in a new output directory.
 python -B baseline_tools/reproduce_baseline.py --source-root Research_Assets --work-dir ../../Reproduction/run01 --matlab "C:/Path/To/MATLAB/R2024b/bin/matlab.exe" --figure-python "C:/Path/To/Python/python.exe"
 ```
 
-The launcher checks input hashes, measures live physical memory, copies the numerical sources, runs MATLAB and performs independent Python comparisons. It requires physical memory occupancy at or below 85 percent, measured with `GlobalMemoryStatusEx`. Use a new output directory for each run. `--prepare-only` performs the source and isolated-copy checks without running the analyses.
+The launcher checks input hashes, measures live physical memory, copies the numerical sources, runs MATLAB and performs independent Python comparisons. It requires physical memory occupancy at or below 85 percent, measured with `GlobalMemoryStatusEx`. Set the optional environment variable `WAIT_FOR_PHYSICAL_MEMORY` to 1 to let the MATLAB modules wait up to four hours per memory check. The Python checks stop if the threshold is exceeded. Use a new output directory for each run. `--prepare-only` performs the source and isolated-copy checks without running the analyses.
 
 The workflow regenerates numerical tables and its quantitative module figures. It compares 58 deterministic output CSV files and five cycle tables. The result directory contains the MATLAB log, module outputs, `Reproduced_Cycles` and `baseline_verification.json`. No finite-element solution is submitted.
 
@@ -71,7 +71,7 @@ After editing and exporting a selected source, finalize its physical canvas.
 python -B "05_继承图表与源数据/03_code/visual_reconstruction/finalize_reconstructed_assets.py" --ids "Figure S24"
 ```
 
-The finalizer uses a width of 183 mm and the source-index height. It preserves EMF drawing records. The `--root`, `--index` and `--captions` arguments can supply explicit paths. The other 17 figures use their registered numerical-module or PowerPoint exporters.
+The finalizer uses a width of 183 mm and the source-index height. It preserves EMF drawing records. The `--root`, `--index` and `--captions` arguments can supply explicit paths. A further 17 figures use numerical module or PowerPoint exporters. Figures 16, S39 and S40 use the Python programs in Evidence_charts and the tables in Load_domain and Local_checks.
 
 For Figure S23, run the complete composition sequence after modifying its quantitative source or native free-body diagram.
 
@@ -119,7 +119,7 @@ Use the native sources under `Research_Assets` and the paths in `../Figure_Regis
 
 For Figures 1, 3 and S34 and the graphical abstract, follow `Artwork_Layout/README.md`. Figure S23 combines an editable MATLAB figure with a native upper free body in PowerPoint. The quantitative vector layer resides beside the native slide in `Research_Assets/05_继承图表与源数据/07_reconstructed_results/FigS33`. Use PowerPoint to export the assembled slide.
 
-For the 12 supplementary figures whose native source is SVG, run the following command from `Data and Code`. It copies each registered vector source into a presentation-sized canvas and exports PDF and EMF to a separate directory. The other MATLAB figures retain editable paths, axes, text and legends in the registered FIG files.
+For the 12 supplementary figures with the registered source type Editable SVG, run the following command from `Data and Code`. It copies each registered vector source into a presentation-sized canvas and exports PDF and EMF to a separate directory. The other MATLAB figures retain editable paths, axes, text and legends in the registered FIG files.
 
 ```powershell
 python -B Artwork_Layout/export_svg.py --output-dir "$HOME/JointVectorPlots"
@@ -191,3 +191,16 @@ In a working copy, run the following commands from this directory with Python 3.
     python -B Spatial_Mechanisms/spatial_mechanisms.py --output ../../Reproduction/Spatial_Mechanisms
 
 Keep the supplied input files and directory structure together. The section and station histories are responses from the contact model. The recalculation changes the stress recovery, sampling or fatigue assessment while retaining those responses.
+
+
+## Spatial preload and the bending spectrum
+
+The [load-domain analysis](Load_domain/README.md) follows both saved branches of each preload layout. The [local checks](Local_checks/README.md) separate mean and varying bending moments and recover the sampling geometry at the weld that governs the IIW sector comparison. The [block calculation](Block/README.md) follows the two saved branches in chronological order. All three use the same prescribed forces and fixed material points.
+
+Run the comparison from this directory with 64-bit Python 3.12 and NumPy. Choose a new output directory outside the package.
+
+    python -B run_spatial_assessment.py ../../Reproduction/Spatial
+
+The entry point checks the original high-amplitude block against both populations of bolts and all four weld definitions and recomputes the local and load-domain tables. It checks every output row in the numerical tables for the same labels and order. Floating point comparisons use a relative tolerance of 2 parts per billion with no absolute tolerance. The individual scientific tests use their own criteria.
+
+Add `--figures` to produce SVG, PDF and EMF from the recomputed tables. The vector exports require Windows, Times New Roman and ReportLab.
