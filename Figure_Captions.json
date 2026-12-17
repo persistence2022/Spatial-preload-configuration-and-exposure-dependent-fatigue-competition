@@ -41,7 +41,7 @@
         "a",
         "b"
       ],
-      "formal_caption": "Figure 4. Signed moment redistribution. (a) First positive peak q=+5. (b) Negative peak q=-5. Projections Δmi·(-Δmext)/‖Δmext‖^2 use m=(Mx,My)^T, a common origin and axes, and the permanent-load baseline of each case. At r=0.30, the main-bolt and contact shares are 1.2635 and −0.2635 in (a) and 0.0212 and 0.9788 in (b). Negative shares indicate opposing contributions. The ±5 peaks bracket the mapped range from -4.958 to +3.695."
+      "formal_caption": "Figure 4. Signed moment redistribution. (a) First positive peak q=+5. (b) Negative peak q=-5. Projections Δmi·(-Δmext)/‖Δmext‖^2 use m=(Mx,My)^T, a common origin and axes, and the permanent-load baseline of each case. At r=0.30, the main-bolt and contact shares are 1.2635 and −0.2635 in (a) and 0.0212 and 0.9788 in (b). A negative share acts with the applied moment increment. The ±5 peaks bracket the mapped range from -4.958 to +3.695."
     },
     {
       "formal_label": "Figure 5",
@@ -95,7 +95,7 @@
         "c",
         "d"
       ],
-      "formal_caption": "Figure 9. Activation of matched EC3 half-cycles. (a) Sector centred at 45° and (b) sector centred at 225°, each compared with the uniform layout. In (a, b), margins equal the range excess divided by the cutoff of 17.9923 MPa for main bolts or 20.2357 MPa for side bolts. (c) Main-bolt half-cycle activations and deactivations by azimuth. (d) Cumulative distributions of the smaller absolute distance to the cutoff in each pair, in MPa. The 23,270 paired records each have weight 0.5. All layouts follow the same four ramps. The uniform reference ratio is 0.60. All 94 unmatched records are inactive."
+      "formal_caption": "Figure 9. EC3 damage activity at the fatigue cutoff. (a) Sector centred at 45° and (b) sector centred at 225°, each compared with the uniform layout. In (a, b), margins equal the range excess divided by the cutoff of 17.9923 MPa for main bolts or 20.2357 MPa for side bolts. (c) Main-bolt material points gaining or losing positive damage, ordered by azimuth. (d) Cumulative distributions of the minimum absolute distance to the cutoff across all cycles in both layouts at each selected point. Each of the 23,270 half-cycle pairs in (a, b) has weight 0.5. Each layout follows four ramps. The uniform reference ratio is 0.60. All 94 unmatched records are inactive."
     },
     {
       "formal_label": "Figure 10",
@@ -139,7 +139,7 @@
         "b",
         "c"
       ],
-      "formal_caption": "Figure 13. Mixing exposure before selecting the critical point. The source-count fraction λ sets the normalised weights. (a) Exact envelope Mg and mixture of endpoint maxima M̂g for main bolts at nominal ratio 0.30 on the descending W3 map. (b) Relative overestimate (M̂g-Mg)/Mg for F1 and W3 main bolts. (c) Corresponding error for fixed-normal welds. Solid and dashed curves in (b, c) denote ascending and descending maps. Panels (a, b) use the equal-bin fraction and (c) the source-count fraction."
+      "formal_caption": "Figure 13. Mixing exposure before selecting the critical point at a nominal main-bolt preload ratio of 0.30. The source-count fraction λ sets the normalised weights. (a) Exact envelope Mg and mixture of endpoint maxima M̂g for main bolts on the descending W3 map. (b) Relative overestimate (M̂g-Mg)/Mg for F1 and W3 main bolts. (c) Corresponding error for fixed-normal welds. Solid and dashed curves in (b, c) denote ascending and descending maps. Panels (a, b) use the equal-bin fraction and (c) the source-count fraction."
     },
     {
       "formal_label": "Figure 14",
@@ -377,7 +377,7 @@
         "e",
         "f"
       ],
-      "formal_caption": "Figure S19. Change in solid stresses over the first service increment. (a–f) Components S_{11}, S_{22}, S_{33}, S_{12}, S_{13} and S_{23} in global axes for the updated-geometry model with 68×2 sampling. Each segment spans the signed extrema over integration points of one solid instance between step 5, increments 0 and 1. The six instances contain 9347 integration points. Labels 1 to 6 denote TZ0913-2, TZ0913-2-RAD-2, XG0913-1, XG0913-1-RAD-2, XG0913-1-RAD-2-1 and XG0913-1-RAD-2-RAD-2, respectively."
+      "formal_caption": "Figure S19. Change in solid stresses over the first service increment. (a–f) Components S_{11}, S_{22}, S_{33}, S_{12}, S_{13} and S_{23} in global axes for the updated-geometry model with 68×2 sampling. Each segment spans the signed extrema of the pointwise increments in one solid instance from increment 0 to 1 of step 5. The six instances contain 9347 integration points. Labels 1 to 6 denote TZ0913-2, TZ0913-2-RAD-2, XG0913-1, XG0913-1-RAD-2, XG0913-1-RAD-2-1 and XG0913-1-RAD-2-RAD-2, respectively."
     },
     {
       "formal_label": "Figure S20",
@@ -400,7 +400,7 @@
         "e",
         "f"
       ],
-      "formal_caption": "Figure S21. Influence of geometric formulation on weld response. (a) DNV and (b) IIW fixed-normal ranges for updated versus fixed geometry. (c) Corresponding sector damage envelopes. (d) Selected directions on a 49-angle grid from -60^(∘) to 60^(∘). (e) Ratios of updated- to fixed-geometry damage on shallow and deep paths. Successive shallow-path moments are 0, -625, -1875, -625 and 0 kN m. The deep path reaches -6875 kN m. (f) The 15 ordering reversals among 2808 station and method combinations with positive damage in all four comparisons."
+      "formal_caption": "Figure S21. Influence of geometric formulation on weld response. (a) DNV and (b) IIW fixed-normal ranges for updated versus fixed geometry. (c) Corresponding sector damage envelopes. (d) Selected directions on a 49-angle grid from -60^(∘) to 60^(∘). (e) Base-10 logarithms of updated-to-fixed damage ratios on shallow and deep paths. Successive shallow-path moments are 0, -625, -1875, -625 and 0 kN m. The deep path reaches -6875 kN m. (f) The 15 ordering reversals among 2808 station and method combinations with positive damage in all four comparisons."
     },
     {
       "formal_label": "Figure S22",
@@ -463,7 +463,7 @@
         "a",
         "b"
       ],
-      "formal_caption": "Figure S27. Effect of finite rotation order. (a) Maximum absolute difference in displacement components for the two rotation orders across seven matched phases, reaching 2.0450 mm after both turns. (b) Reaction-moment increments in the second and third directions for a common (1)/(8) N force increment during the hold. Rotating first about X and then Y gives a third-component increment of −0.1200 N mm, compared with −0.0845 N mm for the reverse order."
+      "formal_caption": "Figure S27. Effect of finite rotation order. (a) Maximum absolute difference in displacement components for the two rotation orders at seven matched phases. The difference is 3.8400 mm after the first turn and after undoing the second, and 2.0450 mm after both turns. (b) Reaction-moment increments in the second and third directions for a common (1)/(8) N force increment during the hold. Rotating first about X and then Y gives a third-component increment of −0.1200 N mm, compared with −0.0845 N mm for the reverse order."
     },
     {
       "formal_label": "Figure S28",
@@ -567,7 +567,7 @@
         "c",
         "d"
       ],
-      "formal_caption": "Figure S37. Exposure concentration and migration of the controlling point. Source and equal weights w^(src) and w^(eq) define the mixture w(λ)=λw^(src)+(1-λ)w^(eq). (a) Cumulative weights over 1516 bins ranked by source count. (b) Main-bolt damage per unit exposure relative to the source endpoint at preload ratio 0.30 on the descending branch. (c) Total variation distances from the source weights at 19 switches in 16 families. Circles and squares denote ascending and descending maps. (d) Maximum relative overestimate from mixing endpoint maxima. Blue, grey, orange and green denote EC3, F1, W3 and fixed-normal welds, respectively."
+      "formal_caption": "Figure S37. Exposure concentration and migration of the controlling point. Source and equal weights w^(src) and w^(eq) define the mixture w(λ)=λw^(src)+(1-λ)w^(eq). (a) Cumulative weights over 1516 bins ranked by source count. (b) Main-bolt damage per unit exposure relative to the source endpoint at preload ratio 0.30 on the descending branch. (c) Total variation distances from the source weights at 19 switches in 16 families. Circles (A) and squares (D) denote ascending and descending maps. N-weld denotes fixed-normal welds assessed with the D curve. (d) Maximum relative overestimate from mixing endpoint maxima. Blue, grey, orange and green denote EC3, F1, W3 and fixed-normal welds, respectively."
     },
     {
       "formal_label": "Figure S38",

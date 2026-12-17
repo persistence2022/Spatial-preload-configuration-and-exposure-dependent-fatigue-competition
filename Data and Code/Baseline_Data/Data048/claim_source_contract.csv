@@ -1,9 +1,7 @@
-﻿claim,status,direct_evidence,valid_scope,remaining_condition
-Current finite-block demand competition,Supported conditionally,three_retention_spectrum_comparison.json and three native inputs,24 main preload varies;72 side fixed;same conditional resistance definitions,Observed rupture and elapsed service lifetime are not present
-All-point two-weight-family sensitivity,New exact saved-decimal result,18 frozen point accumulation tables and run_exact_pointwise_envelopes.py,"Point-first accumulation then maximum, 48 envelopes and 67 active segments",Only normalized uniform/source-count convex weight family
-Spatial preload arrangement sensitivity,Supported descriptive contrast,spatial_pair_native_input_contract.json and spatial_rotation_mean060 comparison sources,Same stated mean and different fixed spatial distribution,No independent stochastic realization or temporal degradation
-Dynamic weld-to-bolt failure reversal,Not established,Demand rankings across frozen prescribed cases,Can frame as damage-based competition under explicit conditions,"No measured relaxation history, evolving damage coupling or first-failure event"
-Geometric nonlinear cascade from this three-retention comparison,Not established,Actual native model contract,All 34 steps NLGEOM=NO,Cannot infer an enabled geometric-nonlinearity mechanism from these cases
-Raw DLC to final physical section,Partially resolved,spectrum_registration_independent_verified.json,Original My/Mz matrix and axes identical;Fx lever conversion explicit,Physical 11.5m/11.7m raw channel registration remains separate
-Arbitrary-spectrum independent prediction,Not established,fixed_controller_kernels_1516.csv,96 fixed-controller conditional kernel groups individually identified,Not full point x bin kernel; no withheld independent structural trajectory
-Complete 58-figure portable reproduction,Partially repaired,portable_competition_subset/portable_subset_verification.json,Four compact ranking tables byte-identically reproduced,The full FE/fatigue/figure pipeline remains separately unqualified
+comparison,input,selection,output
+Prescribed spatial layouts,Spatial_Mechanisms/Results/resistance_assignments.csv,Compare sectors centred at 45 and 225 degrees with equal preload histograms,Population damage and controlling group
+Stress recovery,Bolt_Response/Inputs/Sections.csv.gz,Recover axial stress with and without both bending terms at fixed fibres,Main and side bolt maxima
+Contact opening,Bolt_Response/Inputs/Contact.csv.gz,Area weighting over the reference flange and each angular pitch,Open area fraction
+Weld search,Weld_Response/Results/Weld_control_and_sampling.csv,Compare fixed normals with the sector search at each station,Weld damage and controlling location
+Exposure weighting,Numerical_Tables/Exact_active_segments.csv,Combine the equal cell and source count weights at each point before ranking,Critical point and population envelope
+Capacity dependence,Conditional_Capacity/DN63_damage.csv,Compare independent and identical mean-one lognormal capacities,Exceedance probability at a common exposure scale

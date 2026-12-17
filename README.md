@@ -1,4 +1,4 @@
-# Moving a low-preload sector can shift fatigue control from welds to bolts in a lattice wind turbine tower joint
+# The position of a low-preload sector can shift fatigue control from welds to bolts in a lattice wind turbine tower joint
 
 The analysis files, data and illustrated methods are organised by scientific task.
 
@@ -21,3 +21,7 @@ Native FIG, SVG and PowerPoint files retain plotted arrays, vector geometry and 
 ## Analysis
 
 See [Data and Code](Data%20and%20Code/README.md) for all software requirements and instructions. The paired comparisons and finite loading histories are in the Spatial_Comparisons and Finite_load_paths directories.
+
+## Local response
+
+[Section forces, contact opening, weld histories and independent thread assignments](Data%20and%20Code/Run_Guide.md#spatial-response-and-fatigue-competition) reproduce the spatial comparisons in Tables S9 to S11.

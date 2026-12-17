@@ -15,7 +15,6 @@
     "ML003_P05",
     "ML004_P00"
   ],
-  "finished_local_time": "2026-10-30T06:21:10",
   "artifacts": [
     {
       "path": "kk_r060_spatial000_monotone0125_full_r2_beam_section_raw.csv",
@@ -106,6 +105,6 @@
   "extraction_frame_mode": "all_saved_noninitial_frames",
   "input_sha256": "efc81e4dd19387092e2be982676d77cc77d58a75c0d8f6b516bd909ccfe41d6c",
   "native_increment_inventory": true,
-  "stage3_reader_definition": "C3D8R single-IP complete-adjacency registered writer; native contribution and full35-state CSV equality verified; duplicate legacy30 writer disabled",
-  "extraction_script_sha256": "92db28d16eb65bed30b3ed4efb392afcd172fbd441f717ee13ff08d317c462f4"
+  "extraction_script_sha256": "92db28d16eb65bed30b3ed4efb392afcd172fbd441f717ee13ff08d317c462f4",
+  "solid_sampling": "C3D8R with one integration point and complete nodal adjacency."
 }

@@ -1,0 +1,5 @@
+population,command,bolts,bolts_with_changes,gain,loss,changed,max_absolute_retained_change_N
+main,lower,6,6,5387,0,5387,372402.84375
+main,higher,6,6,0,2540,2540,372402.65625
+main,unchanged,12,10,2095,515,2610,2.8125
+side,unchanged,72,34,32,44,76,0.09375

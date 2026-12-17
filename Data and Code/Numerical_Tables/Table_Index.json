@@ -19,7 +19,7 @@
         "Gnode"
       ],
       "purpose": "Twelve spatial-layout definition pairs and descriptor-only error bounds.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/spatial_pairs.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/results/formal/spatial_pairs.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -37,7 +37,7 @@
         "minimax_multiplicative_factor"
       ],
       "purpose": "Thirty-six response comparisons and their minimax multiplicative factors.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/mean_model_bounds.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/results/formal/mean_model_bounds.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -67,7 +67,7 @@
         "exact_vertex_dominance_passed"
       ],
       "purpose": "Forty-eight full-material-point weight-mixture families.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/pointwise_weight_mixture_envelope_summary.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/data/pointwise_weight_mixture_envelope_summary.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -97,7 +97,7 @@
         "source_archive_member"
       ],
       "purpose": "Sixty-seven exact active segments with rational endpoints and complete material-point keys.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/pointwise_weight_mixture_envelope_segments.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/data/pointwise_weight_mixture_envelope_segments.csv",
       "scientific_values_preserved": true,
       "representation": {
         "field": "source_table",
@@ -125,7 +125,7 @@
         "winning_fixed_point"
       ],
       "purpose": "Seventy-six intervals covering the 36 joint-control families.",
-      "analysis_asset": "../Code_and_data/Research_Assets/03_来源与材料点包络/three_group_mixture_segments.csv",
+      "analysis_asset": "../Research_Assets/03_来源与材料点包络/three_group_mixture_segments.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -150,7 +150,7 @@
         "node_source_over_equal"
       ],
       "purpose": "Thirty-six joint-control families and their endpoint and interval summaries.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/three_group_mixture_summary.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/data/three_group_mixture_summary.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -171,7 +171,7 @@
         "weld_possible"
       ],
       "purpose": "3780 rows covering 126 assessment cases, six perturbation levels and five dependence patterns.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/selective_group_perturbations.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/results/formal/selective_group_perturbations.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -189,7 +189,7 @@
         "weld_possible"
       ],
       "purpose": "Thirty dependence-pattern and perturbation-level summaries.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/selective_group_counts.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/results/formal/selective_group_counts.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -209,7 +209,7 @@
         "flip"
       ],
       "purpose": "Sixty-three paired sector and fixed-normal weld assessments.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/weld_definition.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/results/formal/weld_definition.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -229,7 +229,7 @@
         "accumulation_over_source"
       ],
       "purpose": "Nineteen exact switching thresholds across sixteen material-point families.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/spectrum_distance_switches.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/data/spectrum_distance_switches.csv",
       "scientific_values_preserved": true,
       "representation": null
     },
@@ -246,7 +246,7 @@
         "source_probability"
       ],
       "purpose": "1516 positive source-count bins ranked by their normalized source weight.",
-      "analysis_asset": "../Code_and_data/Research_Assets/02_分析代码与数据/data/spectrum_distance_weights.csv",
+      "analysis_asset": "../Research_Assets/02_分析代码与数据/data/spectrum_distance_weights.csv",
       "scientific_values_preserved": true,
       "representation": null
     }
@@ -279,7 +279,7 @@
   },
   "case_index": {
     "base": 1,
-    "reference": "../Code_and_data/Research_Assets/02_分析代码与数据/results/formal/cases.csv",
+    "reference": "../Research_Assets/02_分析代码与数据/results/formal/cases.csv",
     "rule": "case_index identifies the one-based data-row number, excluding the header."
   },
   "precision": "Keep exact-rational fields as strings or parse with fractions.Fraction. Ordinary CSV decimals retain their supplied precision."

@@ -261,14 +261,14 @@
     {
       "data_key": "Data048",
       "path": "Data and Code/Baseline_Data/Data048/claim_source_contract.csv",
-      "bytes": 2060,
-      "sha256": "d9ecdc3836be1fb7d462d3030045901edb73c460bdb6c197e2734abe5c24d513"
+      "bytes": 1030,
+      "sha256": "69dc2f10ab29f2026b2be1c98ed273b212b82118a0d449ecbb92a1e74237aa62"
     },
     {
       "data_key": "Data049",
       "path": "Data and Code/Baseline_Data/Data049/resistance_and_analysis_configurations.json",
-      "bytes": 32856,
-      "sha256": "a398345760321514b0daf070d0aff3d9c2c00499367d6a72da75cdba775fc2e0"
+      "bytes": 6373,
+      "sha256": "6b4918c3ed6ddb474afbee3357cee5a4f12e6583fc71d5ef9ed6bffaee0c24b5"
     },
     {
       "data_key": "Data050",
@@ -375,7 +375,7 @@
   "numerical_comparisons": {
     "purpose": "Decision-specific validation tables S6-S8",
     "entry": "Data and Code/Validation_Domains/build_validation_tables.py",
-    "run_guide": "Data and Code/Validation_Domains/README.md",
+    "run_guide": "Data and Code/Validation_Domains/Readme.md",
     "files": [
       {
         "path": "Data and Code/Validation_Domains/Readme.md",
@@ -384,8 +384,8 @@
       },
       {
         "path": "Data and Code/Validation_Domains/build_validation_tables.py",
-        "bytes": 14833,
-        "sha256": "84dee81eed28a5e0f8abb5d1a0767eb8d82196d57c58cd2f820495a9f806e08c"
+        "bytes": 14799,
+        "sha256": "2b3150f557b0a80d1c511d7ce2dc70780ff0e0651826a8b403dd7f9be1bdc42d"
       },
       {
         "path": "Data and Code/Validation_Domains/input_manifest.json",
@@ -439,8 +439,8 @@
       },
       {
         "path": "Data and Code/Validation_Domains/results/component_model_applicability.csv",
-        "bytes": 1395,
-        "sha256": "46f720a48db9af05acc9ea9623fa4f39f828688517cf0a151edb2074b5b0b889"
+        "bytes": 1361,
+        "sha256": "707b3df47fd45816c12b9f6b74951fa6fb4548c27f3522f5251a80bd1f07c6ec"
       },
       {
         "path": "Data and Code/Validation_Domains/results/finite_block_competition_envelopes.csv",
@@ -454,8 +454,8 @@
       },
       {
         "path": "Data and Code/Validation_Domains/results/new_scientific_tables.json",
-        "bytes": 10637,
-        "sha256": "0db19ebcdb48cb81e3166cf9cf2a84919d261c5c2f736cd79c49093abe27fd0a"
+        "bytes": 10603,
+        "sha256": "a4a473c5b74e986b9720cf889dc04a1b687b644eda1d368089273a0f396e9179"
       },
       {
         "path": "Data and Code/Validation_Domains/results/three_group_margin_checks.csv",
@@ -549,5 +549,145 @@
     "paired_probabilities": "Data and Code/Conditional_Capacity/paired_capacity.py",
     "joint_hotspots": "Data and Code/Spatial_Comparisons/joint_hotspots.py",
     "uniform_reference": "Data and Code/Spatial_Comparisons/uniform_reference.py"
+  },
+  "spatial_response": {
+    "purpose": "Sections 3.2 and 4.1 to 4.3 and Tables S9 to S11",
+    "records": [
+      {
+        "path": "Data and Code/Bolt_Response/Inputs/Contact.csv.gz",
+        "bytes": 1735567,
+        "sha256": "a7b1d63808db6745cf72a01b7c2d2652997fc8ebcfba87a3e557c0e9a431b751"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/Inputs/Sections.csv.gz",
+        "bytes": 5915978,
+        "sha256": "8b50c03e3f66a5d15faaf367d2f2edce84292828461eb1ba41f6410e9359b344"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/Inputs/States.csv.gz",
+        "bytes": 3107,
+        "sha256": "dfddecab323736c74400902224392e1c9505d134d6979613393d724f19e54454"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/README.md",
+        "bytes": 3782,
+        "sha256": "55e49ca88600e211e56ba84f66effdfbbff245c1375b9bfe4d39069f009f234e"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/Results/Contact_areas.csv",
+        "bytes": 20842,
+        "sha256": "073426243288bf0966141bfd80da6a8356485b06c3688a4f1c42c12caf214114"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/Results/Fixed_fibres.csv",
+        "bytes": 1685,
+        "sha256": "0b12748fe7e81f05c4d636295f6da099ce8ac9ac6ebab967ab890f5e7633b49f"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/Results/Group_maxima.csv",
+        "bytes": 5127,
+        "sha256": "74c8ea89d458b5e049e87a5551a0e98eebde1ea226a1ee643630843d1c976a29"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/Results/Joint_control.csv",
+        "bytes": 9252,
+        "sha256": "13054f173550bdb905c511d8c1f529cadc05cfd37c60d64273ce8750a641e8d9"
+      },
+      {
+        "path": "Data and Code/Bolt_Response/section_response.py",
+        "bytes": 10439,
+        "sha256": "724a43910086e716bc4f9cae37f38b60370c9af5ee177c4c771960d9f8b8e8cb"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Data/States.csv",
+        "bytes": 20827,
+        "sha256": "3db308586b04bbfed74b184633afa5e4b58955759a9881a6b73c2a93f6d6cfdc"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Data/Stations.csv",
+        "bytes": 503607,
+        "sha256": "e47f0709db7a444f84c60ff974e41d913e2a4649cd364ac1a2d27d83e1646580"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Data/Weld_tensors_225.csv.gz",
+        "bytes": 15856220,
+        "sha256": "4ed2e57bca03a093db1a464f1d8d1a3fc51733f7af500d4606a61aa801dcddde"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Data/Weld_tensors_45.csv.gz",
+        "bytes": 15857626,
+        "sha256": "67da5fa1e7e895297961f1f9248ea767c5559334393c9e0607a71dae4404a8a5"
+      },
+      {
+        "path": "Data and Code/Weld_Response/README.md",
+        "bytes": 4780,
+        "sha256": "8a9fdfdd2c1cc30e773c54ff6af2c615ab71ec5bd4e3bfa89b847487ee339360"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Results/Sampling_effects.csv",
+        "bytes": 2477,
+        "sha256": "51972ef28ff0f444d42c85c311d0d4429c1348ef414276033dab9d17b3b3cbc5"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Results/Weld_control_and_sampling.csv",
+        "bytes": 6609,
+        "sha256": "107a24adb798247f4fdb9c6f4557d03d3e50d4e8bf7e6ba6f2fd75149fd308ee"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Results/Weld_critical_points.csv",
+        "bytes": 1261,
+        "sha256": "8cdf8f00ff9c1ee4399b239078428432cdf9bab96da675f8f696d30adcb1ff69"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Results/Weld_selected_histories.csv",
+        "bytes": 192857,
+        "sha256": "89d7dae45d732252eafdcc507f03ff0680e926ba2d0a600f9f324fafec5d0c13"
+      },
+      {
+        "path": "Data and Code/Weld_Response/Results/Weld_station_maxima.csv",
+        "bytes": 977111,
+        "sha256": "eeb51437d0d34afc7ff2409f8c06acf7c90496172780e34de67646b6c0a109ed"
+      },
+      {
+        "path": "Data and Code/Weld_Response/weld_response.py",
+        "bytes": 11351,
+        "sha256": "ff3749f503480ad96f4ebee8d3b598612febf5e9cac8318e9e20aea2ce3cac31"
+      },
+      {
+        "path": "Data and Code/Spatial_Mechanisms/README.md",
+        "bytes": 5592,
+        "sha256": "b42f6019dd2878b8ffc5d63a158dec0635ba41aa709e95aa780fe5010a0d64a2"
+      },
+      {
+        "path": "Data and Code/Spatial_Mechanisms/Results/activity_by_command.csv",
+        "bytes": 254,
+        "sha256": "987da850e55fa20b187ee59fa1eb9ed3aa709b07db2ae0d2ae22771255ae26cc"
+      },
+      {
+        "path": "Data and Code/Spatial_Mechanisms/Results/bolt_activity.csv",
+        "bytes": 5458,
+        "sha256": "14d53beeb02b1e6c85d859fdbb32ad20ce59126246ad36b0b51cb03da839b056"
+      },
+      {
+        "path": "Data and Code/Spatial_Mechanisms/Results/peak_locations.csv",
+        "bytes": 2469,
+        "sha256": "81b8c04cbe98370970863baf7cf970803b833a12b433cf24843b21b288578d46"
+      },
+      {
+        "path": "Data and Code/Spatial_Mechanisms/Results/resistance_assignments.csv",
+        "bytes": 12336,
+        "sha256": "cd5a51376c10c111cfcfb8d20670085517172b042f535660c184e89ae9157222"
+      },
+      {
+        "path": "Data and Code/Spatial_Mechanisms/Results/unchanged_share.csv",
+        "bytes": 118,
+        "sha256": "3ec05cf7d156bd334ea083baea1526380461a58d3eb0aa257b0a91aea2c41c1f"
+      },
+      {
+        "path": "Data and Code/Spatial_Mechanisms/spatial_mechanisms.py",
+        "bytes": 12413,
+        "sha256": "32faa0c3fbfb8c78e5df7a515cd76010037a8613a6339f902a570534c6107a50"
+      }
+    ]
   }
 }

@@ -719,8 +719,8 @@
     },
     {
       "path": "03_来源与材料点包络/claim_source_contract.csv",
-      "sha256": "d9ecdc3836be1fb7d462d3030045901edb73c460bdb6c197e2734abe5c24d513",
-      "bytes": 2060
+      "sha256": "69dc2f10ab29f2026b2be1c98ed273b212b82118a0d449ecbb92a1e74237aa62",
+      "bytes": 1030
     },
     {
       "path": "03_来源与材料点包络/compose_three_group_mixture.py",
@@ -829,8 +829,8 @@
     },
     {
       "path": "03_来源与材料点包络/resistance_and_analysis_configurations.json",
-      "sha256": "a398345760321514b0daf070d0aff3d9c2c00499367d6a72da75cdba775fc2e0",
-      "bytes": 32856
+      "sha256": "6b4918c3ed6ddb474afbee3357cee5a4f12e6583fc71d5ef9ed6bffaee0c24b5",
+      "bytes": 6373
     },
     {
       "path": "03_来源与材料点包络/run_exact_pointwise_envelopes.py",
@@ -894,13 +894,13 @@
     },
     {
       "path": "03_来源与材料点包络/portable_competition_subset/README.txt",
-      "sha256": "68dcfd96e232a4e26d64da1f0bf5b2fc34f204253f7164f3e7c032d0b9649d3a",
-      "bytes": 433
+      "sha256": "228c1d318eb57dd82758b31972326decf15b9ff4a05c77e773e21ee118411ee5",
+      "bytes": 687
     },
     {
       "path": "03_来源与材料点包络/portable_competition_subset/run_competition_subset.py",
-      "sha256": "64537b818c7859da169400c67fd77dc6f7ad27b1253ae9e7626a997c3a58fbb7",
-      "bytes": 6355
+      "sha256": "748cddb33bddf5aa0029911132c13c4f6a4ed4af61c740273c1b5c5497d3f123",
+      "bytes": 3896
     },
     {
       "path": "03_来源与材料点包络/portable_competition_subset/spatial_resistance_competition_36.csv",
@@ -1014,8 +1014,8 @@
     },
     {
       "path": "11_空间预紧实测分析/source_snapshots/225_kk_r060_spatial180_monotone0125_full_extraction_complete.json",
-      "sha256": "f06b83a31beba23cd7421c3960cb6838ac87b1de0d1d9b8a2c033649470cf1dc",
-      "bytes": 4379
+      "sha256": "d34437553c7ca921c190e89d2ce1d20f5c207f15db63d88d953a82456fcbb020",
+      "bytes": 4236
     },
     {
       "path": "11_空间预紧实测分析/source_snapshots/225_kk_r060_spatial180_monotone0125_full_odb_manifest.json",
@@ -1034,8 +1034,8 @@
     },
     {
       "path": "11_空间预紧实测分析/source_snapshots/45_kk_r060_spatial000_monotone0125_full_r2_extraction_complete.json",
-      "sha256": "c1d72ed6632d0dfecb91f910138279c0f1abc3a7982da0b6ed6e4b9265342d86",
-      "bytes": 4436
+      "sha256": "503570cf54a647ae4817f0c9122cd6e50aaba31048211deed9d41a4b6387defa",
+      "bytes": 4293
     },
     {
       "path": "11_空间预紧实测分析/source_snapshots/45_kk_r060_spatial000_monotone0125_full_r2_odb_manifest.json",
@@ -1319,7 +1319,7 @@
     }
   ],
   "files_count": 263,
-  "total_bytes": 208672482,
+  "total_bytes": 208642478,
   "expected_csvs": [
     {
       "path": "02_分析代码与数据/results/formal/branches.csv",

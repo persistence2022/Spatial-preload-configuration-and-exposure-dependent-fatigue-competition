@@ -140,7 +140,7 @@ def build(root, output):
         {"feature": "Elastic properties", "Du_et_al_2025": "Bolt E = 206 GPa; Q345D solids E = 210 GPa; material nu = 0.30", "present_model": "Bolt and solid E = 206 GPa; material nu = 0.30; beam-section nu = 0.28", "applicability": "The solid modulus and beam-section specification remain case specific"},
         {"feature": "Contact and prestressing", "Du_et_al_2025": "Hard normal contact, penalty tangential contact, mu = 0.30 and fixed-length preloading", "present_model": "Hard normal contact, penalty tangential contact, mu = 0.30 and fixed-length preloading", "applicability": "Shared contact coefficient and preload procedure"},
         {"feature": "Mesh study", "Du_et_al_2025": "Integral-flange mesh sensitivity; global size selected as flange diameter/25", "present_model": "Registered KK discretization and separate local increment checks", "applicability": "The published mesh selection belongs to its flange geometry"},
-        {"feature": "Measured validation outputs", "Du_et_al_2025": "Bolt axial force and flange opening displacement; reported maximum error below 5%", "present_model": "Conditional bolt-weld fatigue metrics derived from saved structural responses", "applicability": "The static discrepancy quantifies the reported specimen observables"}
+        {"feature": "Quantities compared", "Du_et_al_2025": "Bolt axial force and flange opening displacement; reported maximum error below 5%", "present_model": "Predicted bolt and weld damage from joint responses", "applicability": "The static discrepancy quantifies the reported specimen observables"}
     ]
     output.mkdir(parents=True, exist_ok=True)
     write_csv(output / "finite_block_competition_envelopes.csv", six)

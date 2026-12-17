@@ -693,9 +693,9 @@
         "c",
         "d"
       ],
-      "title": "Activation of matched EC3 half-cycles.",
+      "title": "EC3 damage activity at the fatigue cutoff.",
       "scientific_purpose": "Fatigue activation can change without a changed turning-point topology.",
-      "direct_evidence": "For selected active-changing points, U-to-45 has 5782 changes and U-to-225 has 5853. Topology is unchanged for 5781 and 5827 respectively. There are 23270 paired half cycles and 94 unpaired inactive ones.",
+      "direct_evidence": "The two comparisons against uniform preload give 5782 and 5853 point changes. Cycle pairing is preserved in 5781 and 5827. Panel (c) counts 11,551 main-bolt point comparisons. Panel (d) includes 84 side-bolt point comparisons. Panels (a) and (b) cover 23,270 matched half-cycle pairs. All 94 unpaired records are inactive.",
       "related_figures": [
         "Figure S35",
         "Figure 8",
@@ -1043,7 +1043,7 @@
         "b",
         "c"
       ],
-      "title": "Mixing exposure before selecting the critical point.",
+      "title": "Mixing exposure before selecting the critical point at a nominal main-bolt preload ratio of 0.30.",
       "scientific_purpose": "Endpoint-controller shortcuts can miss interior material-point migration.",
       "direct_evidence": "Across 48 full-point families, 67 controller intervals include 16 switching families and 19 internal switches. The largest shortcut discrepancy is 49.7399926774 percent at lambda=0.9999481909037348.",
       "related_figures": [
@@ -1051,7 +1051,7 @@
         "Figure S37",
         "Figure 14"
       ],
-      "distinct_information": "Figure 3 explains the operation. M21a measures distances to switches. This figure compares the two actual accumulation and maximization orders.",
+      "distinct_information": "Figure 3 explains the operation. Figure S37 measures distances to switches. This figure compares the two actual accumulation and maximization orders.",
       "native_source_type": "MATLAB FIG",
       "artwork_files": [
         {
@@ -1168,7 +1168,7 @@
         "Figure 13",
         "Figure S37"
       ],
-      "distinct_information": "M21a concerns switch proximity. This figure tests the different group-level outcome and retains the zero-reversal result.",
+      "distinct_information": "Figure S37 concerns switch proximity. This figure tests the different group-level outcome and retains the zero-reversal result.",
       "native_source_type": "MATLAB FIG",
       "artwork_files": [
         {
@@ -1288,7 +1288,7 @@
         "Figure S25",
         "Figure S26"
       ],
-      "distinct_information": "M21b varies exposure weights. This figure varies an explicitly hypothetical error structure and does not infer failure probabilities or actual error magnitudes.",
+      "distinct_information": "Figure 14 varies exposure weights. This figure varies an explicitly hypothetical error structure and does not infer failure probabilities or actual error magnitudes.",
       "native_source_type": "MATLAB FIG",
       "artwork_files": [
         {
@@ -1396,7 +1396,7 @@
       ],
       "title": "Bolt and weld damage under two torsional cycles.",
       "scientific_purpose": "The response of pure torsional paths differs from that of bending paths.",
-      "direct_evidence": "Two finite Mz cycles at r=0.3 and 1 retain zero EC3 main-bolt damage while F1/W3 values and weld envelopes respond differently. The largest relative weld-envelope change is about 7.97e-5 percent.",
+      "direct_evidence": "Two finite Mz cycles at r=0.3 and 1 retain zero EC3 main-bolt damage while F1/W3 values and weld envelopes respond differently. The largest relative weld-envelope change is 7.9685e-5 percent.",
       "related_figures": [
         "Figure S31",
         "Figure S38"
@@ -2104,7 +2104,7 @@
       ],
       "title": "Sampling of pressure and opening between load peaks.",
       "scientific_purpose": "Small endpoint differences can conceal large interior contact-path deviations.",
-      "direct_evidence": "The 347-frame path has 21 comparison chords. The maximum pressure chord departure is -6.950 MPa, versus a coarse endpoint difference of 0.0212 MPa. Contact-area departure reaches 3.587 percentage points.",
+      "direct_evidence": "The 347-frame path has 21 endpoints defining 20 chords. The maximum pressure chord departure is -6.9501 MPa, versus a coarse endpoint difference of 0.0212 MPa. Contact-area departure reaches 3.5869 percentage points.",
       "related_figures": [
         "Figure S32",
         "Figure S10"
@@ -2602,7 +2602,7 @@
       ],
       "title": "Balance at pretension cuts under a fixed-normal offset.",
       "scientific_purpose": "Fixed-normal displacement can explain some cut-moment residuals only conditionally.",
-      "direct_evidence": "Installation a-d contains four cuts with eight residual components excluding zero and four including zero. Own positive U1 values admit a conditional fixed-normal offset. Across 96 separate service observations, one fixed-normal comparison is rejected.",
+      "direct_evidence": "Installation a-d contains four cuts with eight residual components excluding zero and four including zero. Own positive U1 values admit a conditional fixed-normal offset. Among 96 cuts at each of four service endpoints, one cut at one endpoint violates the positive fixed-normal rule.",
       "related_figures": [
         "Figure S15",
         "Figure S17"
@@ -2865,7 +2865,7 @@
       ],
       "title": "Change in solid stresses over the first service increment.",
       "scientific_purpose": "A continuation can alter many saved stress components even when individual changes are small.",
-      "direct_evidence": "Across six solid instances and 9347 points, 56037 of 56082 compared components change at the first accepted step, with maximum magnitude 0.001114 MPa.",
+      "direct_evidence": "At the first service increment, 56,037 of 56,082 components change across six solid instances and 9347 integration points. The minimum signed increment is -1.1139e-3 MPa.",
       "related_figures": [
         "Figure S38",
         "Figure S17"
@@ -3494,7 +3494,7 @@
       ],
       "title": "Effect of finite rotation order.",
       "scientific_purpose": "Rotation order can produce noncommuting intermediate states without residual endpoint displacement.",
-      "direct_evidence": "XY and YX paths have seven recorded phases, an intermediate displacement difference up to 2.045 mm and zero returned displacement. The same 1/8 N force gives different recorded RM3 values.",
+      "direct_evidence": "The largest displacement component difference is 3.8400 mm after the first turn and after undoing the second. It is 2.0450 mm after both turns and zero on return. The same 1/8 N force produces different third-axis reaction moments.",
       "related_figures": [
         "Figure S38",
         "Figure S18"
@@ -4283,7 +4283,7 @@
         "Figure 13",
         "Figure 14"
       ],
-      "distinct_information": "Figure 13 reports envelope bias. M21b tests the structural population controller. This figure measures local switch distance along one declared path.",
+      "distinct_information": "Figure 13 reports envelope bias. Figure 14 tests the structural population controller. This figure measures local switch distance along one declared path.",
       "native_source_type": "MATLAB FIG",
       "artwork_files": [
         {

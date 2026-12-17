@@ -78,9 +78,9 @@
           "applicability": "The published mesh selection belongs to its flange geometry"
         },
         {
-          "feature": "Measured validation outputs",
+          "feature": "Quantities compared",
           "Du_et_al_2025": "Bolt axial force and flange opening displacement; reported maximum error below 5%",
-          "present_model": "Conditional bolt-weld fatigue metrics derived from saved structural responses",
+          "present_model": "Predicted bolt and weld damage from joint responses",
           "applicability": "The static discrepancy quantifies the reported specimen observables"
         }
       ],
