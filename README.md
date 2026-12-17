@@ -1,4 +1,4 @@
-# The position of a low-preload sector can shift fatigue control from welds to bolts in a lattice wind turbine tower joint
+# Spatial preload patterns can shift fatigue control from welds to bolts
 
 The analysis files, data and illustrated methods are organised by scientific task.
 

@@ -85,7 +85,7 @@ function ChartBase($ch,[double]$xmin,[double]$xmax,[double]$xunit,[double]$ymin,
  $ax.TickLabels.NumberFormat=$xfmt;$ay.TickLabels.NumberFormat=$yfmt
 }
 
-$null=Text 'Title' 'Spatial preload reshapes fatigue competition' 38 22 1340 58 43 '17364C' $true
+$null=Text 'Title' 'Spatial preload patterns can shift fatigue control from welds to bolts' 38 22 1340 58 43 '17364C' $true
 $null=Text 'Subject' 'Bolted-welded lattice wind turbine tower joint' 40 84 1340 40 28 '586F7D'
 $tower=NativeSize 'tower_geometry' 35 222 128
 $joint=NativeSize 'joint_geometry' 150 185 265
@@ -128,8 +128,8 @@ $null=Shape 'f1_marker' 1 676 772 10 10 'FFFFFF' '617889' 2
 $null=Text 'f1_legend' 'F1' 694 760 65 32 24
 $null=Shape 'w3_marker' 7 796 769 14 13 'FFFFFF' 'D55E00' 2
 $null=Text 'w3_legend' 'W3' 819 760 70 32 24
-$null=Text 'spatial_result' "12/12 pairs shift boltward`n8/12 lower joint damage" 515 796 460 68 28 '0063B8' $true 2
-$null=Text 'spatial_basis' 'Matched finite-block assessments' 515 868 460 29 22 '586F7D' $false 2
+$null=Text 'spatial_result' "Bolt-to-weld damage ratio rose in 12/12`nControl shifted to main bolts in 4/12" 486 792 492 74 27 '0063B8' $true 2
+$null=Text 'spatial_basis' 'Peak joint damage fell in 8/12' 490 860 475 34 24 '586F7D' $false 2
 
 $null=Text 'exposure_panel' 'Accumulate, then select' 1007 135 410 42 32 '17364C' $true
 $null=Text 'point_identity' 'Retain material-point identity' 1007 181 410 36 27 '586F7D'

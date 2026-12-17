@@ -222,7 +222,7 @@ def stress():
  txt(clone(45,'population_maximum'),'Population maximum',375,264,122,16,8.6)
  txt(clone(45,'population_names'),'Main bolts, side bolts and welds',278,283,213,15,8.6)
 def abstract():
- txt(8,'Spatial preload reshapes fatigue competition',36,14,1390,54,42,'l',True)
+ txt(8,'Spatial preload patterns can shift fatigue control from welds to bolts',36,14,1390,54,42,'l',True)
  txt(9,'Bolted-welded KK joint in a lattice wind turbine tower',39,75,1350,42,27,'l',False,side)
  for k,x,w,t in ((11,29,422,'Coupled load transfer'),(20,502,450,'Weak-sector relocation'),(39,978,447,'Accumulate, then select')):
   txt(k,t,x,132,w,42,31,bold=True)
@@ -244,8 +244,8 @@ def abstract():
  txt(30,'Change in competition index',533,721,444,34,25)
  for j,(k,x,t)in enumerate([(31,591,'EC3'),(33,709,'F1'),(35,802,'W3')]):
   move(k,x,760,12,12);txt(k+1,t,x+21,751,76,34,24,align='l')
- txt(37,'12 of 12 shift towards bolt control\n8 of 12 reduce joint damage',486,792,492,74,27,bold=True)
- txt(38,'Matched finite-block cases',490,860,475,34,24,colour=navy)
+ txt(37,'Bolt-to-weld damage ratio rose in 12/12\nControl shifted to main bolts in 4/12',486,792,492,74,27,bold=True)
+ txt(38,'Peak joint damage fell in 8/12',490,860,475,34,24,colour=navy)
  txt(40,'Retain each material point',997,188,414,39,26,colour=navy)
  txt(41,'Damage per normalised exposure',989,237,425,35,25,align='l')
  txt(43,'Source-count mixture fraction',1007,591,405,34,25)
